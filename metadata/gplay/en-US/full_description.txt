@@ -1,11 +1,13 @@
-OpenRC is the mobile RevenueCat dashboard for app developers who want subscription and in-app purchase metrics in their pocket—not only at a desk.
+OpenRC is an unofficial, independent open-source mobile dashboard for RevenueCat—built for app developers who want subscription and in-app purchase metrics in their pocket, not only at a desk.
+
+IMPORTANT NOTICE: OpenRC is an independent, unofficial third-party app developed by Stackwares. It is not affiliated with, sponsored by, endorsed by, or officially connected to RevenueCat, Inc. "RevenueCat" is a trademark of RevenueCat, Inc.
 
 Sign in with your RevenueCat account. OpenRC loads your data on device and helps you answer the question you ask all day: how are sales going?
 
 WHY OPENRC
+• Independent, unofficial third-party companion client for RevenueCat
 • Built for quick checks between meetings, launches, and ad runs
 • Free and open source (MIT): https://github.com/stackwares/openrc-flutter
-• Not affiliated with RevenueCat, Inc.
 
 LIVE SALES & TRANSACTIONS
 • Today’s transactions with app icons, products, countries, and stores
@@ -28,6 +30,7 @@ WIDGETS & PRIVACY
 • No OpenRC backend on native Android—requests go to RevenueCat
 • Optional anonymous crash and usage analytics; disable anytime in Settings
 
-OpenRC is free. Use it alongside the official RevenueCat web dashboard whenever you need depth—use OpenRC when you need speed.
+OpenRC is free and unofficial. Use it alongside the official RevenueCat web dashboard whenever you need depth—use OpenRC when you need speed.
 
+Disclaimer: OpenRC is not an official RevenueCat app and is not affiliated with or endorsed by RevenueCat, Inc.
 Source code: https://github.com/stackwares/openrc-flutter

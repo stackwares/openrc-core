@@ -1,1 +1,1 @@
-RevenueCat dashboard: live sales, MRR, charts, payouts & home screen widgets.
+Unofficial RevenueCat dashboard: live sales, MRR, charts, payouts & widgets.
