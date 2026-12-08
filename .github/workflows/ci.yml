@@ -23,9 +23,30 @@ jobs:
           flutter-version: 3.47.5
           channel: stable
           cache: true
+      - name: Install hottest
+        run: |
+          HOTTEST_VERSION=0.1.0 HOTTEST_NO_MODIFY_PATH=1 sh -c 'curl -fsSL https://raw.githubusercontent.com/passsy/hottest/main/install.sh | sh'
+          echo "$HOME/.hottest/bin" >> "$GITHUB_PATH"
+      - name: Restore hottest kernel cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/hottest
+          key: hottest-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}-${{ github.run_id }}
+          restore-keys: |
+            hottest-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}-
+            hottest-${{ runner.os }}-
       - run: flutter pub get
       - run: flutter analyze
-      - run: flutter test
+      - name: Run tests
+        env:
+          HOTTEST_NO_UPDATE_CHECK: "1"
+        run: hottest
+      - name: Save hottest kernel cache
+        if: always() && github.ref == 'refs/heads/main'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.cache/hottest
+          key: hottest-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}-${{ github.run_id }}
       - name: Web build smoke test
         run: flutter build web --release
 
