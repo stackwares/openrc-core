@@ -1,7 +1,7 @@
 {
   "POSTHOG_ENVIRONMENT": "development",
   "POSTHOG_HOST": "https://us.i.posthog.com",
-  "POSTHOG_PROJECT_TOKEN": "phc_your_project_token",
+  "POSTHOG_PROJECT_TOKEN": "",
   "FIREBASE_ANDROID_API_KEY": "AIza...",
   "FIREBASE_ANDROID_APP_ID": "1:123456789012:android:...",
   "FIREBASE_APPLE_API_KEY": "AIza...",
