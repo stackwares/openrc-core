@@ -934,21 +934,17 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
         titleTapTooltip: 'transactions.jumpToDay'.tr(),
         contentMaxWidth: AppBreakpoints.dashboardTabMaxWidth,
         actions: [
-          HeaderIconButton(
-            icon: Icons.chevron_left_rounded,
-            tooltip: 'transactions.previousDay'.tr(),
-            onPressed: state.isLoading || prevKey == null
+          HeaderStepButtons(
+            previousTooltip: 'transactions.previousDay'.tr(),
+            nextTooltip: 'transactions.nextDay'.tr(),
+            onPrevious: state.isLoading || prevKey == null
                 ? null
                 : () => _goToDay(prevKey),
-          ),
-          HeaderIconButton(
-            icon: Icons.chevron_right_rounded,
-            tooltip: 'transactions.nextDay'.tr(),
-            onPressed: state.isLoading || !canGoNext
+            onNext: state.isLoading || !canGoNext
                 ? null
                 : () => _goToDay(nextKey),
           ),
-          const SizedBox(width: 6),
+          const SizedBox(width: 4),
           HeaderIconButton(
             icon: Icons.search_rounded,
             tooltip: 'search.open'.tr(),
@@ -1701,6 +1697,10 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
   String _daySubtitle(String dayKey) {
     try {
       final date = DateTime.parse(dayKey);
+      // Phones get the short date so it fits beside the header buttons.
+      if (context.windowSize == WindowSize.compact) {
+        return DateFormat.yMMMEd().format(date);
+      }
       return DateFormat.yMMMMEEEEd().format(date);
     } catch (_) {
       return dayKey;

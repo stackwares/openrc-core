@@ -1,5 +1,6 @@
 import 'package:flex_color_scheme/flex_color_scheme.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:openrc/features/transactions/transactions_common.dart';
@@ -50,9 +51,10 @@ void main() {
 
   Future<void> pump(
     WidgetTester tester,
-    List<RcTransaction> upcomingRows,
-  ) async {
-    tester.view.physicalSize = const Size(430, 2400);
+    List<RcTransaction> upcomingRows, {
+    double width = 430,
+  }) async {
+    tester.view.physicalSize = Size(width, 2400);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
 
@@ -132,5 +134,15 @@ void main() {
     );
     expect(find.text('Demo App'), findsOneWidget);
     expect(find.text('1 renewal'), findsOneWidget);
+  }, skip: nearMidnight);
+
+  testWidgets('a phone-width header keeps the whole day title', (tester) async {
+    await pump(tester, const [], width: 411);
+
+    final title = tester.renderObject<RenderParagraph>(find.text('Today'));
+    expect(title.didExceedMaxLines, isFalse);
+    expect(find.byTooltip('Previous day'), findsOneWidget);
+    expect(find.byTooltip('Search'), findsOneWidget);
+    expect(find.byTooltip('Settings'), findsOneWidget);
   }, skip: nearMidnight);
 }

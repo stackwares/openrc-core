@@ -148,7 +148,10 @@ class ShellHeader extends StatelessWidget implements PreferredSizeWidget {
       toolbarHeight: toolbarHeight,
       titleSpacing: inset + (onTitleTap == null ? 20 : 20 - _titleTapInset),
       title: titleRow,
-      actions: [...actions, SizedBox(width: 12 + inset)],
+      actions: [
+        ...actions,
+        SizedBox(width: 12 + inset),
+      ],
       bottom: bottom,
     );
     final maxWidth = contentMaxWidth;
@@ -202,6 +205,9 @@ class HeaderIconButton extends StatelessWidget {
             style: IconButton.styleFrom(
               fixedSize: const Size(36, 36),
               minimumSize: const Size(36, 36),
+              // The 48px default tap target spread five of these across a
+              // phone header and squeezed the title out.
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
               padding: EdgeInsets.zero,
               backgroundColor: dark
                   ? scheme.surfaceContainer
@@ -232,6 +238,67 @@ class HeaderIconButton extends StatelessWidget {
               ),
             ),
         ],
+      ),
+    );
+  }
+}
+
+/// Previous and next as one pill (e.g. day navigation), narrower than two
+/// [HeaderIconButton]s and read as one control.
+class HeaderStepButtons extends StatelessWidget {
+  const HeaderStepButtons({
+    super.key,
+    required this.previousTooltip,
+    required this.nextTooltip,
+    required this.onPrevious,
+    required this.onNext,
+  });
+
+  final String previousTooltip;
+  final String nextTooltip;
+  final VoidCallback? onPrevious;
+  final VoidCallback? onNext;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = context.colorScheme;
+    final dark = scheme.brightness == Brightness.dark;
+    final fill = dark ? scheme.surfaceContainer : scheme.surfaceContainerLowest;
+    final hairline = context.appColors.hairline;
+
+    Widget half(IconData icon, String tooltip, VoidCallback? onPressed) =>
+        IconButton(
+          tooltip: tooltip,
+          onPressed: onPressed,
+          icon: Icon(icon, size: 22),
+          style: IconButton.styleFrom(
+            fixedSize: const Size(36, 36),
+            minimumSize: const Size(36, 36),
+            tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+            padding: EdgeInsets.zero,
+            shape: const StadiumBorder(),
+            foregroundColor: scheme.onSurface,
+          ),
+        );
+
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 3),
+      child: DecoratedBox(
+        decoration: ShapeDecoration(
+          color: fill,
+          shape: StadiumBorder(side: BorderSide(color: hairline)),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            half(Icons.chevron_left_rounded, previousTooltip, onPrevious),
+            SizedBox(
+              height: 16,
+              child: VerticalDivider(width: 1, thickness: 1, color: hairline),
+            ),
+            half(Icons.chevron_right_rounded, nextTooltip, onNext),
+          ],
+        ),
       ),
     );
   }
