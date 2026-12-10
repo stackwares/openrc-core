@@ -116,7 +116,7 @@ Before reporting implementation work as done, run:
 
 ```sh
 flutter analyze
-hottest   # or `flutter test` if hottest is not installed
+hottest
 ```
 
 and, when `relay/` or `notifier/` changed:
