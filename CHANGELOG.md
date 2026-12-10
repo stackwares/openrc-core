@@ -18,6 +18,14 @@ All notable changes to OpenRC are listed here. The format follows
 
 ### Added
 
+- Home: see more than one day. Tap the title and switch to Range to pick
+  a preset (last 7, 30 or 90 days, this month, last month) or any range of up
+  to 92 days on a calendar. The range shows its total against the previous
+  period, the average per day, a bar per day, counts, a breakdown and every
+  transaction grouped by day. The arrows step by period. On phones the
+  previous and next arrows and quick picks now sit in a second header row,
+  which leaves the title room to fit.
+
 - Upcoming: a "Coming up" card on the Revenue tab and a screen for the next
   7 or 30 days, with renewals, trials about to convert, trials ending and
   subscriptions set to expire, each day's expected charges, and the revenue

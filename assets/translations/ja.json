@@ -1068,6 +1068,41 @@
       "product": "製品",
       "expires": "有効期限",
       "type": "種類"
+    },
+    "range": {
+      "apply": "期間を表示",
+      "averagePerDay": "1日あたりの平均",
+      "dayCount": {
+        "other": "{} 日間"
+      },
+      "end": "終了",
+      "hintEnd": "最後の日をタップしてください（最大 {max} 日間）。",
+      "hintStart": "最初の日をタップしてください。",
+      "last30Days": "過去30日間",
+      "last7Days": "過去7日間",
+      "last90Days": "過去90日間",
+      "lastMonth": "先月",
+      "loadRest": "残りを読み込む",
+      "loading": "{total} 日中 {loaded} 日を読み込み中…",
+      "modeDay": "日",
+      "modeRange": "期間",
+      "nextPeriod": "次の期間",
+      "noTransactions": "この期間の取引はありません。",
+      "openDay": "この日を開く",
+      "partial": "{total} 日中 {loaded} 日のみ読み込み済み",
+      "pickDates": "日付を選択",
+      "pickDay": "日を選択",
+      "previousDays": {
+        "other": "前の {} 日間"
+      },
+      "previousNotLoaded": "前の期間はまだ読み込まれていません",
+      "previousPeriod": "前の期間",
+      "sheetTitle": "日付を選択",
+      "showDay": "この日を表示",
+      "showDays": "{count} 日間を表示",
+      "start": "開始",
+      "thisMonth": "今月",
+      "vsPrevious": "{period} との比較"
     }
   },
   "agent": {
@@ -1147,7 +1182,8 @@
       "metric": "{range} の {metric} を説明",
       "payout": "次の入金がこの金額になる理由と、入金日はいつ？",
       "transaction": "この{type}はどうなっていますか？",
-      "sale": "この売上はどうなっていますか？"
+      "sale": "この売上はどうなっていますか？",
+      "dateRange": "{range} の売上を説明"
     },
     "contextLabels": {
       "sale": "売上",
@@ -1398,5 +1434,29 @@
       "secretHint": "このヘッダーを持つ人は誰でも、あなたのデバイスに通知を送信できます。RevenueCat にのみ貼り付けてください。",
       "openRevenueCat": "RevenueCat を開く"
     }
+  },
+  "search": {
+    "clear": "検索をクリア",
+    "customer": "顧客",
+    "customerNotFound": "{project} にこのIDの顧客はいません。",
+    "emptyBody": "ストアの取引ID、顧客ID、製品、プロジェクト、ストア、国を入力してください。顧客IDを貼り付けると、ここに売上が読み込まれていない顧客でも RevenueCat で検索できます。",
+    "emptyTitle": "取引と顧客を検索",
+    "hint": "取引ID、顧客、製品…",
+    "inProject": "対象",
+    "loadedCount": {
+      "zero": "取引はまだ読み込まれていません",
+      "one": "読み込み済みの取引 {} 件を検索中",
+      "other": "読み込み済みの取引 {} 件を検索中"
+    },
+    "lookUpCustomer": "顧客を検索",
+    "matches": {
+      "one": "{} 件一致",
+      "other": "{} 件一致"
+    },
+    "matchesCapped": "{total} 件中 {shown} 件を表示",
+    "noMatches": "一致する読み込み済みの取引はありません",
+    "open": "検索",
+    "pickProject": "プロジェクトを選択",
+    "scopeNote": "検索できるのは、アプリにすでに読み込まれた取引のみです（ホームで開いた日と、今後の予定で読み込んだ期間）。古い売上は、顧客を検索してください。"
   }
 }

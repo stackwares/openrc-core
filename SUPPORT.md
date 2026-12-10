@@ -1,7 +1,7 @@
 # OpenRC — Support knowledge
 
 > Reference for customer support agents. Answer from this file first; read the code only if it
-> doesn't cover the question. Last verified: version 1.0.4+11, commit f6ae6a9, 2026-11-17.
+> doesn't cover the question. Last verified: version 1.0.4+12, commit 9172907, 2026-12-11.
 
 ## At a glance
 - **What it is:** a free, open-source (MIT) dashboard for a developer's own
@@ -27,7 +27,19 @@
 ### Home (transactions)
 - The first tab, `Home`, lists the day's transactions with app icons, product, country and store,
   a running total against yesterday and a seven-day strip. Step days with the previous/next arrows
-  in the header, or tap the title (`Go to a day`) to pick a date.
+  in the header, or tap the title (`Choose dates`) to pick a date. On phones the arrows sit in a
+  second header row with quick picks between them (`Today`, `Yesterday`, `7 days`, `30 days`,
+  `This month`, `Last month`, `90 days`, and `Pick dates`, which opens `Choose dates`).
+- **Date ranges:** in `Choose dates`, switch to `Range` for several days at once. Presets apply in
+  one tap (`Last 7 days`, `Last 30 days`, `This month`, `Last month`, `Last 90 days`); for any
+  other range, tap the first and last day in the calendar, then `Show N days`. Ranges go up to 92
+  days and never past today. The view shows the range's total against the previous period of the
+  same length, the average per day, a bar per day (tap one to open that day), counts, breakdown and
+  every transaction grouped by day (tap a day's header to open it). The header arrows then step by
+  period (by month for calendar months). Preset ranges move with the date. The total appears once
+  every day in the range has loaded; for a very busy range, loading pauses with
+  `Only N of M days loaded` and `Load the rest`. To go back to one day, pick `Day` in `Choose dates`
+  or tap a bar.
 - Filter by project, store and country; filter by type (new subscriptions, renewals, trials,
   conversions, refunds, cancellations). Tap a transaction for its details (customer, entitlements,
   history).
@@ -287,7 +299,8 @@ Bottom of Settings: `Version x.y.z (build)`.
 ## Recent changes
 The CHANGELOG has a single `[Unreleased]` section and no dated version entries; versions below come
 from commit messages.
-- Unreleased (after 1.0.4): search by transaction/customer/product ID with customer lookup;
+- Unreleased (after 1.0.4): date ranges on Home (presets and a custom range calendar);
+  search by transaction/customer/product ID with customer lookup;
   `Coming up` / `Upcoming` projections and look-ahead days on Home; auto-refresh after five minutes
   away and after a push; notifications in another currency also show the US dollar amount; fix for
   enabling notifications on projects with many named products.

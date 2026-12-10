@@ -125,11 +125,13 @@ void openAskTab(
 }
 
 void openAskAboutSelectedDay(WidgetRef ref) {
+  final state = ref.read(transactionsProvider);
+  final range = state.selectedRange;
   openAskTab(
     ref,
-    context: AskPrefills.selectedDay(
-      ref.read(transactionsProvider).selectedDayKey,
-    ),
+    context: range == null
+        ? AskPrefills.selectedDay(state.selectedDayKey)
+        : AskPrefills.dateRange(range.dates(withYear: true)),
   );
 }
 

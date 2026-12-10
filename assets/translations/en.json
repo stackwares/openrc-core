@@ -1359,7 +1359,44 @@
       "expires": "Expires",
       "type": "Type"
     },
-    "stripDayExpected": "{date}: about {amount} expected"
+    "stripDayExpected": "{date}: about {amount} expected",
+    "range": {
+      "sheetTitle": "Choose dates",
+      "modeDay": "Day",
+      "modeRange": "Range",
+      "last7Days": "Last 7 days",
+      "last30Days": "Last 30 days",
+      "thisMonth": "This month",
+      "lastMonth": "Last month",
+      "last90Days": "Last 90 days",
+      "start": "Start",
+      "end": "End",
+      "pickDay": "Pick a day",
+      "hintStart": "Tap the first day.",
+      "hintEnd": "Now tap the last day (up to {max} days).",
+      "dayCount": {
+        "one": "{} day",
+        "other": "{} days"
+      },
+      "apply": "Show range",
+      "showDay": "Show this day",
+      "showDays": "Show {count} days",
+      "previousPeriod": "Previous period",
+      "nextPeriod": "Next period",
+      "previousDays": {
+        "one": "previous day",
+        "other": "previous {} days"
+      },
+      "vsPrevious": "vs {period}",
+      "previousNotLoaded": "Previous period not loaded yet",
+      "loading": "Loading {loaded} of {total} days…",
+      "partial": "Only {loaded} of {total} days loaded",
+      "loadRest": "Load the rest",
+      "averagePerDay": "Average per day",
+      "noTransactions": "No transactions in this range.",
+      "openDay": "Opens this day",
+      "pickDates": "Pick dates"
+    }
   },
   "agent": {
     "setup": {
@@ -1414,7 +1451,8 @@
       "metric": "Explain {metric} over {range}",
       "payout": "Why is this the next payout amount, and when does it land?",
       "transaction": "What's going on with this {type}?",
-      "sale": "What's going on with this sale?"
+      "sale": "What's going on with this sale?",
+      "dateRange": "Explain my sales from {range}"
     },
     "contextLabels": {
       "sale": "Sale",

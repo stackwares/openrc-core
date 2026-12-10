@@ -1068,6 +1068,41 @@
       "product": "Produk",
       "expires": "Berakhir",
       "type": "Jenis"
+    },
+    "range": {
+      "apply": "Tampilkan rentang",
+      "averagePerDay": "Rata-rata per hari",
+      "dayCount": {
+        "other": "{} hari"
+      },
+      "end": "Akhir",
+      "hintEnd": "Sekarang ketuk hari terakhir (maksimal {max} hari).",
+      "hintStart": "Ketuk hari pertama.",
+      "last30Days": "30 hari terakhir",
+      "last7Days": "7 hari terakhir",
+      "last90Days": "90 hari terakhir",
+      "lastMonth": "Bulan lalu",
+      "loadRest": "Muat sisanya",
+      "loading": "Memuat {loaded} dari {total} hari…",
+      "modeDay": "Hari",
+      "modeRange": "Rentang",
+      "nextPeriod": "Periode berikutnya",
+      "noTransactions": "Tidak ada transaksi dalam rentang ini.",
+      "openDay": "Buka hari ini",
+      "partial": "Hanya {loaded} dari {total} hari yang dimuat",
+      "pickDates": "Pilih tanggal",
+      "pickDay": "Pilih hari",
+      "previousDays": {
+        "other": "{} hari sebelumnya"
+      },
+      "previousNotLoaded": "Periode sebelumnya belum dimuat",
+      "previousPeriod": "Periode sebelumnya",
+      "sheetTitle": "Pilih tanggal",
+      "showDay": "Tampilkan hari ini",
+      "showDays": "Tampilkan {count} hari",
+      "start": "Mulai",
+      "thisMonth": "Bulan ini",
+      "vsPrevious": "vs {period}"
     }
   },
   "agent": {
@@ -1147,7 +1182,8 @@
       "metric": "Jelaskan {metric} selama {range}",
       "payout": "Mengapa jumlah payout berikutnya seperti ini, dan kapan cair?",
       "transaction": "Ada apa dengan {type} ini?",
-      "sale": "Ada apa dengan penjualan ini?"
+      "sale": "Ada apa dengan penjualan ini?",
+      "dateRange": "Jelaskan penjualan saya dari {range}"
     },
     "contextLabels": {
       "sale": "Penjualan",
@@ -1398,5 +1434,26 @@
       "secretHint": "Siapa pun yang memiliki header ini dapat mengirim notifikasi ke perangkat Anda. Tempelkan hanya ke RevenueCat.",
       "openRevenueCat": "Buka RevenueCat"
     }
+  },
+  "search": {
+    "clear": "Hapus pencarian",
+    "customer": "Pelanggan",
+    "customerNotFound": "Tidak ada pelanggan dengan ID ini di {project}.",
+    "emptyBody": "Ketik ID transaksi toko, ID pelanggan, produk, proyek, toko, atau negara. Tempel ID pelanggan untuk mencarinya di RevenueCat, termasuk pelanggan tanpa penjualan yang dimuat di sini.",
+    "emptyTitle": "Cari transaksi dan pelanggan",
+    "hint": "ID transaksi, pelanggan, produk…",
+    "inProject": "Di",
+    "loadedCount": {
+      "other": "Mencari di {} transaksi yang dimuat"
+    },
+    "lookUpCustomer": "Cari pelanggan",
+    "matches": {
+      "other": "{} hasil"
+    },
+    "matchesCapped": "Menampilkan {shown} dari {total} hasil",
+    "noMatches": "Tidak ada transaksi yang dimuat yang cocok",
+    "open": "Cari",
+    "pickProject": "Pilih proyek",
+    "scopeNote": "Hanya mencari transaksi yang sudah dimuat di aplikasi: hari yang dibuka di Beranda dan jangka waktu yang dimuat untuk Mendatang. Untuk penjualan yang lebih lama, cari pelanggannya."
   }
 }

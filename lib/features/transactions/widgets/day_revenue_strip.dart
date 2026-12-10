@@ -33,6 +33,9 @@ class DayRevenueStrip extends StatelessWidget {
     required this.formatAmount,
     this.onDaySelected,
     this.barAreaHeight = 44,
+    this.showDayLabels = true,
+    this.barGap = 6,
+    this.accentAll = false,
   });
 
   final List<DayRevenueStripDay> days;
@@ -42,6 +45,16 @@ class DayRevenueStrip extends StatelessWidget {
   final String Function(double amount) formatAmount;
   final ValueChanged<String>? onDaySelected;
   final double barAreaHeight;
+
+  /// Weekday initial under each bar; off for long ranges, where they don't
+  /// fit.
+  final bool showDayLabels;
+
+  /// Space between bars.
+  final double barGap;
+
+  /// Every bar in the accent color (a range: all its days are picked).
+  final bool accentAll;
 
   @override
   Widget build(BuildContext context) {
@@ -90,7 +103,7 @@ class DayRevenueStrip extends StatelessWidget {
                       ? null
                       : () => onDaySelected!(d.dayKey),
                   child: Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 3),
+                    padding: EdgeInsets.symmetric(horizontal: barGap / 2),
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
@@ -107,7 +120,14 @@ class DayRevenueStrip extends StatelessWidget {
                               ),
                               duration: reduceMotion
                                   ? Duration.zero
-                                  : Duration(milliseconds: 420 + i * 45),
+                                  : Duration(
+                                      milliseconds:
+                                          420 +
+                                          i *
+                                              (days.length <= 7
+                                                  ? 45
+                                                  : 315 ~/ days.length),
+                                    ),
                               curve: Curves.easeOutCubic,
                               builder: (context, height, _) => SizedBox(
                                 height: height,
@@ -118,7 +138,9 @@ class DayRevenueStrip extends StatelessWidget {
                                       : const Duration(milliseconds: 220),
                                   decoration: BoxDecoration(
                                     color: _barColor(context, d),
-                                    borderRadius: BorderRadius.circular(4),
+                                    borderRadius: BorderRadius.circular(
+                                      barGap < 4 ? 2 : 4,
+                                    ),
                                     border: d.projected
                                         ? Border.all(
                                             color: _outlineColor(context, d),
@@ -131,20 +153,22 @@ class DayRevenueStrip extends StatelessWidget {
                             ),
                           ),
                         ),
-                        const SizedBox(height: 6),
-                        Text(
-                          weekday.format(d.date),
-                          style: context.textTheme.labelSmall?.copyWith(
-                            color: d.dayKey == selectedDayKey
-                                ? scheme.onSurface
-                                : scheme.onSurfaceVariant.withValues(
-                                    alpha: d.total == null ? 0.5 : 1,
-                                  ),
-                            fontWeight: d.dayKey == selectedDayKey
-                                ? FontWeight.w700
-                                : FontWeight.w500,
+                        if (showDayLabels) ...[
+                          const SizedBox(height: 6),
+                          Text(
+                            weekday.format(d.date),
+                            style: context.textTheme.labelSmall?.copyWith(
+                              color: d.dayKey == selectedDayKey
+                                  ? scheme.onSurface
+                                  : scheme.onSurfaceVariant.withValues(
+                                      alpha: d.total == null ? 0.5 : 1,
+                                    ),
+                              fontWeight: d.dayKey == selectedDayKey
+                                  ? FontWeight.w700
+                                  : FontWeight.w500,
+                            ),
                           ),
-                        ),
+                        ],
                       ],
                     ),
                   ),
@@ -171,6 +195,7 @@ class DayRevenueStrip extends StatelessWidget {
     }
     if (d.dayKey == selectedDayKey) return scheme.primary;
     if (d.total == null) return context.appColors.hairline;
+    if (accentAll) return scheme.primary.withValues(alpha: 0.75);
     return scheme.onSurfaceVariant.withValues(alpha: 0.32);
   }
 

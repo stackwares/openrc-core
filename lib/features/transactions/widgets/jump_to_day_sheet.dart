@@ -20,7 +20,7 @@ Future<DateTime?> showJumpToDaySheet(
   return showAdaptiveSheet<DateTime>(
     context: context,
     dialogMaxWidth: 420,
-    builder: (_) => _JumpToDaySheet(
+    builder: (_) => JumpToDayPanel(
       selectedDay: selectedDay,
       firstDay: firstDay,
       lastDay: lastDay,
@@ -28,12 +28,27 @@ Future<DateTime?> showJumpToDaySheet(
   );
 }
 
-class _JumpToDaySheet extends StatefulWidget {
-  const _JumpToDaySheet({
+/// The body of [showJumpToDaySheet]: quick picks and a calendar. Tapping a
+/// day reports it to [onPicked] (closes the sheet with it by default).
+class JumpToDayPanel extends StatefulWidget {
+  const JumpToDayPanel({
+    super.key,
     required this.selectedDay,
     this.firstDay,
     this.lastDay,
+    this.onPicked,
+    this.showTitle = true,
+    this.highlightSelected = true,
   });
+
+  final ValueChanged<DateTime>? onPicked;
+
+  /// Off when the panel sits under a header of its own.
+  final bool showTitle;
+
+  /// Off when [selectedDay] is only where the calendar opens (a range is
+  /// shown, not that day).
+  final bool highlightSelected;
 
   final DateTime selectedDay;
   final DateTime? firstDay;
@@ -42,10 +57,10 @@ class _JumpToDaySheet extends StatefulWidget {
   final DateTime? lastDay;
 
   @override
-  State<_JumpToDaySheet> createState() => _JumpToDaySheetState();
+  State<JumpToDayPanel> createState() => _JumpToDayPanelState();
 }
 
-class _JumpToDaySheetState extends State<_JumpToDaySheet> {
+class _JumpToDayPanelState extends State<JumpToDayPanel> {
   /// Set while a year pick moves the calendar: the picker reports the new
   /// date in the same call, and that shouldn't close the sheet.
   bool _monthJustMoved = false;
@@ -57,7 +72,16 @@ class _JumpToDaySheetState extends State<_JumpToDaySheet> {
 
   void _onDateChanged(DateTime day) {
     if (_monthJustMoved) return;
-    Navigator.of(context).pop(DateUtils.dateOnly(day));
+    _pick(DateUtils.dateOnly(day));
+  }
+
+  void _pick(DateTime day) {
+    final onPicked = widget.onPicked;
+    if (onPicked != null) {
+      onPicked(day);
+    } else {
+      Navigator.of(context).pop(day);
+    }
   }
 
   @override
@@ -107,18 +131,19 @@ class _JumpToDaySheetState extends State<_JumpToDaySheet> {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(
-              AppSpace.lg,
-              0,
-              AppSpace.lg,
-              AppSpace.sm,
+          if (widget.showTitle)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(
+                AppSpace.lg,
+                0,
+                AppSpace.lg,
+                AppSpace.sm,
+              ),
+              child: Text(
+                'transactions.jumpToDay'.tr(),
+                style: tt.titleLarge?.copyWith(fontWeight: FontWeight.w800),
+              ),
             ),
-            child: Text(
-              'transactions.jumpToDay'.tr(),
-              style: tt.titleLarge?.copyWith(fontWeight: FontWeight.w800),
-            ),
-          ),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: AppSpace.gutter),
             child: Wrap(
@@ -129,9 +154,11 @@ class _JumpToDaySheetState extends State<_JumpToDaySheet> {
                   if (!day.isBefore(first))
                     ChoiceChip(
                       label: Text(label, style: tt.labelLarge),
-                      selected: DateUtils.isSameDay(day, selected),
+                      selected:
+                          widget.highlightSelected &&
+                          DateUtils.isSameDay(day, selected),
                       showCheckmark: false,
-                      onSelected: (_) => Navigator.of(context).pop(day),
+                      onSelected: (_) => _pick(day),
                     ),
               ],
             ),

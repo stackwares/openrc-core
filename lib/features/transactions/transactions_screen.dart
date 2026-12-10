@@ -17,10 +17,12 @@ import 'package:openrc/features/ask/widgets/ask_context_chip.dart';
 import 'package:openrc/features/settings/settings_screen.dart';
 import 'package:openrc/features/revenue/revenue_next_payday_proceeds.dart';
 import 'package:openrc/features/revenue/widgets/revenue_insights_list.dart';
+import 'package:openrc/features/transactions/home_range.dart';
 import 'package:openrc/features/transactions/transactions_common.dart';
 import 'package:openrc/features/transactions/widgets/active_filters_row.dart';
 import 'package:openrc/features/transactions/widgets/day_revenue_strip.dart';
-import 'package:openrc/features/transactions/widgets/jump_to_day_sheet.dart';
+import 'package:openrc/features/transactions/widgets/home_period_bar.dart';
+import 'package:openrc/features/transactions/widgets/home_period_sheet.dart';
 import 'package:openrc/features/transactions/widgets/transaction_list_sort_menu.dart';
 import 'package:openrc/features/transactions/widgets/transactions_filter_bar.dart';
 import 'package:openrc/features/transactions/widgets/transactions_table.dart';
@@ -39,6 +41,7 @@ import 'package:openrc/services/widget_data_channel.dart';
 import 'package:openrc/services/transaction_list_sort_store.dart';
 import 'package:openrc/services/rc_account_projects_provider.dart';
 import 'package:openrc/models/rc_transaction.dart';
+import 'package:openrc/models/transaction_list_sort_mode.dart';
 import 'package:openrc/models/rc_transaction_derived.dart';
 import 'package:openrc/services/rc_api_service.dart';
 import 'package:openrc/services/telemetry.dart';
@@ -85,6 +88,17 @@ class TransactionsState {
   /// A [dayRuns] page is in flight.
   final bool isLoadingDay;
 
+  /// Several days at once instead of [selectedDayKey]; null in day view.
+  final HomeRange? selectedRange;
+
+  /// Pages for [selectedRange] are on the way.
+  final bool isLoadingRange;
+
+  /// [selectedRange] stopped loading before every day was in (page budget
+  /// spent or a request failed); [TransactionsNotifier.continueRangeLoad]
+  /// picks it up again.
+  final bool rangePaused;
+
   const TransactionsState({
     required this.selectedDayKey,
     this.grouped = const {},
@@ -100,6 +114,9 @@ class TransactionsState {
     this.jumpedDays = const {},
     this.dayRuns = const [],
     this.isLoadingDay = false,
+    this.selectedRange,
+    this.isLoadingRange = false,
+    this.rangePaused = false,
   });
 
   TransactionsState copyWith({
@@ -117,6 +134,10 @@ class TransactionsState {
     Map<String, List<RcTransaction>>? jumpedDays,
     List<TransactionsDayRun>? dayRuns,
     bool? isLoadingDay,
+    HomeRange? selectedRange,
+    bool clearRange = false,
+    bool? isLoadingRange,
+    bool? rangePaused,
   }) => TransactionsState(
     selectedDayKey: selectedDayKey ?? this.selectedDayKey,
     grouped: grouped ?? this.grouped,
@@ -132,6 +153,9 @@ class TransactionsState {
     jumpedDays: jumpedDays ?? this.jumpedDays,
     dayRuns: dayRuns ?? this.dayRuns,
     isLoadingDay: isLoadingDay ?? this.isLoadingDay,
+    selectedRange: clearRange ? null : (selectedRange ?? this.selectedRange),
+    isLoadingRange: isLoadingRange ?? this.isLoadingRange,
+    rangePaused: rangePaused ?? this.rangePaused,
   );
 
   /// Oldest day the pages back from today have reached (maybe partial).
@@ -151,6 +175,27 @@ class TransactionsState {
     final oldest = oldestLoadedDayKey;
     if (oldest != null && dayKey.compareTo(oldest) > 0) return true;
     return dayRuns.any((run) => run.covers(dayKey));
+  }
+
+  /// Newest day of [range] that isn't complete yet; null once all are.
+  String? firstIncompleteDayIn(HomeRange range) {
+    for (final key in range.dayKeysNewestFirst) {
+      if (!isDayFullyLoaded(key)) return key;
+    }
+    return null;
+  }
+
+  bool isRangeFullyLoaded(HomeRange range) =>
+      firstIncompleteDayIn(range) == null;
+
+  /// Days of [range] that are complete, counted from its newest day.
+  int loadedDaysIn(HomeRange range) {
+    var n = 0;
+    for (final key in range.dayKeysNewestFirst) {
+      if (!isDayFullyLoaded(key)) break;
+      n++;
+    }
+    return n;
   }
 
   /// Every loaded day for the day view: [grouped] plus [jumpedDays].
@@ -365,10 +410,130 @@ class TransactionsNotifier extends StateNotifier<TransactionsState> {
   /// Upper bound of pages fetched to reach a day picked by day navigation.
   static const int _maxPagesPerDayJump = 10;
 
+  /// Upper bound of pages fetched for a range before it pauses and asks.
+  static const int _maxPagesPerRangeLoad = 40;
+
+  /// Opens [dayKey] in day view (leaving a range, if one is shown).
   void setSelectedDayKey(String dayKey) {
-    if (!isIsoCalendarDayKey(dayKey) || dayKey == state.selectedDayKey) return;
-    state = state.copyWith(selectedDayKey: dayKey, error: null);
+    if (!isIsoCalendarDayKey(dayKey)) return;
+    if (dayKey == state.selectedDayKey && state.selectedRange == null) return;
+    state = state.copyWith(
+      selectedDayKey: dayKey,
+      clearRange: true,
+      isLoadingRange: false,
+      rangePaused: false,
+      error: null,
+    );
     unawaited(_loadDay(dayKey));
+  }
+
+  /// Shows [range] instead of a single day and loads every day in it.
+  void setRange(HomeRange range) {
+    if (range == state.selectedRange) return;
+    state = state.copyWith(
+      selectedRange: range,
+      // Back to the range's newest day when the range is closed.
+      selectedDayKey: range.endKey,
+      rangePaused: false,
+      error: null,
+    );
+    unawaited(_loadRange(range));
+  }
+
+  /// Back to day view on the range's newest day.
+  void clearRange() {
+    final range = state.selectedRange;
+    if (range == null) return;
+    setSelectedDayKey(range.endKey);
+  }
+
+  /// Loads the rest of a range that paused.
+  void continueRangeLoad() {
+    final range = state.selectedRange;
+    if (range == null || state.isLoadingRange) return;
+    unawaited(_loadRange(range));
+  }
+
+  /// Rolls a preset range forward when the date changed since it was picked.
+  void _refreshPresetRange() {
+    final range = state.selectedRange;
+    if (range == null) return;
+    final today = range.resolvedOn(DateTime.now());
+    if (today != range) {
+      state = state.copyWith(
+        selectedRange: today,
+        selectedDayKey: today.endKey,
+      );
+    }
+  }
+
+  /// Bumped per [_loadRange]: a newer range (or a refresh) retires the
+  /// loop that was running.
+  int _rangeLoadGeneration = 0;
+
+  /// Fetches pages until every day of [range] is complete, newest day
+  /// first, within [_maxPagesPerRangeLoad]. Days next to what's loaded page
+  /// back from today; days further back get their own run (see [_loadDay]).
+  Future<void> _loadRange(HomeRange range) async {
+    if (state.isLoading) return;
+    final rangeGen = ++_rangeLoadGeneration;
+    final gen = _backfillGeneration;
+    bool current() =>
+        mounted &&
+        rangeGen == _rangeLoadGeneration &&
+        gen == _backfillGeneration &&
+        !state.isLoading &&
+        state.selectedRange == range;
+    if (state.isRangeFullyLoaded(range)) {
+      state = state.copyWith(isLoadingRange: false, rangePaused: false);
+      return;
+    }
+    state = state.copyWith(isLoadingRange: true, rangePaused: false);
+    var pages = 0;
+    var failed = false;
+    try {
+      while (pages < _maxPagesPerRangeLoad && current()) {
+        final dayKey = state.firstIncompleteDayIn(range);
+        if (dayKey == null) break;
+        final oldest = state.oldestLoadedDayKey;
+        final edge = oldest == null ? null : _previousCalendarDayKey(oldest);
+        if (edge == null || dayKey.compareTo(edge) >= 0) {
+          // Pages back from today share one slot with the Revenue tab's
+          // backfill: wait for its page, which may finish this day anyway.
+          if (state.isLoadingMore) {
+            await Future<void>.delayed(const Duration(milliseconds: 24));
+            continue;
+          }
+          final ok = await _performFetchMorePage(
+            requestContext: 'transactions:range',
+          );
+          if (!ok) {
+            if (mounted && state.isLoadingMore) continue;
+            failed = true;
+            break;
+          }
+        } else {
+          final run =
+              state.dayRuns.where((r) => r.reaches(dayKey)).firstOrNull ??
+              TransactionsDayRun.endOf(dayKey);
+          if (await _fetchRunPage(run, gen) == null) {
+            failed = true;
+            break;
+          }
+        }
+        pages++;
+      }
+    } finally {
+      if (mounted && rangeGen == _rangeLoadGeneration) {
+        final done =
+            state.selectedRange == null ||
+            state.isRangeFullyLoaded(state.selectedRange!);
+        state = state.copyWith(
+          isLoadingRange: false,
+          rangePaused: !done && (failed || pages >= _maxPagesPerRangeLoad),
+        );
+      }
+    }
   }
 
   /// Loads [dayKey] if it isn't complete. Days at the edge of what's loaded
@@ -397,7 +562,7 @@ class TransactionsNotifier extends StateNotifier<TransactionsState> {
       if (dayKey != state.selectedDayKey || state.isDayFullyLoaded(dayKey)) {
         return;
       }
-      while (state.isLoadingMore && gen == _backfillGeneration && mounted) {
+      while (mounted && gen == _backfillGeneration && state.isLoadingMore) {
         await Future<void>.delayed(const Duration(milliseconds: 24));
       }
       if (!mounted ||
@@ -520,6 +685,8 @@ class TransactionsNotifier extends StateNotifier<TransactionsState> {
       isLoading: true,
       isLoadingMore: false,
       isLoadingDay: false,
+      isLoadingRange: false,
+      rangePaused: false,
       error: null,
       realtimeLoadStep: 0,
       realtimeLoadComplete: false,
@@ -571,7 +738,13 @@ class TransactionsNotifier extends StateNotifier<TransactionsState> {
       if (hasMorePages && !preloadBoundaryMet && gen == _backfillGeneration) {
         unawaited(backfillIncompleteCalendarDays(gen, true));
       }
-      if (hasMorePages) unawaited(_loadDay(state.selectedDayKey));
+      _refreshPresetRange();
+      final range = state.selectedRange;
+      if (range != null) {
+        unawaited(_loadRange(range));
+      } else if (hasMorePages) {
+        unawaited(_loadDay(state.selectedDayKey));
+      }
     } on DioException catch (e) {
       if (!mounted || gen != _backfillGeneration) return;
       Telemetry.dataLoaded(
@@ -676,6 +849,8 @@ class TransactionsNotifier extends StateNotifier<TransactionsState> {
   /// there's nothing to page in.
   Future<void> fetchMore() async {
     if (state.isLoading || state.isLoadingMore || state.isLoadingDay) return;
+    // A range loads itself (and pauses on purpose); see [continueRangeLoad].
+    if (state.selectedRange != null) return;
     await _loadDay(state.selectedDayKey);
   }
 
@@ -882,6 +1057,11 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
   /// What the filter sheet offers: the day's sales, or for a day ahead, the
   /// subscriptions due on it.
   List<RcTransaction> _filterSourceFor(TransactionsState state) {
+    final range = state.selectedRange;
+    if (range != null) {
+      final days = state.dayView;
+      return [for (final k in range.dayKeysNewestFirst) ...?days[k]];
+    }
     final key = state.selectedDayKey;
     if (key.compareTo(localTodayDayKey()) > 0) {
       final events = ref.read(
@@ -925,26 +1105,63 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
     final nextKey = _nextCalendarDayKey(selectedKey);
     final canGoNext =
         nextKey != null && nextKey.compareTo(upcomingLastDayKey()) <= 0;
+    final range = state.selectedRange;
+    final prevRange = range?.shifted(-1);
+    final nextRange = range?.shifted(1);
+
+    final VoidCallback? onPrevious;
+    final VoidCallback? onNext;
+    if (range != null) {
+      onPrevious = state.isLoading || prevRange == null
+          ? null
+          : () => _showRange(prevRange);
+      onNext = state.isLoading || nextRange == null
+          ? null
+          : () => _showRange(nextRange);
+    } else {
+      onPrevious = state.isLoading || prevKey == null
+          ? null
+          : () => _goToDay(prevKey);
+      onNext = state.isLoading || !canGoNext ? null : () => _goToDay(nextKey);
+    }
+
+    final previousTooltip = range == null
+        ? 'transactions.previousDay'.tr()
+        : 'transactions.range.previousPeriod'.tr();
+    final nextTooltip = range == null
+        ? 'transactions.nextDay'.tr()
+        : 'transactions.range.nextPeriod'.tr();
+    // Phones: the period gets a row of its own, so the title keeps its room.
+    final compact = context.windowSize == WindowSize.compact;
 
     return Scaffold(
       appBar: ShellHeader(
-        title: _dayTitle(selectedKey),
-        subtitle: _daySubtitle(selectedKey),
-        onTitleTap: () => _pickDay(selectedKey),
-        titleTapTooltip: 'transactions.jumpToDay'.tr(),
+        title: range == null ? _dayTitle(selectedKey) : range.title(),
+        subtitle: range == null
+            ? _daySubtitle(selectedKey)
+            : _rangeSubtitle(range),
+        onTitleTap: _pickPeriod,
+        titleTapTooltip: 'transactions.range.sheetTitle'.tr(),
         contentMaxWidth: AppBreakpoints.dashboardTabMaxWidth,
+        bottom: compact
+            ? HomePeriodBar(
+                options: _periodOptions(state),
+                previousTooltip: previousTooltip,
+                nextTooltip: nextTooltip,
+                onPrevious: onPrevious,
+                onNext: onNext,
+              )
+            : null,
         actions: [
-          HeaderStepButtons(
-            previousTooltip: 'transactions.previousDay'.tr(),
-            nextTooltip: 'transactions.nextDay'.tr(),
-            onPrevious: state.isLoading || prevKey == null
-                ? null
-                : () => _goToDay(prevKey),
-            onNext: state.isLoading || !canGoNext
-                ? null
-                : () => _goToDay(nextKey),
-          ),
-          const SizedBox(width: 4),
+          if (!compact) ...[
+            HeaderStepButtons(
+              previousTooltip: previousTooltip,
+              nextTooltip: nextTooltip,
+              onPrevious: onPrevious,
+              onNext: onNext,
+            ),
+            const SizedBox(width: 4),
+          ],
           HeaderIconButton(
             icon: Icons.search_rounded,
             tooltip: 'search.open'.tr(),
@@ -972,6 +1189,61 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
       ),
       body: _buildDayTab(context, state),
     );
+  }
+
+  /// Quick picks for the phone period bar: today, yesterday, the range
+  /// presets, then the full picker (which shows what's picked when it's
+  /// none of the others).
+  List<HomePeriodOption> _periodOptions(TransactionsState state) {
+    final range = state.selectedRange;
+    final todayKey = localTodayDayKey();
+    final yesterdayKey = _previousCalendarDayKey(todayKey)!;
+    final busy = state.isLoading;
+    HomePeriodOption day(String id, String label, String key) =>
+        HomePeriodOption(
+          id: id,
+          label: label,
+          selected: range == null && state.selectedDayKey == key,
+          onTap: busy ? null : () => _goToDay(key),
+        );
+    HomePeriodOption preset(HomeRangePreset p, String label) =>
+        HomePeriodOption(
+          id: p.name,
+          label: label,
+          selected: range?.preset == p,
+          onTap: busy ? null : () => _showRange(HomeRange.preset(p)),
+        );
+    final options = [
+      day('today', 'transactions.today'.tr(), todayKey),
+      day('yesterday', 'transactions.yesterday'.tr(), yesterdayKey),
+      preset(
+        HomeRangePreset.last7Days,
+        'transactions.range.dayCount'.plural(7),
+      ),
+      preset(
+        HomeRangePreset.last30Days,
+        'transactions.range.dayCount'.plural(30),
+      ),
+      preset(HomeRangePreset.thisMonth, HomeRangePreset.thisMonth.label),
+      preset(HomeRangePreset.lastMonth, HomeRangePreset.lastMonth.label),
+      preset(
+        HomeRangePreset.last90Days,
+        'transactions.range.dayCount'.plural(90),
+      ),
+    ];
+    final other = !options.any((o) => o.selected);
+    return [
+      ...options,
+      HomePeriodOption(
+        id: 'pick',
+        icon: Icons.calendar_month_rounded,
+        label: other
+            ? (range == null ? _dayTitle(state.selectedDayKey) : range.title())
+            : 'transactions.range.pickDates'.tr(),
+        selected: other,
+        onTap: _pickPeriod,
+      ),
+    ];
   }
 
   void _clearTransactionFilters() {
@@ -1012,6 +1284,9 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
             .fetchInitial(source: 'retry'),
       );
     }
+
+    final range = state.selectedRange;
+    if (range != null) return _buildRangeTab(context, state, range);
 
     final selectedKey = state.selectedDayKey;
     final days = state.dayView;
@@ -1491,6 +1766,465 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
     );
   }
 
+  /// Several days at once: their total against the period before, a bar
+  /// per day (tap one to open it), counts, insights and every sale grouped
+  /// by day. Days load newest first; the total waits until all are in.
+  Widget _buildRangeTab(
+    BuildContext context,
+    TransactionsState state,
+    HomeRange range,
+  ) {
+    final listSort = ref.watch(transactionListSortProvider);
+    final commission = ref.watch(commissionSettingsProvider);
+    final appIncludeFilter = ref.watch(transactionsAppIncludeFilterProvider);
+    final countryFilter = ref.watch(transactionsCountryFilterProvider);
+    final platformFilter = ref.watch(transactionsPlatformFilterProvider);
+    final listFiltersActive =
+        appIncludeFilter != null ||
+        (countryFilter != null && countryFilter.isNotEmpty) ||
+        (platformFilter != null && platformFilter.isNotEmpty);
+
+    final days = state.dayView;
+    final groupedForList = filteredGroupedByTransactionMeta(
+      filteredGroupedByApps(days, appIncludeFilter),
+      countryCodes: countryFilter,
+      platforms: platformFilter,
+    );
+    final todayKey = localTodayDayKey();
+
+    // Scheduled rows on today haven't happened: they stay out of totals.
+    List<RcTransaction> happened(String dayKey) {
+      final txs = groupedForList[dayKey] ?? const <RcTransaction>[];
+      if (dayKey != todayKey) return txs;
+      return txs.where((tx) => !_isPurchaseInstantInFuture(tx)).toList();
+    }
+
+    List<RcTransaction> sectionFiltered(List<RcTransaction> txs) => txs
+        .where((tx) => transactionMatchesAnySectionFilters(tx, _sectionFilters))
+        .toList();
+
+    final keys = range.dayKeysNewestFirst;
+    final loadedDays = state.loadedDaysIn(range);
+    final loaded = loadedDays == range.dayCount;
+    final paused = !loaded && state.rangePaused && !state.isLoadingRange;
+    final loading = !loaded && !paused;
+    // Only complete days count, so a total never shows half a day.
+    final completeKeys = keys.take(loadedDays).toList();
+    final happenedByDay = {for (final k in completeKeys) k: happened(k)};
+    final allInRange = [for (final rows in happenedByDay.values) ...rows];
+    final rowsByDay = {
+      for (final e in happenedByDay.entries)
+        e.key: () {
+          final rows = sectionFiltered(e.value);
+          sortMutableTransactionList(rows, listSort);
+          return rows;
+        }(),
+    };
+    final forMetrics = [for (final rows in rowsByDay.values) ...rows];
+    final total = netRevenueSum(forMetrics, commission);
+
+    final previous = range.previousPeriod;
+    final previousTxs = loaded && state.isRangeFullyLoaded(previous)
+        ? [for (final k in previous.dayKeysNewestFirst) ...happened(k)]
+        : null;
+    final previousTotal = previousTxs == null
+        ? null
+        : netRevenueSum(sectionFiltered(previousTxs), commission);
+    final comparison = 'transactions.range.previousDays'.plural(range.dayCount);
+
+    final transactions = List.of(forMetrics);
+    sortMutableTransactionList(transactions, listSort);
+    final byDay =
+        listSort == TransactionListSortMode.purchaseNewestFirst ||
+        listSort == TransactionListSortMode.purchaseOldestFirst;
+    final filtersHideResults =
+        transactions.isEmpty &&
+        !loading &&
+        (listFiltersActive || _sectionFilters.isNotEmpty);
+
+    final allTxForTenure = days.values.expand((e) => e);
+    final subscriberEarliestPurchaseDay =
+        earliestPurchaseLocalDayBySubscriberId(allTxForTenure);
+    final subscriberEarliestPurchaseInstant =
+        earliestPurchaseLocalInstantBySubscriberId(allTxForTenure);
+
+    final dense = range.dayCount > 14;
+    final strip = DayRevenueStrip(
+      days: [
+        for (final k in keys.reversed)
+          DayRevenueStripDay(
+            dayKey: k,
+            date: DateTime.parse(k),
+            total: rowsByDay[k] == null
+                ? null
+                : netRevenueSum(rowsByDay[k]!, commission),
+          ),
+      ],
+      selectedDayKey: '',
+      formatAmount: _formatAmountForSemantics,
+      onDaySelected: state.isLoading ? null : _goToDay,
+      barAreaHeight: 56,
+      showDayLabels: !dense,
+      barGap: !dense ? 6 : (range.dayCount <= 31 ? 3 : 1.5),
+      accentAll: true,
+    );
+    final muted = context.textTheme.labelSmall?.copyWith(
+      color: context.colorScheme.onSurfaceVariant,
+      fontWeight: FontWeight.w500,
+    );
+    final stripFooter = dense
+        ? Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Row(
+              children: [
+                Text(DateFormat.MMMd().format(range.start), style: muted),
+                const Spacer(),
+                Text(DateFormat.MMMd().format(range.end), style: muted),
+              ],
+            ),
+          )
+        : null;
+
+    final progress = loading || paused
+        ? _RangeLoadProgress(
+            loadedDays: loadedDays,
+            totalDays: range.dayCount,
+            paused: paused,
+            onContinue: () =>
+                ref.read(transactionsProvider.notifier).continueRangeLoad(),
+          )
+        : null;
+    final average = loaded && range.dayCount > 1
+        ? Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Row(
+              children: [
+                Text(
+                  '${'transactions.range.averagePerDay'.tr()}  ',
+                  style: context.textTheme.bodySmall?.copyWith(
+                    color: context.colorScheme.onSurfaceVariant,
+                  ),
+                ),
+                AnimatedExactAmount(
+                  amount: total / range.dayCount,
+                  style: context.textTheme.bodySmall?.copyWith(
+                    color: context.colorScheme.onSurfaceVariant,
+                    fontWeight: FontWeight.w600,
+                    fontFeatures: AppText.tabular,
+                  ),
+                ),
+              ],
+            ),
+          )
+        : null;
+
+    final hero = _DayHeroCard(
+      label: commission.adjustmentEnabled
+          ? 'transactions.netRevenue'.tr()
+          : 'transactions.revenue'.tr(),
+      total: total,
+      previousTotal: previousTotal,
+      loading: loading,
+      caption: paused
+          ? 'transactions.range.partial'.tr(
+              namedArgs: {
+                'loaded': '$loadedDays',
+                'total': '${range.dayCount}',
+              },
+            )
+          : null,
+      loadingLabel: 'transactions.range.loading'.tr(
+        namedArgs: {'loaded': '$loadedDays', 'total': '${range.dayCount}'},
+      ),
+      vsLabel: 'transactions.range.vsPrevious'.tr(
+        namedArgs: {'period': comparison},
+      ),
+      comparison: comparison,
+      previousMissingLabel: 'transactions.range.previousNotLoaded'.tr(),
+      forecast: progress ?? average,
+      strip: strip,
+      footer: stripFooter,
+      onAsk: () => openAskTab(
+        ref,
+        context: AskPrefills.dateRange(range.dates(withYear: true)),
+      ),
+    );
+    final showBreakdown = !loading && forMetrics.isNotEmpty;
+    final counts = Skeletonizer(
+      enabled: loading && allInRange.isEmpty,
+      child: DayTypeCountSummary(
+        transactions: allInRange,
+        previousDayTransactions: previousTxs,
+        selectedFilters: _sectionFilters,
+        onFilterCellTap: _toggleSectionFilter,
+        comparison: comparison,
+      ),
+    );
+
+    final bottomPadding = mainShellFloatingTabBarScrollPadding(context);
+
+    void openTransaction(RcTransaction tx, {Object? heroTag}) {
+      openDetail(
+        context,
+        (context) => TransactionDetailScreen(transaction: tx, heroTag: heroTag),
+      );
+    }
+
+    Widget row(RcTransaction tx, int index) {
+      final key = rcTransactionDedupKey(tx);
+      final heroTag = key == null ? null : 'tx-$key';
+      return TransactionItem(
+        heroTag: heroTag,
+        key: ValueKey(key ?? '$index'),
+        transaction: tx,
+        subscriberEarliestPurchaseLocalDayById: subscriberEarliestPurchaseDay,
+        subscriberEarliestPurchaseLocalInstantById:
+            subscriberEarliestPurchaseInstant,
+        onTap: () => openTransaction(tx, heroTag: heroTag),
+      );
+    }
+
+    final noMatches = SliverToBoxAdapter(
+      child: AppStateMessage(
+        icon: Icons.filter_list_off_outlined,
+        title: 'transactions.noFilterMatches'.tr(),
+        message: 'transactions.noFilterMatchesMessage'.tr(),
+        actionLabel: 'transactions.clearFilters'.tr(),
+        actionIcon: Icons.filter_alt_off_outlined,
+        onAction: _clearTransactionFilters,
+        bottomPadding: bottomPadding,
+        shrinkWrap: true,
+      ),
+    );
+    Widget emptyCard({EdgeInsetsGeometry margin = EdgeInsets.zero}) =>
+        SliverToBoxAdapter(
+          child: AppCard(
+            margin: margin,
+            child: Text(
+              'transactions.range.noTransactions'.tr(),
+              style: context.textTheme.bodyMedium?.copyWith(
+                color: context.colorScheme.onSurfaceVariant,
+              ),
+            ),
+          ),
+        );
+
+    // Phones: each day under its own header (tap it to open the day), or
+    // one list when sorted by amount.
+    List<Widget> listSlivers() {
+      if (filtersHideResults) return [noMatches];
+      final orderedKeys =
+          listSort == TransactionListSortMode.purchaseOldestFirst
+          ? completeKeys.reversed.toList()
+          : completeKeys;
+      return [
+        SliverToBoxAdapter(
+          child: SectionHeader(
+            title: 'transactions.title'.tr(),
+            count: transactions.isEmpty ? null : '${transactions.length}',
+            trailing: transactions.length > 1
+                ? const TransactionListSortMenuButton(showLabel: true)
+                : null,
+          ),
+        ),
+        if (transactions.isEmpty && !loading)
+          emptyCard(margin: const EdgeInsets.symmetric(horizontal: 16))
+        else if (byDay)
+          for (final k in orderedKeys)
+            if (rowsByDay[k]!.isNotEmpty) ...[
+              SliverToBoxAdapter(
+                child: _RangeDayHeader(
+                  dayKey: k,
+                  count: rowsByDay[k]!.length,
+                  total: netRevenueSum(rowsByDay[k]!, commission),
+                  onTap: () => _goToDay(k),
+                ),
+              ),
+              GroupedSliverList(
+                itemCount: rowsByDay[k]!.length,
+                dividerIndent: kTransactionRowDividerIndent,
+                itemBuilder: (context, index) =>
+                    row(rowsByDay[k]![index], index),
+              ),
+            ] else
+              GroupedSliverList(
+                itemCount: transactions.length,
+                dividerIndent: kTransactionRowDividerIndent,
+                itemBuilder: (context, index) =>
+                    row(transactions[index], index).appListItemEntrance(index),
+              ),
+        if (loading)
+          const SliverToBoxAdapter(child: TransactionRowsSkeleton(rows: 3)),
+      ];
+    }
+
+    final phoneSlivers = <Widget>[
+      _activeFiltersSliver(context, state, listFiltersActive),
+      SliverPadding(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+        sliver: SliverToBoxAdapter(child: hero.appCardEntrance()),
+      ),
+      SliverPadding(
+        padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+        sliver: SliverToBoxAdapter(
+          child: counts.appCardEntrance(
+            delay: const Duration(milliseconds: 60),
+          ),
+        ),
+      ),
+      if (showBreakdown && !filtersHideResults)
+        SliverToBoxAdapter(
+          child: RealtimeRevenueInsightsList(
+            transactions: forMetrics,
+            asModalEntry: true,
+            cardMargin: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+          ).appCardEntrance(delay: const Duration(milliseconds: 100)),
+        ),
+      ...listSlivers(),
+    ];
+
+    List<Widget> dashboardSlivers(double tableWidth) => [
+      SliverToBoxAdapter(
+        child: TransactionsFilterBar(
+          transactions: [for (final k in keys) ...?days[k]],
+          onOpenAllFilters: () => _showAppFilterSheet(context, state),
+          sectionFilters: _sectionFilters,
+          onRemoveSection: _toggleSectionFilter,
+          onClearSections: () => setState(() => _sectionFilters = {}),
+        ),
+      ),
+      SliverPadding(
+        padding: const EdgeInsets.only(top: AppSpace.xs),
+        sliver: SliverToBoxAdapter(
+          child: showBreakdown && !filtersHideResults
+              ? IntrinsicHeight(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Expanded(flex: 5, child: hero),
+                      const SizedBox(width: AppSpace.sm),
+                      Expanded(
+                        flex: 4,
+                        child: RealtimeRevenueInsightsList(
+                          transactions: forMetrics,
+                          asModalEntry: true,
+                          cardMargin: EdgeInsets.zero,
+                        ),
+                      ),
+                    ],
+                  ),
+                ).appCardEntrance()
+              : hero.appCardEntrance(),
+        ),
+      ),
+      SliverPadding(
+        padding: const EdgeInsets.only(top: AppSpace.sm),
+        sliver: SliverToBoxAdapter(
+          child: Skeletonizer(
+            enabled: loading && allInRange.isEmpty,
+            child: DayTypeCountSummary(
+              transactions: allInRange,
+              previousDayTransactions: previousTxs,
+              selectedFilters: _sectionFilters,
+              onFilterCellTap: _toggleSectionFilter,
+              comparison: comparison,
+              singleRow: true,
+            ),
+          ).appCardEntrance(delay: const Duration(milliseconds: 60)),
+        ),
+      ),
+      if (filtersHideResults)
+        noMatches
+      else ...[
+        SliverToBoxAdapter(
+          child: SectionHeader(
+            title: 'transactions.title'.tr(),
+            count: transactions.isEmpty ? null : '${transactions.length}',
+            padding: const EdgeInsets.fromLTRB(4, 24, 4, 10),
+          ),
+        ),
+        if (transactions.isEmpty && !loading)
+          emptyCard()
+        else if (transactions.isNotEmpty)
+          TransactionsTable(
+            transactions: transactions,
+            width: tableWidth,
+            onOpen: openTransaction,
+          ),
+      ],
+      if (loading)
+        const SliverToBoxAdapter(child: TransactionRowsSkeleton(rows: 3)),
+    ];
+
+    Future<void> refresh() => ref
+        .read(transactionsProvider.notifier)
+        .fetchInitial(source: 'pull_to_refresh');
+
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final width = constraints.maxWidth;
+        final wide = width >= AppBreakpoints.dashboard;
+        final inset = wide
+            ? AppBreakpoints.dashboardGutter +
+                  AppBreakpoints.centeringInset(
+                    width,
+                    maxWidth: AppBreakpoints.dashboardMaxWidth,
+                  )
+            : AppBreakpoints.centeringInset(width, maxWidth: _columnMaxWidth);
+        return RefreshIndicator(
+          onRefresh: refresh,
+          child: CustomScrollView(
+            physics: const AlwaysScrollableScrollPhysics(),
+            slivers: [
+              SliverPadding(
+                padding: EdgeInsets.symmetric(horizontal: inset),
+                sliver: SliverMainAxisGroup(
+                  slivers: wide
+                      ? dashboardSlivers(width - 2 * inset)
+                      : phoneSlivers,
+                ),
+              ),
+              SliverPadding(padding: EdgeInsets.only(bottom: bottomPadding)),
+            ],
+          ),
+        );
+      },
+    );
+  }
+
+  /// The active-filter chips above the cards (phones).
+  Widget _activeFiltersSliver(
+    BuildContext context,
+    TransactionsState state,
+    bool listFiltersActive,
+  ) {
+    final appIncludeFilter = ref.watch(transactionsAppIncludeFilterProvider);
+    final countryFilter = ref.watch(transactionsCountryFilterProvider);
+    final platformFilter = ref.watch(transactionsPlatformFilterProvider);
+    return SliverToBoxAdapter(
+      child: AnimatedReveal(
+        visible: listFiltersActive || _sectionFilters.isNotEmpty,
+        child: ActiveFiltersRow(
+          appCount: appIncludeFilter?.length,
+          countryCodes: countryFilter,
+          platforms: platformFilter,
+          sectionFilters: _sectionFilters,
+          onOpenFilters: () => _showAppFilterSheet(context, state),
+          onClearApps: () =>
+              ref.read(transactionsAppIncludeFilterProvider.notifier).state =
+                  null,
+          onClearCountries: () =>
+              ref.read(transactionsCountryFilterProvider.notifier).state = null,
+          onClearPlatforms: () =>
+              ref.read(transactionsPlatformFilterProvider.notifier).state =
+                  null,
+          onRemoveSection: _toggleSectionFilter,
+          onClearAll: _clearTransactionFilters,
+        ),
+      ),
+    );
+  }
+
   /// Seven days ending at the selected day. From today on, the strip also
   /// shows the next day (a projection) so the days ahead are one tap away.
   List<DayRevenueStripDay> _stripDays({
@@ -1658,16 +2392,36 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
     return formatExactForeign(usd * r, currency);
   }
 
-  /// Opens the calendar and goes to the picked day.
-  Future<void> _pickDay(String selectedKey) async {
-    final picked = await showJumpToDaySheet(
+  /// Opens the period sheet: a day (calendar) or a range (presets and a
+  /// range calendar).
+  Future<void> _pickPeriod() async {
+    final state = ref.read(transactionsProvider);
+    final picked = await showHomePeriodSheet(
       context,
-      selectedDay: DateTime.parse(selectedKey),
+      selectedDay: DateTime.parse(state.selectedDayKey),
+      range: state.selectedRange,
       lastDay: DateTime.parse(upcomingLastDayKey()),
     );
     if (picked == null || !mounted) return;
-    _goToDay(isoLocalDayKey(picked));
+    switch (picked) {
+      case HomeDayPick(:final day):
+        _goToDay(isoLocalDayKey(day));
+      case HomeRangePick(:final range):
+        _showRange(range);
+    }
   }
+
+  void _showRange(HomeRange range) {
+    setState(() {
+      _futureTransactionsExpanded = false;
+      _dueTodayExpanded = false;
+    });
+    ref.read(transactionsProvider.notifier).setRange(range);
+  }
+
+  /// Under a range title: its dates, with the year on larger windows.
+  String _rangeSubtitle(HomeRange range) =>
+      range.dates(withYear: context.windowSize != WindowSize.compact);
 
   void _goToDay(String dayKey) {
     setState(() {
@@ -1745,6 +2499,12 @@ class _TransactionsScreenState extends ConsumerState<TransactionsScreen> {
 void stepTransactionsDay(WidgetRef ref, int delta) {
   final state = ref.read(transactionsProvider);
   if (state.isLoading) return;
+  final range = state.selectedRange;
+  if (range != null) {
+    final next = range.shifted(delta);
+    if (next != null) ref.read(transactionsProvider.notifier).setRange(next);
+    return;
+  }
   final key = state.selectedDayKey;
   if (delta > 0 && key.compareTo(upcomingLastDayKey()) >= 0) return;
   final target = delta < 0
@@ -1786,10 +2546,31 @@ class _DayHeroCard extends StatelessWidget {
     this.loading = false,
     this.forecast,
     this.caption,
+    this.vsLabel,
+    this.comparison,
+    this.previousMissingLabel,
+    this.loadingLabel,
+    this.footer,
   });
 
   final String label;
   final double total;
+
+  /// Before the previous total; `vs yesterday` by default.
+  final String? vsLabel;
+
+  /// What the change badge compares with, for screen readers; yesterday by
+  /// default.
+  final String? comparison;
+
+  /// While the previous total is unknown; the previous day by default.
+  final String? previousMissingLabel;
+
+  /// While [loading]; this day by default.
+  final String? loadingLabel;
+
+  /// Under [strip] (a long range's first and last dates).
+  final Widget? footer;
 
   /// Under the change line: where today should end up.
   final Widget? forecast;
@@ -1809,7 +2590,11 @@ class _DayHeroCard extends StatelessWidget {
 
   /// Cross-fades when the change moves to a new value or direction.
   Widget _changeBadge(BuildContext context, double prev) {
-    final badge = DeltaBadge.percent(current: total, previous: prev);
+    final badge = DeltaBadge.percent(
+      current: total,
+      previous: prev,
+      comparison: comparison,
+    );
     return AnimatedSwitcher(
       duration: AppMotion.of(context, AppMotion.fast),
       transitionBuilder: (child, animation) => FadeTransition(
@@ -1878,9 +2663,15 @@ class _DayHeroCard extends StatelessWidget {
           if (caption != null)
             Text(caption!, style: muted)
           else if (loading)
-            Text('transactions.loadingThisDay'.tr(), style: muted)
+            Text(
+              loadingLabel ?? 'transactions.loadingThisDay'.tr(),
+              style: muted,
+            )
           else if (prev == null)
-            Text('transactions.previousDayNotLoaded'.tr(), style: muted)
+            Text(
+              previousMissingLabel ?? 'transactions.previousDayNotLoaded'.tr(),
+              style: muted,
+            )
           else
             Wrap(
               crossAxisAlignment: WrapCrossAlignment.center,
@@ -1891,7 +2682,10 @@ class _DayHeroCard extends StatelessWidget {
                 Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text('${'transactions.vsYesterday'.tr()}  ', style: muted),
+                    Text(
+                      '${vsLabel ?? 'transactions.vsYesterday'.tr()}  ',
+                      style: muted,
+                    ),
                     AnimatedExactAmount(amount: prev, style: muted),
                   ],
                 ),
@@ -1900,6 +2694,7 @@ class _DayHeroCard extends StatelessWidget {
           ?forecast,
           const SizedBox(height: 16),
           strip,
+          ?footer,
         ],
       ),
     );
@@ -2009,6 +2804,133 @@ class _FutureTransactionsSection extends StatelessWidget {
               ],
             ),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+/// A day's header in a range's list: date, count and total; tapping it
+/// opens the day.
+class _RangeDayHeader extends StatelessWidget {
+  const _RangeDayHeader({
+    required this.dayKey,
+    required this.count,
+    required this.total,
+    required this.onTap,
+  });
+
+  final String dayKey;
+  final int count;
+  final double total;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = context.colorScheme;
+    final tt = context.textTheme;
+    final date = DateTime.parse(dayKey);
+    final todayKey = localTodayDayKey();
+    final title = dayKey == todayKey
+        ? 'transactions.today'.tr()
+        : dayKey == _previousCalendarDayKey(todayKey)
+        ? 'transactions.yesterday'.tr()
+        : (date.year == DateTime.now().year
+                  ? DateFormat.MMMEd()
+                  : DateFormat.yMMMEd())
+              .format(date);
+    final muted = tt.bodySmall?.copyWith(
+      color: scheme.onSurfaceVariant,
+      fontFeatures: AppText.tabular,
+    );
+    return Semantics(
+      button: true,
+      hint: 'transactions.range.openDay'.tr(),
+      child: InkWell(
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(
+            AppSpace.lg,
+            AppSpace.lg,
+            AppSpace.sm,
+            AppSpace.xs,
+          ),
+          child: Row(
+            children: [
+              Text(
+                title,
+                style: tt.titleSmall?.copyWith(
+                  fontWeight: FontWeight.w700,
+                  fontSize: 15,
+                ),
+              ),
+              const SizedBox(width: 8),
+              Text('$count', style: muted),
+              const Spacer(),
+              AnimatedExactAmount(
+                amount: total,
+                style: muted?.copyWith(fontWeight: FontWeight.w600),
+              ),
+              Icon(
+                Icons.chevron_right_rounded,
+                size: 18,
+                color: scheme.onSurfaceVariant,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// While a range's days load: how many are in, and a way to go on once
+/// loading paused.
+class _RangeLoadProgress extends StatelessWidget {
+  const _RangeLoadProgress({
+    required this.loadedDays,
+    required this.totalDays,
+    required this.paused,
+    required this.onContinue,
+  });
+
+  final int loadedDays;
+  final int totalDays;
+  final bool paused;
+  final VoidCallback onContinue;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = context.colorScheme;
+    return Padding(
+      padding: const EdgeInsets.only(top: 10),
+      child: Row(
+        children: [
+          Expanded(
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(AppRadius.pill),
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(end: totalDays == 0 ? 0 : loadedDays / totalDays),
+                duration: AppMotion.of(context, AppMotion.fast),
+                builder: (context, value, _) => LinearProgressIndicator(
+                  value: value,
+                  minHeight: 4,
+                  backgroundColor: scheme.onSurfaceVariant.withValues(
+                    alpha: 0.12,
+                  ),
+                  color: paused ? scheme.onSurfaceVariant : scheme.primary,
+                ),
+              ),
+            ),
+          ),
+          if (paused) ...[
+            const SizedBox(width: AppSpace.sm),
+            TextButton.icon(
+              onPressed: onContinue,
+              icon: const Icon(Icons.download_rounded, size: 18),
+              label: Text('transactions.range.loadRest'.tr()),
+            ),
+          ],
         ],
       ),
     );

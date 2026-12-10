@@ -1068,6 +1068,41 @@
       "product": "产品",
       "expires": "到期",
       "type": "类型"
+    },
+    "range": {
+      "apply": "显示范围",
+      "averagePerDay": "日均",
+      "dayCount": {
+        "other": "{} 天"
+      },
+      "end": "结束",
+      "hintEnd": "现在点按最后一天（最多 {max} 天）。",
+      "hintStart": "点按第一天。",
+      "last30Days": "最近 30 天",
+      "last7Days": "最近 7 天",
+      "last90Days": "最近 90 天",
+      "lastMonth": "上个月",
+      "loadRest": "加载其余部分",
+      "loading": "正在加载 {loaded} / {total} 天…",
+      "modeDay": "日",
+      "modeRange": "范围",
+      "nextPeriod": "下一时段",
+      "noTransactions": "此范围内没有交易。",
+      "openDay": "打开这一天",
+      "partial": "仅加载了 {loaded} / {total} 天",
+      "pickDates": "选择日期",
+      "pickDay": "选择日期",
+      "previousDays": {
+        "other": "前 {} 天"
+      },
+      "previousNotLoaded": "上一时段尚未加载",
+      "previousPeriod": "上一时段",
+      "sheetTitle": "选择日期",
+      "showDay": "显示这一天",
+      "showDays": "显示 {count} 天",
+      "start": "开始",
+      "thisMonth": "本月",
+      "vsPrevious": "较{period}"
     }
   },
   "agent": {
@@ -1147,7 +1182,8 @@
       "metric": "解释 {range} 的 {metric}",
       "payout": "为什么下一次付款是这个金额，何时到账？",
       "transaction": "这笔{type}是怎么回事？",
-      "sale": "这笔销售是怎么回事？"
+      "sale": "这笔销售是怎么回事？",
+      "dateRange": "解释我在 {range} 的销售情况"
     },
     "contextLabels": {
       "sale": "销售",
@@ -1398,5 +1434,26 @@
       "secretHint": "持有此请求头的任何人都能向你的设备发送通知。请仅粘贴到 RevenueCat 中。",
       "openRevenueCat": "打开 RevenueCat"
     }
+  },
+  "search": {
+    "clear": "清除搜索",
+    "customer": "客户",
+    "customerNotFound": "在 {project} 中没有此 ID 的客户。",
+    "emptyBody": "输入商店交易 ID、客户 ID、产品、项目、商店或国家/地区。粘贴客户 ID 即可在 RevenueCat 上查找该客户，包括此处未加载销售记录的客户。",
+    "emptyTitle": "搜索交易和客户",
+    "hint": "交易 ID、客户、产品…",
+    "inProject": "范围",
+    "loadedCount": {
+      "other": "正在搜索已加载的 {} 笔交易"
+    },
+    "lookUpCustomer": "查找客户",
+    "matches": {
+      "other": "{} 个匹配项"
+    },
+    "matchesCapped": "显示 {total} 个匹配项中的 {shown} 个",
+    "noMatches": "没有匹配的已加载交易",
+    "open": "搜索",
+    "pickProject": "选择项目",
+    "scopeNote": "仅搜索应用中已加载的交易：首页中打开过的日期，以及“即将到来”已加载的时间段。如需查找更早的销售，请改为查找客户。"
   }
 }

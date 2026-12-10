@@ -1090,6 +1090,43 @@
       "product": "Produit",
       "expires": "Expire",
       "type": "Type"
+    },
+    "range": {
+      "apply": "Afficher la période",
+      "averagePerDay": "Moyenne par jour",
+      "dayCount": {
+        "one": "{} jour",
+        "other": "{} jours"
+      },
+      "end": "Fin",
+      "hintEnd": "Touchez maintenant le dernier jour (jusqu’à {max} jours).",
+      "hintStart": "Touchez le premier jour.",
+      "last30Days": "30 derniers jours",
+      "last7Days": "7 derniers jours",
+      "last90Days": "90 derniers jours",
+      "lastMonth": "Le mois dernier",
+      "loadRest": "Charger le reste",
+      "loading": "Chargement de {loaded} jours sur {total}…",
+      "modeDay": "Jour",
+      "modeRange": "Période",
+      "nextPeriod": "Période suivante",
+      "noTransactions": "Aucune transaction sur cette période.",
+      "openDay": "Ouvrir ce jour",
+      "partial": "Seulement {loaded} jours sur {total} chargés",
+      "pickDates": "Choisir des dates",
+      "pickDay": "Choisir un jour",
+      "previousDays": {
+        "one": "jour précédent",
+        "other": "{} jours précédents"
+      },
+      "previousNotLoaded": "Période précédente pas encore chargée",
+      "previousPeriod": "Période précédente",
+      "sheetTitle": "Choisir les dates",
+      "showDay": "Afficher ce jour",
+      "showDays": "Afficher {count} jours",
+      "start": "Début",
+      "thisMonth": "Ce mois-ci",
+      "vsPrevious": "par rapport à {period}"
     }
   },
   "agent": {
@@ -1169,7 +1206,8 @@
       "metric": "Expliquer {metric} sur {range}",
       "payout": "Pourquoi ce montant pour le prochain paiement, et quand arrive-t-il ?",
       "transaction": "Que se passe-t-il avec ce {type} ?",
-      "sale": "Que se passe-t-il avec cette vente ?"
+      "sale": "Que se passe-t-il avec cette vente ?",
+      "dateRange": "Expliquer mes ventes : {range}"
     },
     "contextLabels": {
       "sale": "Vente",
@@ -1420,5 +1458,29 @@
       "secretHint": "Toute personne disposant de cet en-tête peut envoyer des notifications à vos appareils. Ne le collez que dans RevenueCat.",
       "openRevenueCat": "Ouvrir RevenueCat"
     }
+  },
+  "search": {
+    "clear": "Effacer la recherche",
+    "customer": "Client",
+    "customerNotFound": "Aucun client avec cet ID dans {project}.",
+    "emptyBody": "Saisissez un ID de transaction de la boutique, un ID client, un produit, un projet, une boutique ou un pays. Collez un ID client pour le rechercher sur RevenueCat, y compris les clients sans vente chargée ici.",
+    "emptyTitle": "Rechercher des transactions et des clients",
+    "hint": "ID de transaction, client, produit…",
+    "inProject": "Dans",
+    "loadedCount": {
+      "zero": "Aucune transaction chargée pour le moment",
+      "one": "Recherche dans {} transaction chargée",
+      "other": "Recherche dans {} transactions chargées"
+    },
+    "lookUpCustomer": "Rechercher le client",
+    "matches": {
+      "one": "{} résultat",
+      "other": "{} résultats"
+    },
+    "matchesCapped": "{shown} résultats affichés sur {total}",
+    "noMatches": "Aucune transaction chargée ne correspond",
+    "open": "Rechercher",
+    "pickProject": "Choisir un projet",
+    "scopeNote": "La recherche porte uniquement sur les transactions déjà chargées dans l’app : les jours ouverts sur l’accueil et les périodes chargées pour À venir. Pour une vente plus ancienne, recherchez plutôt le client."
   }
 }

@@ -139,9 +139,14 @@ void main() {
   testWidgets('a phone-width header keeps the whole day title', (tester) async {
     await pump(tester, const [], width: 411);
 
-    final title = tester.renderObject<RenderParagraph>(find.text('Today'));
+    // The title comes first; the period bar under it repeats it as a chip.
+    final title = tester.renderObject<RenderParagraph>(
+      find.text('Today').first,
+    );
     expect(title.didExceedMaxLines, isFalse);
     expect(find.byTooltip('Previous day'), findsOneWidget);
+    expect(find.byTooltip('Next day'), findsOneWidget);
+    expect(find.text('Yesterday'), findsOneWidget);
     expect(find.byTooltip('Search'), findsOneWidget);
     expect(find.byTooltip('Settings'), findsOneWidget);
   }, skip: nearMidnight);

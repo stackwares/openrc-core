@@ -1090,6 +1090,43 @@
       "product": "Produto",
       "expires": "Expira",
       "type": "Tipo"
+    },
+    "range": {
+      "apply": "Mostrar período",
+      "averagePerDay": "Média por dia",
+      "dayCount": {
+        "one": "{} dia",
+        "other": "{} dias"
+      },
+      "end": "Fim",
+      "hintEnd": "Agora toque no último dia (até {max} dias).",
+      "hintStart": "Toque no primeiro dia.",
+      "last30Days": "Últimos 30 dias",
+      "last7Days": "Últimos 7 dias",
+      "last90Days": "Últimos 90 dias",
+      "lastMonth": "Mês passado",
+      "loadRest": "Carregar o restante",
+      "loading": "Carregando {loaded} de {total} dias…",
+      "modeDay": "Dia",
+      "modeRange": "Período",
+      "nextPeriod": "Próximo período",
+      "noTransactions": "Nenhuma transação neste período.",
+      "openDay": "Abre este dia",
+      "partial": "Apenas {loaded} de {total} dias carregados",
+      "pickDates": "Escolher datas",
+      "pickDay": "Escolher um dia",
+      "previousDays": {
+        "one": "dia anterior",
+        "other": "{} dias anteriores"
+      },
+      "previousNotLoaded": "Período anterior ainda não carregado",
+      "previousPeriod": "Período anterior",
+      "sheetTitle": "Escolher datas",
+      "showDay": "Mostrar este dia",
+      "showDays": "Mostrar {count} dias",
+      "start": "Início",
+      "thisMonth": "Este mês",
+      "vsPrevious": "vs. {period}"
     }
   },
   "agent": {
@@ -1169,7 +1206,8 @@
       "metric": "Explicar {metric} em {range}",
       "payout": "Por que este é o valor do próximo repasse e quando ele cai?",
       "transaction": "O que está acontecendo com este {type}?",
-      "sale": "O que está acontecendo com esta venda?"
+      "sale": "O que está acontecendo com esta venda?",
+      "dateRange": "Explicar minhas vendas de {range}"
     },
     "contextLabels": {
       "sale": "Venda",
@@ -1420,5 +1458,29 @@
       "secretHint": "Qualquer pessoa com este cabeçalho pode enviar notificações aos seus dispositivos. Cole-o somente no RevenueCat.",
       "openRevenueCat": "Abrir o RevenueCat"
     }
+  },
+  "search": {
+    "clear": "Limpar busca",
+    "customer": "Cliente",
+    "customerNotFound": "Nenhum cliente com este ID em {project}.",
+    "emptyBody": "Digite um ID de transação da loja, ID de cliente, produto, projeto, loja ou país. Cole um ID de cliente para buscá-lo no RevenueCat, inclusive clientes sem vendas carregadas aqui.",
+    "emptyTitle": "Buscar transações e clientes",
+    "hint": "ID da transação, cliente, produto…",
+    "inProject": "Em",
+    "loadedCount": {
+      "zero": "Nenhuma transação carregada ainda",
+      "one": "Buscando em {} transação carregada",
+      "other": "Buscando em {} transações carregadas"
+    },
+    "lookUpCustomer": "Buscar cliente",
+    "matches": {
+      "one": "{} resultado",
+      "other": "{} resultados"
+    },
+    "matchesCapped": "Mostrando {shown} de {total} resultados",
+    "noMatches": "Nenhuma transação carregada corresponde",
+    "open": "Buscar",
+    "pickProject": "Escolher projeto",
+    "scopeNote": "Busca apenas transações já carregadas no app: os dias abertos em Início e os períodos carregados em Próximos. Para uma venda mais antiga, busque o cliente."
   }
 }

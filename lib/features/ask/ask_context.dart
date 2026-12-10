@@ -31,6 +31,13 @@ abstract final class AskPrefills {
     );
   }
 
+  /// Several days on Home; [range] is how the header names them.
+  static AskContext dateRange(String range) => AskContext(
+    kind: AskContextKind.day,
+    label: range,
+    prompt: 'agent.context.dateRange'.tr(namedArgs: {'range': range}),
+  );
+
   static AskContext chartRange({String? metric, required String range}) {
     final name = metric?.trim();
     if (name != null && name.isNotEmpty) {
@@ -77,9 +84,9 @@ abstract final class AskPrefills {
   static String _dayLabel(String dayKey, {DateTime? now}) {
     final today = now == null
         ? localTodayDayKey()
-        : DateFormat('yyyy-MM-dd').format(
-            DateTime(now.year, now.month, now.day),
-          );
+        : DateFormat(
+            'yyyy-MM-dd',
+          ).format(DateTime(now.year, now.month, now.day));
     if (dayKey == today) return 'transactions.today'.tr();
     if (dayKey == _shiftDayKey(today, -1)) {
       return 'transactions.yesterday'.tr();

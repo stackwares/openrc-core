@@ -81,6 +81,10 @@ class DayTypeCountSummary extends StatelessWidget {
   /// All six tiles in one row once there's room (dashboard layouts).
   final bool singleRow;
 
+  /// What [previousDayTransactions] is, for the change labels; yesterday by
+  /// default.
+  final String? comparison;
+
   const DayTypeCountSummary({
     super.key,
     required this.transactions,
@@ -89,6 +93,7 @@ class DayTypeCountSummary extends StatelessWidget {
     required this.onFilterCellTap,
     this.enableFilterTaps = true,
     this.singleRow = false,
+    this.comparison,
   });
 
   /// Narrowest width that fits six tiles across.
@@ -120,6 +125,7 @@ class DayTypeCountSummary extends StatelessWidget {
       allowTap: enableFilterTaps,
       onTap: onFilterCellTap,
       platformCounts: platformBySection[f]!,
+      comparison: comparison,
     );
 
     Widget row(List<TransactionDaySectionFilter> filters) => IntrinsicHeight(
@@ -162,6 +168,7 @@ class DaySummaryStatCell extends StatelessWidget {
     required this.allowTap,
     required this.onTap,
     required this.platformCounts,
+    this.comparison,
   });
 
   final String label;
@@ -172,6 +179,9 @@ class DaySummaryStatCell extends StatelessWidget {
   final bool allowTap;
   final void Function(TransactionDaySectionFilter filter) onTap;
   final Map<TransactionDaySummaryPlatform, int> platformCounts;
+
+  /// What [previousCount] counts; yesterday by default.
+  final String? comparison;
 
   @override
   Widget build(BuildContext context) {
@@ -189,6 +199,7 @@ class DaySummaryStatCell extends StatelessWidget {
             current: count,
             previous: prev,
             higherIsBetter: sectionCountHigherIsBetter(filter),
+            comparison: comparison,
           );
     final segments = [
       for (final p in TransactionDaySummaryPlatform.values)
