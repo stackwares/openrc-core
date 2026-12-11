@@ -1,7 +1,7 @@
 # OpenRC — Support knowledge
 
 > Reference for customer support agents. Answer from this file first; read the code only if it
-> doesn't cover the question. Last verified: version 1.0.4+12, commit 9172907, 2026-12-11.
+> doesn't cover the question. Last verified: version 1.0.5+14, commit 886a87d, 2026-12-11.
 
 ## At a glance
 - **What it is:** a free, open-source (MIT) dashboard for a developer's own
@@ -302,7 +302,8 @@ Bottom of Settings: `Version x.y.z (build)`.
 ## Recent changes
 The CHANGELOG has a single `[Unreleased]` section and no dated version entries; versions below come
 from commit messages.
-- 1.0.5 (unreleased): 25 more languages (36 in all); first App Store and Mac App Store submission.
+- 1.0.5+14 (Google Play production and web 2026-12-11; App Store and Mac App Store submission pending):
+  25 more languages (36 in all).
 - 1.0.4+13 (Google Play production 2026-12-11): date ranges on Home (presets and a custom range calendar);
   search by transaction/customer/product ID with customer lookup;
   `Coming up` / `Upcoming` projections and look-ahead days on Home; auto-refresh after five minutes
