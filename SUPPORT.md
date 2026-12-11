@@ -1,7 +1,7 @@
 # OpenRC — Support knowledge
 
 > Reference for customer support agents. Answer from this file first; read the code only if it
-> doesn't cover the question. Last verified: version 1.0.5+17, commit PENDING, 2026-12-11.
+> doesn't cover the question. Last verified: version 1.0.5+17, commit 74bc8a2, 2026-12-11.
 
 ## At a glance
 - **What it is:** a free, open-source (MIT) dashboard for a developer's own
