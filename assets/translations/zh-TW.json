@@ -958,6 +958,8 @@
     "subtractFees": "扣除商店費用",
     "productNames": "產品名稱",
     "productNamesHint": "用你自己的說法為商店產品命名",
+    "showSandbox": "顯示沙盒資料",
+    "showSandboxHint": "包含來自 RevenueCat 沙盒和 Test Store 的測試購買。關閉後僅顯示實際銷售。",
     "feesAfter": "營收已扣除你的商店費用",
     "feesBefore": "營收未扣除 Apple 與 Google 費用",
     "appStoreFee": "Apple 費用",

@@ -823,6 +823,8 @@
     "subtractFees": "Déduire les frais des boutiques",
     "productNames": "Noms des produits",
     "productNamesHint": "Nommez les produits du store avec vos mots",
+    "showSandbox": "Afficher les données du bac à sable",
+    "showSandboxHint": "Inclut les achats de test du bac à sable de RevenueCat et de Test Store. Désactivé, seules les ventes réelles sont affichées.",
     "feesAfter": "Les revenus sont affichés après vos frais de boutique",
     "feesBefore": "Les revenus sont affichés avant les frais d’Apple et de Google",
     "appStoreFee": "Frais d’Apple",

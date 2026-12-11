@@ -1075,6 +1075,8 @@
     "subtractFees": "Odejmuj opłaty sklepów",
     "productNames": "Nazwy produktów",
     "productNamesHint": "Nazywaj produkty ze sklepu po swojemu",
+    "showSandbox": "Pokaż dane Sandbox",
+    "showSandboxHint": "Obejmuje zakupy testowe z Sandboxa RevenueCat i Test Store. Po wyłączeniu widoczna jest tylko sprzedaż rzeczywista.",
     "feesAfter": "Przychody są pokazywane po opłatach sklepów",
     "feesBefore": "Przychody są pokazywane przed opłatami Apple i Google",
     "appStoreFee": "Opłata Apple",

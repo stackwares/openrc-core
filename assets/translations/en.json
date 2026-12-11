@@ -997,6 +997,8 @@
     "subtractFees": "Subtract store fees",
     "productNames": "Product names",
     "productNamesHint": "Name store products in your own words",
+    "showSandbox": "Show sandbox data",
+    "showSandboxHint": "Includes test purchases from RevenueCat's sandbox and Test Store. Off shows live sales only.",
     "feesAfter": "Revenue is shown after your store fees",
     "feesBefore": "Revenue is shown before Apple and Google fees",
     "appStoreFee": "Apple fee",

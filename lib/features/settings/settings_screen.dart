@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:easy_localization/easy_localization.dart';
@@ -23,6 +24,8 @@ import 'package:openrc/features/settings/widgets/store_fee_sheet.dart';
 import 'package:openrc/services/commission_settings_store.dart';
 import 'package:openrc/services/onboarding_prefs_store.dart';
 import 'package:openrc/services/product_labels_store.dart';
+import 'package:openrc/services/sandbox_data_provider.dart';
+import 'package:openrc/features/transactions/transactions_screen.dart';
 import 'package:openrc/services/display_currency_store.dart';
 import 'package:openrc/services/push/push_notifications.dart';
 import 'package:openrc/services/rc_auth_service.dart';
@@ -191,6 +194,16 @@ class SettingsScreen extends ConsumerWidget {
     final currencySubtitle = 'settings.currencySubtitle'.tr(
       namedArgs: {'name': currencyName, 'example': currencyExample},
     );
+
+    Future<void> toggleSandbox() async {
+      UtilitiesService.hapticSelection();
+      await ref
+          .read(sandboxDataProvider.notifier)
+          .set(!ref.read(sandboxDataProvider));
+      unawaited(
+        ref.read(transactionsProvider.notifier).fetchInitial(source: 'sandbox'),
+      );
+    }
 
     void toggleFees() {
       UtilitiesService.hapticSelection();
@@ -413,6 +426,18 @@ class SettingsScreen extends ConsumerWidget {
                   onTap: () => Navigator.of(
                     context,
                   ).push<void>(ProductNamesScreen.route()),
+                ),
+                const Divider(indent: kSettingsDividerIndent),
+                SettingsRow(
+                  icon: Icons.science_outlined,
+                  title: 'settings.showSandbox'.tr(),
+                  subtitle: 'settings.showSandboxHint'.tr(),
+                  trailing: Switch(
+                    value: ref.watch(sandboxDataProvider),
+                    onChanged: (_) => toggleSandbox(),
+                  ),
+                  showChevron: false,
+                  onTap: toggleSandbox,
                 ),
               ],
             ),

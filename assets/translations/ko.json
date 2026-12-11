@@ -958,6 +958,8 @@
     "subtractFees": "스토어 수수료 차감",
     "productNames": "상품 이름",
     "productNamesHint": "스토어 상품에 나만의 이름을 붙이세요",
+    "showSandbox": "샌드박스 데이터 표시",
+    "showSandboxHint": "RevenueCat 샌드박스와 Test Store의 테스트 구매를 포함합니다. 끄면 실제 판매만 표시됩니다.",
     "feesAfter": "매출이 스토어 수수료를 뺀 금액으로 표시됩니다",
     "feesBefore": "매출이 Apple 및 Google 수수료 전 금액으로 표시됩니다",
     "appStoreFee": "Apple 수수료",

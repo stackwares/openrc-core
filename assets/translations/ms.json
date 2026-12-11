@@ -958,6 +958,8 @@
     "subtractFees": "Tolak yuran kedai",
     "productNames": "Nama produk",
     "productNamesHint": "Namakan produk kedai dengan perkataan anda sendiri",
+    "showSandbox": "Tunjukkan data Sandbox",
+    "showSandboxHint": "Termasuk pembelian ujian daripada Sandbox RevenueCat dan Test Store. Apabila dimatikan, hanya jualan sebenar dipaparkan.",
     "feesAfter": "Hasil dipaparkan selepas yuran kedai anda",
     "feesBefore": "Hasil dipaparkan sebelum yuran Apple dan Google",
     "appStoreFee": "Yuran Apple",

@@ -101,6 +101,10 @@ class RcApiService {
   void Function()? onUnauthorized;
   String? _unauthorizedReportedFor;
 
+  /// Asks RevenueCat for sandbox and Test Store purchases instead of live
+  /// sales. Set from the Settings switch; off for everyone by default.
+  bool showSandbox = false;
+
   RcApiService({Dio? dio, Dio? internalDio}) {
     _dio = dio ?? Dio(_baseOptions(AppConstants.rcApiBaseUrl));
     _internal =
@@ -215,7 +219,10 @@ class RcApiService {
   }) async {
     final response = await _dio.get<Map<String, dynamic>>(
       '/me/transactions',
-      queryParameters: request.toQueryParameters(),
+      queryParameters: {
+        ...request.toQueryParameters(),
+        'sandbox_mode': request.sandboxMode || showSandbox,
+      },
       options: Options(
         extra: requestContext != null && requestContext.isNotEmpty
             ? {kRcApiRequestContextExtraKey: requestContext}
@@ -232,7 +239,7 @@ class RcApiService {
   }) async {
     final response = await _dio.get<Map<String, dynamic>>(
       '/me/apps/$projectId/subscribers/${Uri.encodeComponent(subscriberId)}',
-      queryParameters: {'sandbox_mode': sandboxMode},
+      queryParameters: {'sandbox_mode': sandboxMode || showSandbox},
     );
     return RcTransactionDetailResponse.fromJson(requireBody(response));
   }
@@ -245,7 +252,7 @@ class RcApiService {
     final response = await _internal.get<Map<String, dynamic>>(
       '/me/apps/$projectId/subscribers/'
       '${Uri.encodeComponent(subscriberId)}/activity',
-      queryParameters: {'sandbox_mode': sandboxMode},
+      queryParameters: {'sandbox_mode': sandboxMode || showSandbox},
     );
     return RcTransactionDetailActivityResponse.fromJson(requireBody(response));
   }

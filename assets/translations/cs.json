@@ -723,6 +723,8 @@
     "subtractFees": "Odečíst poplatky obchodů",
     "productNames": "Názvy produktů",
     "productNamesHint": "Pojmenujte produkty z obchodů po svém",
+    "showSandbox": "Zobrazit data ze Sandboxu",
+    "showSandboxHint": "Zahrnuje testovací nákupy ze Sandboxu RevenueCat a z Test Store. Když je vypnuto, zobrazí se jen skutečné prodeje.",
     "feesAfter": "Tržby se zobrazují po odečtení vašich poplatků obchodů",
     "feesBefore": "Tržby se zobrazují před poplatky Applu a Googlu",
     "appStoreFee": "Poplatek Applu",

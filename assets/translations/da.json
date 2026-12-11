@@ -997,6 +997,8 @@
     "subtractFees": "Træk butiksgebyrer fra",
     "productNames": "Produktnavne",
     "productNamesHint": "Navngiv butiksprodukter med dine egne ord",
+    "showSandbox": "Vis Sandbox-data",
+    "showSandboxHint": "Inkluderer testkøb fra RevenueCats Sandbox og Test Store. Slået fra vises kun faktiske salg.",
     "feesAfter": "Omsætning vises efter dine butiksgebyrer",
     "feesBefore": "Omsætning vises før gebyrer til Apple og Google",
     "appStoreFee": "Apple-gebyr",

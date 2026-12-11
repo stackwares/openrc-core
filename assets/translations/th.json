@@ -958,6 +958,8 @@
     "subtractFees": "หักค่าธรรมเนียมสโตร์",
     "productNames": "ชื่อสินค้า",
     "productNamesHint": "ตั้งชื่อสินค้าในสโตร์ด้วยคำของคุณเอง",
+    "showSandbox": "แสดงข้อมูลแซนด์บ็อกซ์",
+    "showSandboxHint": "รวมการซื้อทดสอบจากแซนด์บ็อกซ์ของ RevenueCat และ Test Store หากปิดไว้ จะแสดงเฉพาะยอดขายจริง",
     "feesAfter": "รายได้แสดงหลังหักค่าธรรมเนียมสโตร์ของคุณ",
     "feesBefore": "รายได้แสดงก่อนหักค่าธรรมเนียม Apple และ Google",
     "appStoreFee": "ค่าธรรมเนียม Apple",

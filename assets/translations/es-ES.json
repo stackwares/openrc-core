@@ -823,6 +823,8 @@
     "subtractFees": "Restar comisiones de la tienda",
     "productNames": "Nombres de productos",
     "productNamesHint": "Nombra los productos de la tienda a tu manera",
+    "showSandbox": "Mostrar datos de Sandbox",
+    "showSandboxHint": "Incluye compras de prueba del Sandbox de RevenueCat y de Test Store. Si está desactivado, solo se muestran las ventas reales.",
     "feesAfter": "Los ingresos se muestran después de tus comisiones de la tienda",
     "feesBefore": "Los ingresos se muestran antes de las comisiones de Apple y Google",
     "appStoreFee": "Comisión de Apple",

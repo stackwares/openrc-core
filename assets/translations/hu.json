@@ -997,6 +997,8 @@
     "subtractFees": "Áruházi díjak levonása",
     "productNames": "Terméknevek",
     "productNamesHint": "Nevezze el az áruházi termékeket a saját szavaival",
+    "showSandbox": "Sandbox-adatok megjelenítése",
+    "showSandboxHint": "Tartalmazza a RevenueCat Sandboxából és a Test Store-ból származó tesztvásárlásokat. Kikapcsolva csak az éles eladások jelennek meg.",
     "feesAfter": "A bevétel az áruházi díjak után látható",
     "feesBefore": "A bevétel az Apple- és Google-díjak előtt látható",
     "appStoreFee": "Apple-díj",

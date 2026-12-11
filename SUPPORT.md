@@ -92,6 +92,9 @@
 ### Display currency and store fees
 - `Settings → Revenue → Display currency`: about 100 currencies, converted from US dollars at
   current exchange rates.
+- `Settings → Revenue → Show sandbox data` (off by default): switch Home and the detail screens to test purchases
+  from RevenueCat's sandbox and Test Store instead of live sales. Charts and the Revenue totals come from
+  live data and don't include sandbox purchases. Turn it off to see real sales again.
 - `Settings → Revenue → Subtract store fees`: shows revenue after store fees. `Apple fee` and
   `Google fee` are editable (0–100%); first-run setup uses 15% for both.
 
@@ -303,7 +306,7 @@ Bottom of Settings: `Version x.y.z (build)`.
 The CHANGELOG has a single `[Unreleased]` section and no dated version entries; versions below come
 from commit messages.
 - 1.0.5+14 (Google Play production and web 2026-12-11; App Store and Mac App Store submission pending):
-  25 more languages (36 in all). The App Store and Mac App Store listings are not offered in mainland
+  25 more languages (36 in all); `Show sandbox data` switch in Settings. The App Store and Mac App Store listings are not offered in mainland
   China (the Ask AI feature would need a local license there).
 - 1.0.4+13 (Google Play production 2026-12-11): date ranges on Home (presets and a custom range calendar);
   search by transaction/customer/product ID with customer lookup;

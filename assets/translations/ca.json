@@ -997,6 +997,8 @@
     "subtractFees": "Resta les comissions de la botiga",
     "productNames": "Noms dels productes",
     "productNamesHint": "Posa nom als productes de la botiga amb les teves paraules",
+    "showSandbox": "Mostra dades de Sandbox",
+    "showSandboxHint": "Inclou les compres de prova del Sandbox de RevenueCat i de Test Store. Desactivat, només mostra les vendes reals.",
     "feesAfter": "Els ingressos es mostren després de les teves comissions de botiga",
     "feesBefore": "Els ingressos es mostren abans de les comissions d’Apple i Google",
     "appStoreFee": "Comissió d’Apple",

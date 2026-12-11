@@ -1075,6 +1075,8 @@
     "subtractFees": "Віднімати комісії магазинів",
     "productNames": "Назви продуктів",
     "productNamesHint": "Називайте продукти з магазинів своїми словами",
+    "showSandbox": "Показувати дані Sandbox",
+    "showSandboxHint": "Включає тестові покупки з Sandbox RevenueCat і Test Store. Якщо вимкнено, показуються лише реальні продажі.",
     "feesAfter": "Дохід показано після комісій магазинів",
     "feesBefore": "Дохід показано до комісій Apple і Google",
     "appStoreFee": "Комісія Apple",

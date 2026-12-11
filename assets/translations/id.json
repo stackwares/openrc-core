@@ -811,6 +811,8 @@
     "subtractFees": "Kurangi biaya toko",
     "productNames": "Nama produk",
     "productNamesHint": "Beri nama produk toko dengan kata-kata Anda",
+    "showSandbox": "Tampilkan data Sandbox",
+    "showSandboxHint": "Termasuk pembelian uji coba dari Sandbox RevenueCat dan Test Store. Jika nonaktif, hanya penjualan nyata yang ditampilkan.",
     "feesAfter": "Pendapatan ditampilkan setelah biaya toko Anda",
     "feesBefore": "Pendapatan ditampilkan sebelum biaya Apple dan Google",
     "appStoreFee": "Biaya Apple",

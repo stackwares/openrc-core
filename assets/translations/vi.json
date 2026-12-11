@@ -958,6 +958,8 @@
     "subtractFees": "Trừ phí cửa hàng",
     "productNames": "Tên sản phẩm",
     "productNamesHint": "Đặt tên cho sản phẩm cửa hàng theo cách của bạn",
+    "showSandbox": "Hiện dữ liệu Sandbox",
+    "showSandboxHint": "Bao gồm các giao dịch mua thử từ Sandbox của RevenueCat và Test Store. Khi tắt, chỉ hiển thị doanh số thực.",
     "feesAfter": "Doanh thu hiển thị sau phí cửa hàng của bạn",
     "feesBefore": "Doanh thu hiển thị trước phí Apple và Google",
     "appStoreFee": "Phí Apple",

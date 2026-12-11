@@ -1036,6 +1036,8 @@
     "subtractFees": "Scade comisioanele magazinelor",
     "productNames": "Nume de produse",
     "productNamesHint": "Denumește produsele din magazin cu cuvintele tale",
+    "showSandbox": "Afișează datele Sandbox",
+    "showSandboxHint": "Include achizițiile de test din Sandbox-ul RevenueCat și din Test Store. Dezactivat, afișează doar vânzările reale.",
     "feesAfter": "Veniturile sunt afișate după comisioanele tale de magazin",
     "feesBefore": "Veniturile sunt afișate înainte de comisioanele Apple și Google",
     "appStoreFee": "Comision Apple",

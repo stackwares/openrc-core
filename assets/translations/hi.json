@@ -823,6 +823,8 @@
     "subtractFees": "स्टोर शुल्क घटाएँ",
     "productNames": "उत्पाद नाम",
     "productNamesHint": "स्टोर उत्पादों को अपने शब्दों में नाम दें",
+    "showSandbox": "सैंडबॉक्स डेटा दिखाएं",
+    "showSandboxHint": "इसमें RevenueCat के सैंडबॉक्स और Test Store की टेस्ट खरीदारियां शामिल होती हैं। बंद होने पर केवल असली बिक्री दिखती है।",
     "feesAfter": "राजस्व आपके स्टोर शुल्क के बाद दिखाया जाता है",
     "feesBefore": "राजस्व Apple और Google शुल्क से पहले दिखाया जाता है",
     "appStoreFee": "Apple शुल्क",

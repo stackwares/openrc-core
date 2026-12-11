@@ -997,6 +997,8 @@
     "subtractFees": "Dra av butiksavgifter",
     "productNames": "Produktnamn",
     "productNamesHint": "Namnge butiksprodukter med egna ord",
+    "showSandbox": "Visa sandlådedata",
+    "showSandboxHint": "Inkluderar testköp från RevenueCats sandlåda och Test Store. När det är av visas bara faktisk försäljning.",
     "feesAfter": "Intäkterna visas efter dina butiksavgifter",
     "feesBefore": "Intäkterna visas före Apples och Googles avgifter",
     "appStoreFee": "Apples avgift",

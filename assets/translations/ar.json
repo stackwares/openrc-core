@@ -935,6 +935,8 @@
     "subtractFees": "خصم رسوم المتجر",
     "productNames": "أسماء المنتجات",
     "productNamesHint": "سمِّ منتجات المتجر بكلماتك",
+    "showSandbox": "إظهار بيانات بيئة الاختبار",
+    "showSandboxHint": "يشمل عمليات الشراء التجريبية من بيئة الاختبار في RevenueCat ومن Test Store. عند الإيقاف تظهر المبيعات الفعلية فقط.",
     "feesAfter": "تُعرض الإيرادات بعد رسوم المتجر",
     "feesBefore": "تُعرض الإيرادات قبل رسوم Apple وGoogle",
     "appStoreFee": "رسوم Apple",

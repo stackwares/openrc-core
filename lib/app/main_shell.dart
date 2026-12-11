@@ -32,6 +32,7 @@ import 'package:openrc/services/display_currency_store.dart';
 import 'package:openrc/services/exchange_rate_provider.dart';
 import 'package:openrc/services/onboarding_analytics.dart';
 import 'package:openrc/services/onboarding_prefs_store.dart';
+import 'package:openrc/services/sandbox_data_provider.dart';
 import 'package:openrc/services/push/push_display.dart';
 import 'package:openrc/services/push/push_notifications.dart';
 import 'package:openrc/services/rc_auth_service.dart';
@@ -165,6 +166,8 @@ class _MainShellState extends ConsumerState<MainShell>
   @override
   void initState() {
     super.initState();
+    // Applies a saved "Show sandbox data" choice before the first request.
+    ref.read(sandboxDataProvider);
     WidgetsBinding.instance.addObserver(this);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;

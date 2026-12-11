@@ -997,6 +997,8 @@
     "subtractFees": "Trekk fra butikkgebyrer",
     "productNames": "Produktnavn",
     "productNamesHint": "Gi butikkprodukter navn med dine egne ord",
+    "showSandbox": "Vis Sandbox-data",
+    "showSandboxHint": "Inkluderer testkjøp fra RevenueCats Sandbox og Test Store. Når den er av, vises bare faktiske salg.",
     "feesAfter": "Inntekt vises etter butikkgebyrene dine",
     "feesBefore": "Inntekt vises før gebyrer til Apple og Google",
     "appStoreFee": "Apple-gebyr",

@@ -997,6 +997,8 @@
     "subtractFees": "Mağaza ücretlerini düş",
     "productNames": "Ürün adları",
     "productNamesHint": "Mağaza ürünlerini kendi sözlerinizle adlandırın",
+    "showSandbox": "Sandbox verilerini göster",
+    "showSandboxHint": "RevenueCat Sandbox ve Test Store'daki test satın alımlarını içerir. Kapalıyken yalnızca gerçek satışlar gösterilir.",
     "feesAfter": "Gelir, mağaza ücretleriniz düşülerek gösterilir",
     "feesBefore": "Gelir, Apple ve Google ücretleri düşülmeden gösterilir",
     "appStoreFee": "Apple ücreti",

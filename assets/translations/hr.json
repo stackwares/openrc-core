@@ -1036,6 +1036,8 @@
     "subtractFees": "Oduzmi naknade trgovina",
     "productNames": "Nazivi proizvoda",
     "productNamesHint": "Imenujte proizvode iz trgovina svojim riječima",
+    "showSandbox": "Prikaži podatke iz Sandboxa",
+    "showSandboxHint": "Uključuje testne kupnje iz RevenueCatova Sandboxa i Test Storea. Kad je isključeno, prikazuju se samo stvarne prodaje.",
     "feesAfter": "Prihod se prikazuje nakon naknada trgovina",
     "feesBefore": "Prihod se prikazuje prije naknada Applea i Googlea",
     "appStoreFee": "Naknada Applea",

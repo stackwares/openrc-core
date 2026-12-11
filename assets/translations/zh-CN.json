@@ -811,6 +811,8 @@
     "subtractFees": "扣除商店手续费",
     "productNames": "产品名称",
     "productNamesHint": "用自己的话命名商店产品",
+    "showSandbox": "显示沙盒数据",
+    "showSandboxHint": "包含来自 RevenueCat 沙盒和 Test Store 的测试购买。关闭后仅显示真实销售。",
     "feesAfter": "收入将显示为扣除商店手续费后的金额",
     "feesBefore": "收入将显示为未扣除 Apple 和 Google 手续费前的金额",
     "appStoreFee": "Apple 手续费",

@@ -823,6 +823,8 @@
     "subtractFees": "Store-Gebühren abziehen",
     "productNames": "Produktnamen",
     "productNamesHint": "Store-Produkte mit eigenen Worten benennen",
+    "showSandbox": "Sandbox-Daten anzeigen",
+    "showSandboxHint": "Enthält Testkäufe aus der Sandbox von RevenueCat und dem Test Store. Ausgeschaltet werden nur echte Verkäufe angezeigt.",
     "feesAfter": "Umsatz wird nach deinen Store-Gebühren angezeigt",
     "feesBefore": "Umsatz wird vor den Gebühren von Apple und Google angezeigt",
     "appStoreFee": "Apple-Gebühr",

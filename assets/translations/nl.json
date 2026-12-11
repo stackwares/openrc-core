@@ -997,6 +997,8 @@
     "subtractFees": "Trek winkelkosten af",
     "productNames": "Productnamen",
     "productNamesHint": "Geef winkelproducten je eigen namen",
+    "showSandbox": "Sandbox-gegevens tonen",
+    "showSandboxHint": "Bevat testaankopen uit de Sandbox van RevenueCat en de Test Store. Uitgeschakeld toont alleen echte verkopen.",
     "feesAfter": "Omzet wordt getoond na je winkelkosten",
     "feesBefore": "Omzet wordt getoond vóór de kosten van Apple en Google",
     "appStoreFee": "Kosten Apple",

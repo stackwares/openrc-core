@@ -823,6 +823,8 @@
     "subtractFees": "Descontar taxas da loja",
     "productNames": "Nomes dos produtos",
     "productNamesHint": "Nomeie os produtos da loja do seu jeito",
+    "showSandbox": "Mostrar dados do Sandbox",
+    "showSandboxHint": "Inclui compras de teste do Sandbox do RevenueCat e da Test Store. Desativado, mostra apenas vendas reais.",
     "feesAfter": "A receita é exibida após as taxas da loja",
     "feesBefore": "A receita é exibida antes das taxas da Apple e do Google",
     "appStoreFee": "Taxa da Apple",

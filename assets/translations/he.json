@@ -1036,6 +1036,8 @@
     "subtractFees": "ניכוי עמלות החנות",
     "productNames": "שמות מוצרים",
     "productNamesHint": "תנו למוצרי החנות שמות במילים שלכם",
+    "showSandbox": "הצגת נתוני Sandbox",
+    "showSandboxHint": "כולל רכישות בדיקה מה-Sandbox של RevenueCat ומ-Test Store. כשהאפשרות כבויה, מוצגות רק מכירות אמיתיות.",
     "feesAfter": "ההכנסות מוצגות אחרי עמלות החנות שלכם",
     "feesBefore": "ההכנסות מוצגות לפני עמלות Apple ו-Google",
     "appStoreFee": "עמלת Apple",

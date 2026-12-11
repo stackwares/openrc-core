@@ -997,6 +997,8 @@
     "subtractFees": "Subtrair comissões das lojas",
     "productNames": "Nomes dos produtos",
     "productNamesHint": "Dê nomes aos produtos da loja nas suas palavras",
+    "showSandbox": "Mostrar dados do Sandbox",
+    "showSandboxHint": "Inclui compras de teste do Sandbox do RevenueCat e da Test Store. Desativado, mostra apenas vendas reais.",
     "feesAfter": "A receita é apresentada após as comissões das lojas",
     "feesBefore": "A receita é apresentada antes das comissões da Apple e da Google",
     "appStoreFee": "Comissão da Apple",

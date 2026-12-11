@@ -997,6 +997,8 @@
     "subtractFees": "Vähennä kauppamaksut",
     "productNames": "Tuotteiden nimet",
     "productNamesHint": "Nimeä kaupan tuotteet omin sanoin",
+    "showSandbox": "Näytä Sandbox-tiedot",
+    "showSandboxHint": "Sisältää testiostot RevenueCatin Sandboxista ja Test Storesta. Kun asetus on pois päältä, näytetään vain todelliset myynnit.",
     "feesAfter": "Liikevaihto näytetään kauppamaksujesi jälkeen",
     "feesBefore": "Liikevaihto näytetään ennen Applen ja Googlen maksuja",
     "appStoreFee": "Applen maksu",

@@ -8,6 +8,9 @@ All notable changes to OpenRC are listed here. The format follows
 
 ### Added
 
+- Settings: a "Show sandbox data" switch (off by default) that shows test
+  purchases from RevenueCat's sandbox and Test Store instead of live sales.
+
 - 25 more languages: Catalan, Croatian, Czech, Danish, Dutch, Finnish, French
   (Canada), Greek, Hebrew, Hungarian, Italian, Korean, Malay, Norwegian Bokmål,
   Polish, Portuguese (Portugal), Romanian, Slovak, Spanish (Mexico), Swedish,
