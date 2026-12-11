@@ -9,9 +9,9 @@ LIVE-SALG
 • Filtrer nye abonnementer, fornyelser, prøveperioder, konverteringer, refusjoner og kanselleringer
 
 INNTEKT OG UTBETALINGER
-• Inntekt og utbetaling, om du vil etter gebyrer til App Store og Google Play
+• Inntekt og utbetaling, om du vil etter butikkenes gebyrer
 • Dine egne gebyrsatser og mer enn 100 visningsvalutaer
-• Kommende utbetalingsdatoer etter Apples regnskapskalender og Google Plays tidsplan
+• Kommende utbetalingsdatoer etter hver butikks utbetalingsplan
 
 DIAGRAMMER
 • MRR, ARR, inntekt, abonnementer, prøveperioder, aktive brukere og frafall

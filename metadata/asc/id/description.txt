@@ -9,9 +9,9 @@ PENJUALAN LANGSUNG
 • Filter langganan baru, perpanjangan, uji coba, konversi, pengembalian dana, dan pembatalan
 
 PENDAPATAN DAN PEMBAYARAN
-• Pendapatan dan penerimaan, opsional setelah biaya App Store dan Google Play
+• Pendapatan dan penerimaan, opsional setelah biaya toko
 • Tarif biaya Anda sendiri dan lebih dari 100 mata uang tampilan
-• Tanggal pembayaran mendatang menurut kalender fiskal Apple dan jadwal Google Play
+• Tanggal pembayaran mendatang menurut jadwal pembayaran tiap toko
 
 GRAFIK
 • MRR, ARR, pendapatan, langganan, uji coba, pengguna aktif, dan churn

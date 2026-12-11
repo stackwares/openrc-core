@@ -9,9 +9,9 @@ VERKÄUFE LIVE
 • Filter für neue Abos, Verlängerungen, Testphasen, Umwandlungen, Rückerstattungen und Kündigungen
 
 UMSATZ UND AUSZAHLUNGEN
-• Umsatz und Erlöse, wahlweise nach Abzug der Gebühren von App Store und Google Play
+• Umsatz und Erlöse, wahlweise nach Abzug der Store-Gebühren
 • Eigene Gebührensätze und mehr als 100 Anzeigewährungen
-• Kommende Auszahlungstermine nach dem Fiskalkalender von Apple und dem Zeitplan von Google Play
+• Kommende Auszahlungstermine nach dem Auszahlungsplan des jeweiligen Stores
 
 DIAGRAMME
 • MRR, ARR, Umsatz, Abos, Testphasen, aktive Nutzer:innen und Kündigungsrate

@@ -9,9 +9,9 @@ VÂNZĂRI ÎN TIMP REAL
 • Filtrează abonamentele noi, reînnoirile, perioadele de probă, conversiile, rambursările și anulările
 
 VENITURI ȘI PLĂȚI
-• Venituri și încasări, opțional după comisioanele App Store și Google Play
+• Venituri și încasări, opțional după comisioanele magazinelor
 • Propriile tale rate de comision și peste 100 de monede de afișare
-• Datele viitoarelor plăți, conform calendarului fiscal Apple și programului Google Play
+• Datele viitoarelor plăți, conform programului de plăți al fiecărui magazin
 
 GRAFICE
 • MRR, ARR, venituri, abonamente, perioade de probă, utilizatori activi și churn

@@ -9,9 +9,9 @@ LIVE-FÖRSÄLJNING
 • Filtrera nya prenumerationer, förnyelser, provperioder, konverteringar, återbetalningar och uppsägningar
 
 INTÄKTER OCH UTBETALNINGAR
-• Intäkter och nettointäkter, om du vill efter avgifter till App Store och Google Play
+• Intäkter och nettointäkter, om du vill efter butikernas avgifter
 • Dina egna avgiftssatser och fler än 100 visningsvalutor
-• Kommande utbetalningsdatum enligt Apples räkenskapskalender och Google Plays schema
+• Kommande utbetalningsdatum enligt varje butiks utbetalningsschema
 
 DIAGRAM
 • MRR, ARR, intäkter, prenumerationer, provperioder, aktiva användare och avhopp

@@ -9,9 +9,9 @@ VENDAS AO VIVO
 • Filtre novas assinaturas, renovações, testes, conversões, reembolsos e cancelamentos
 
 RECEITA E REPASSES
-• Receita e valor recebido, opcionalmente após as taxas da App Store e do Google Play
+• Receita e valor recebido, opcionalmente após as taxas das lojas
 • Suas próprias taxas e mais de 100 moedas de exibição
-• Próximas datas de repasse no calendário fiscal da Apple e na programação do Google Play
+• Próximas datas de repasse na programação de repasses de cada loja
 
 GRÁFICOS
 • MRR, ARR, receita, assinaturas, testes, usuários ativos e cancelamento

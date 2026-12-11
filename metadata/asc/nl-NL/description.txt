@@ -9,9 +9,9 @@ LIVE VERKOPEN
 • Filter nieuwe abonnementen, verlengingen, proefperiodes, omzettingen, terugbetalingen en opzeggingen
 
 OMZET EN UITBETALINGEN
-• Omzet en netto-opbrengst, desgewenst na de kosten van de App Store en Google Play
+• Omzet en netto-opbrengst, desgewenst na de kosten van de stores
 • Je eigen kostenpercentages en meer dan 100 weergavevaluta's
-• Data van aankomende uitbetalingen op Apples fiscale kalender en het schema van Google Play
+• Data van aankomende uitbetalingen volgens het uitbetalingsschema van elke store
 
 GRAFIEKEN
 • MRR, ARR, omzet, abonnementen, proefperiodes, actieve gebruikers en churn

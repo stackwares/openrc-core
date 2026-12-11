@@ -9,9 +9,9 @@ CANLI SATIŞLAR
 • Yeni abonelikleri, yenilemeleri, denemeleri, dönüşümleri, iadeleri ve iptalleri filtreleyin
 
 GELİR VE ÖDEMELER
-• Gelir ve net kazanç; isteğe bağlı olarak App Store ve Google Play ücretleri düşülmüş hâliyle
+• Gelir ve net kazanç; isteğe bağlı olarak mağaza ücretleri düşülmüş hâliyle
 • Kendi ücret oranlarınız ve 100'den fazla görüntüleme para birimi
-• Apple'ın mali takvimine ve Google Play'in takvimine göre yaklaşan ödeme tarihleri
+• Her mağazanın ödeme takvimine göre yaklaşan ödeme tarihleri
 
 GRAFİKLER
 • MRR, ARR, gelir, abonelikler, denemeler, aktif kullanıcılar ve kayıp oranı

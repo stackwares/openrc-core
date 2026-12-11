@@ -9,9 +9,9 @@ VENDAS EM DIRETO
 • Filtre novas subscrições, renovações, testes, conversões, reembolsos e cancelamentos
 
 RECEITA E PAGAMENTOS
-• Receita e rendimento líquido, opcionalmente após as comissões da App Store e da Google Play
+• Receita e rendimento líquido, opcionalmente após as comissões das lojas
 • As suas próprias taxas de comissão e mais de 100 moedas de apresentação
-• Datas dos próximos pagamentos no calendário fiscal da Apple e no calendário da Google Play
+• Datas dos próximos pagamentos no calendário de pagamentos de cada loja
 
 GRÁFICOS
 • MRR, ARR, receita, subscrições, testes, utilizadores ativos e cancelamentos

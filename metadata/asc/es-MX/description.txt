@@ -9,9 +9,9 @@ VENTAS EN VIVO
 • Filtra suscripciones nuevas, renovaciones, pruebas, conversiones, reembolsos y cancelaciones
 
 INGRESOS Y PAGOS
-• Ingresos e ingresos netos, opcionalmente después de las comisiones de la App Store y Google Play
+• Ingresos e ingresos netos, opcionalmente después de las comisiones de las tiendas
 • Tus propias tasas de comisión y más de 100 monedas para mostrar
-• Fechas de los próximos pagos según el calendario fiscal de Apple y el calendario de Google Play
+• Fechas de los próximos pagos según el calendario de pagos de cada tienda
 
 GRÁFICAS
 • MRR, ARR, ingresos, suscripciones, pruebas, usuarios activos y cancelaciones

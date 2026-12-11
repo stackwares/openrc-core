@@ -9,9 +9,9 @@ VENTES EN DIRECT
 • Filtrez les nouveaux abonnements, renouvellements, essais, conversions, remboursements et annulations
 
 REVENUS ET VERSEMENTS
-• Les revenus et les montants perçus, avec ou sans les frais de l’App Store et de Google Play
+• Les revenus et les montants perçus, avec ou sans les frais des boutiques
 • Vos propres taux de frais et plus de 100 devises d’affichage
-• Les prochaines dates de versement selon le calendrier fiscal d’Apple et celui de Google Play
+• Les prochaines dates de versement selon le calendrier de versement de chaque boutique
 
 GRAPHIQUES
 • MRR, ARR, revenus, abonnements, essais, utilisateurs actifs et désabonnements

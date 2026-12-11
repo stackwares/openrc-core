@@ -9,9 +9,9 @@ JUALAN LANGSUNG
 • Tapis langganan baharu, pembaharuan, percubaan, pertukaran, bayaran balik dan pembatalan
 
 HASIL DAN PEMBAYARAN
-• Hasil dan terimaan, dengan pilihan selepas yuran App Store dan Google Play
+• Hasil dan terimaan, dengan pilihan selepas yuran kedai
 • Kadar yuran anda sendiri dan lebih 100 mata wang paparan
-• Tarikh pembayaran akan datang pada kalendar fiskal Apple dan jadual Google Play
+• Tarikh pembayaran akan datang mengikut jadual pembayaran setiap kedai
 
 CARTA
 • MRR, ARR, hasil, langganan, percubaan, pengguna aktif dan churn

@@ -9,9 +9,9 @@ VENDITE IN TEMPO REALE
 • Filtra nuovi abbonamenti, rinnovi, prove, conversioni, rimborsi e annullamenti
 
 RICAVI E ACCREDITI
-• Ricavi e incassi, anche al netto delle commissioni di App Store e Google Play
+• Ricavi e incassi, anche al netto delle commissioni degli store
 • Le tue aliquote di commissione e oltre 100 valute di visualizzazione
-• Le prossime date di accredito secondo il calendario fiscale di Apple e quello di Google Play
+• Le prossime date di accredito secondo il calendario dei pagamenti di ciascuno store
 
 GRAFICI
 • MRR, ARR, ricavi, abbonamenti, prove, utenti attivi e abbandono

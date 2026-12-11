@@ -9,9 +9,9 @@ PRODEJE ŽIVĚ
 • Filtrování nových předplatných, obnovení, zkušebních verzí, převodů, vrácených plateb a zrušení
 
 TRŽBY A VÝPLATY
-• Tržby a výnosy, volitelně po poplatcích App Store a Google Play
+• Tržby a výnosy, volitelně po poplatcích obchodů
 • Vlastní sazby poplatků a více než 100 zobrazovaných měn
-• Termíny nadcházejících výplat podle fiskálního kalendáře Applu a harmonogramu Google Play
+• Termíny nadcházejících výplat podle harmonogramu výplat každého obchodu
 
 GRAFY
 • MRR, ARR, tržby, předplatná, zkušební verze, aktivní uživatelé a odchody

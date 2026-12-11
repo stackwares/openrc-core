@@ -9,9 +9,9 @@ Jelentkezzen be a RevenueCat-fiókjával. Az OpenRC az Ön eszközén tölti be 
 • Új előfizetések, megújítások, próbaidőszakok, átváltások, visszatérítések és lemondások szűrése
 
 BEVÉTEL ÉS KIFIZETÉSEK
-• Bevétel és nettó bevétel, igény szerint az App Store és a Google Play díjai után
+• Bevétel és nettó bevétel, igény szerint az áruházak díjai után
 • Saját díjarányok és több mint 100 megjelenítési pénznem
-• Közelgő kifizetési időpontok az Apple pénzügyi naptára és a Google Play ütemezése szerint
+• Közelgő kifizetési időpontok az egyes áruházak kifizetési ütemezése szerint
 
 DIAGRAMOK
 • MRR, ARR, bevétel, előfizetések, próbaidőszakok, aktív felhasználók és lemorzsolódás

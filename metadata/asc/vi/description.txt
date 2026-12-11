@@ -9,9 +9,9 @@ DOANH SỐ TRỰC TIẾP
 • Lọc gói đăng ký mới, gia hạn, dùng thử, chuyển đổi, hoàn tiền và hủy
 
 DOANH THU VÀ THANH TOÁN
-• Doanh thu và khoản thực nhận, có thể tính sau phí App Store và Google Play
+• Doanh thu và khoản thực nhận, có thể tính sau phí của cửa hàng ứng dụng
 • Mức phí do bạn tự đặt và hơn 100 loại tiền tệ hiển thị
-• Ngày thanh toán sắp tới theo lịch tài chính của Apple và lịch của Google Play
+• Ngày thanh toán sắp tới theo lịch thanh toán của từng cửa hàng
 
 BIỂU ĐỒ
 • MRR, ARR, doanh thu, gói đăng ký, dùng thử, người dùng hoạt động và tỷ lệ rời bỏ

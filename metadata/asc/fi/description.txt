@@ -9,9 +9,9 @@ REAALIAIKAINEN MYYNTI
 • Suodata uusia tilauksia, uusintoja, kokeiluja, muuntumisia, hyvityksiä ja peruutuksia
 
 LIIKEVAIHTO JA MAKSUT
-• Liikevaihto ja nettotulot, halutessasi App Storen ja Google Playn maksujen jälkeen
+• Liikevaihto ja nettotulot, halutessasi kauppojen maksujen jälkeen
 • Omat maksuprosenttisi ja yli 100 näyttövaluuttaa
-• Tulevat maksupäivät Applen tilikalenterin ja Google Playn aikataulun mukaan
+• Tulevat maksupäivät kunkin kaupan maksuaikataulun mukaan
 
 KAAVIOT
 • MRR, ARR, liikevaihto, tilaukset, kokeilut, aktiiviset käyttäjät ja poistuma

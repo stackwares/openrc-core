@@ -9,9 +9,9 @@ SPRZEDAŻ NA ŻYWO
 • Filtry: nowe subskrypcje, odnowienia, okresy próbne, przejścia na płatne, zwroty i anulowania
 
 PRZYCHODY I WYPŁATY
-• Przychody i wpływy, opcjonalnie po opłatach App Store i Google Play
+• Przychody i wpływy, opcjonalnie po opłatach sklepów
 • Własne stawki opłat i ponad 100 walut wyświetlania
-• Terminy nadchodzących wypłat według kalendarza fiskalnego Apple i harmonogramu Google Play
+• Terminy nadchodzących wypłat według harmonogramu wypłat każdego sklepu
 
 WYKRESY
 • MRR, ARR, przychody, subskrypcje, okresy próbne, aktywni użytkownicy i rezygnacje (churn)

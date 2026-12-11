@@ -9,9 +9,9 @@ VENDES EN DIRECTE
 • Filtra subscripcions noves, renovacions, proves, conversions, reemborsaments i cancel·lacions
 
 INGRESSOS I PAGAMENTS
-• Ingressos i ingressos nets, opcionalment després de les comissions de l’App Store i Google Play
+• Ingressos i ingressos nets, opcionalment després de les comissions de les botigues
 • Les teves pròpies comissions i més de 100 monedes de visualització
-• Dates dels propers pagaments segons el calendari fiscal d’Apple i el de Google Play
+• Dates dels propers pagaments segons el calendari de pagaments de cada botiga
 
 GRÀFICS
 • MRR, ARR, ingressos, subscripcions, proves, usuaris actius i cancel·lacions

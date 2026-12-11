@@ -9,9 +9,9 @@ PRODAJA UŽIVO
 • Filtriranje novih pretplata, obnova, probnih razdoblja, prelazaka, povrata novca i otkazivanja
 
 PRIHOD I ISPLATE
-• Prihod i neto prihod, po želji nakon naknada App Storea i Google Playa
+• Prihod i neto prihod, po želji nakon naknada trgovina
 • Vaše vlastite stope naknada i više od 100 valuta prikaza
-• Nadolazeći datumi isplata prema Appleovu fiskalnom kalendaru i rasporedu Google Playa
+• Nadolazeći datumi isplata prema rasporedu isplata svake trgovine
 
 GRAFIKONI
 • MRR, ARR, prihod, pretplate, probna razdoblja, aktivni korisnici i odljev

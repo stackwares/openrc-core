@@ -9,9 +9,9 @@ LIVE SALES
 • Filter new subscriptions, renewals, trials, conversions, refunds and cancellations
 
 REVENUE AND PAYOUTS
-• Revenue and proceeds, optionally after App Store and Google Play fees
+• Revenue and proceeds, optionally after store fees
 • Your own fee rates and more than 100 display currencies
-• Upcoming payout dates on Apple's fiscal calendar and Google Play's schedule
+• Upcoming payout dates on each store's payout schedule
 
 CHARTS
 • MRR, ARR, revenue, subscriptions, trials, active users and churn

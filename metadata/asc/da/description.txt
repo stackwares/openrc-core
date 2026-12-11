@@ -9,9 +9,9 @@ LIVE-SALG
 • Filtrer nye abonnementer, fornyelser, prøveperioder, konverteringer, refunderinger og annulleringer
 
 OMSÆTNING OG UDBETALINGER
-• Omsætning og udbetaling, om du vil efter gebyrer til App Store og Google Play
+• Omsætning og udbetaling, om du vil efter butikkernes gebyrer
 • Dine egne gebyrsatser og mere end 100 visningsvalutaer
-• Kommende udbetalingsdatoer efter Apples regnskabskalender og Google Plays tidsplan
+• Kommende udbetalingsdatoer efter hver butiks udbetalingsplan
 
 DIAGRAMMER
 • MRR, ARR, omsætning, abonnementer, prøveperioder, aktive brugere og frafald
