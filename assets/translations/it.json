@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Vengono inviati solo gli ID dei prodotti e il periodo di fatturazione che indicano. Nessun dato su ricavi o clienti.",
     "parserNote": "Ricava il periodo dall’ID del prodotto.",
     "aiNoKeyBody": "Collega un modello per suggerire i nomi con l’IA, oppure usa i nomi integrati.",
-    "aiConsentBody": "L’IA è disattivata per questa app. Consenti l’uso dei dati da parte dell’IA in Impostazioni, Privacy, oppure usa i nomi integrati.",
+    "aiConsentBody": "L’IA ha bisogno del tuo permesso per il fornitore collegato. Consentilo in Impostazioni, Privacy, oppure usa i nomi integrati.",
     "aiProgress": "Assegnazione nomi: {done} di {total}...",
     "stop": "Interrompi",
     "aiNothing": "Nessun nome da suggerire.",
@@ -1015,7 +1015,8 @@
     "save": "Salva",
     "privacy": "Privacy",
     "aiConsent": "Consenti Chiedi",
-    "aiConsentHint": "Invia la tua domanda e i risultati dei grafici al fornitore di modelli che scegli. La chiave resta su questo dispositivo.",
+    "aiConsentHint": "Chiedi e i nomi dei prodotti con IA inviano le tue domande e i dati di RevenueCat necessari per rispondere, comprese le singole vendite, al fornitore di IA che colleghi. La tua chiave resta su questo dispositivo.",
+    "aiConsentHintProvider": "Chiedi e i nomi dei prodotti con IA inviano le tue domande e i dati di RevenueCat necessari per rispondere, comprese le singole vendite, a {provider}. La tua chiave resta su questo dispositivo.",
     "shareUsage": "Condividi l’uso in forma anonima",
     "shareUsageHint": "Segnalazioni di arresti anomali e schermate usate. Mai il tuo account, le app o i ricavi.",
     "help": "Aiuto",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Usare Chiedi con i tuoi numeri?",
-      "body": "Chiedi invia la tua domanda e i risultati dei grafici al fornitore di modelli che scegli. La chiave resta su questo dispositivo. Transazioni, Ricavi e Grafici funzionano sempre anche senza.",
+      "body": "Chiedi invia le tue domande e i dati di RevenueCat necessari per rispondere al fornitore di IA che colleghi: OpenRouter, OpenAI, Anthropic, DeepSeek o un server che inserisci. Possono includere nomi di app e prodotti, totali, grafici e singole vendite con la cronologia degli acquisti di un cliente (paese, piattaforma, importi, date e ID transazione). Gli ID cliente sono abbreviati; nomi ed e-mail non vengono mai inviati. Non viene inviato nulla finché non colleghi un fornitore e lo confermi. La chiave resta su questo dispositivo. Transazioni, Ricavi e Grafici funzionano sempre anche senza Chiedi.",
       "continue": "Continua con Chiedi",
       "notNow": "Non ora"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "Chiedi per ora è disattivato",
-      "body": "Chiedi invia la tua domanda e i risultati dei grafici al fornitore di modelli che scegli. La chiave resta su questo dispositivo. Attivalo per iniziare una conversazione. Transazioni, Ricavi e Grafici restano invariati.",
+      "body": "Chiedi invia le tue domande e i dati di RevenueCat necessari per rispondere al fornitore di IA che colleghi: OpenRouter, OpenAI, Anthropic, DeepSeek o un server che inserisci. Possono includere nomi di app e prodotti, totali, grafici e singole vendite con la cronologia degli acquisti di un cliente (paese, piattaforma, importi, date e ID transazione). Gli ID cliente sono abbreviati; nomi ed e-mail non vengono mai inviati. Attivalo per configurare un fornitore. Transazioni, Ricavi e Grafici restano invariati.",
+      "titleProvider": "Condividere i dati con {provider}?",
+      "bodyProvider": "Chiedi invierà le tue domande e i dati di RevenueCat necessari per rispondere a {provider}, che li tratta secondo la propria informativa sulla privacy. Possono includere nomi di app e prodotti, totali, grafici e singole vendite con la cronologia degli acquisti di un cliente (paese, piattaforma, importi, date e ID transazione). Gli ID cliente sono abbreviati; nomi ed e-mail non vengono mai inviati. Non viene inviato nulla finché non lo consenti, e puoi disattivarlo in Impostazioni, Privacy.",
       "allow": "Consenti Chiedi"
     }
   },

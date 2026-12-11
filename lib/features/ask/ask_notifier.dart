@@ -6,6 +6,9 @@ import 'package:openrc/models/agent_block.dart';
 import 'package:openrc/models/agent_block_payload.dart';
 import 'package:openrc/services/agent/agent_conversation_runner.dart';
 import 'package:openrc/services/agent/agent_llm_client.dart';
+import 'package:openrc/services/agent/agent_settings_store.dart';
+import 'package:openrc/services/agent/ai_consent.dart';
+import 'package:openrc/services/onboarding_prefs_store.dart';
 import 'package:openrc/services/telemetry.dart';
 
 final askNotifierProvider =
@@ -107,6 +110,14 @@ class AskNotifier extends Notifier<List<AgentTurn>> {
   Future<void> submit(String prompt) async {
     final trimmed = prompt.trim();
     if (trimmed.isEmpty || isRunning) return;
+    // Never send without consent for the connected provider (Apple). The
+    // Ask tab already shows its consent gate; this guards every other path.
+    if (!aiConsentCovers(
+      ref.read(onboardingPrefsProvider),
+      ref.read(agentSettingsProvider).value,
+    )) {
+      return;
+    }
     final history = _historyFor(state);
     final token = CancelToken();
     _cancelToken = token;

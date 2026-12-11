@@ -20,6 +20,11 @@ All notable changes to OpenRC are listed here. The format follows
 
 ### Changed
 
+- Ask's permission (iPhone, iPad, Mac) now names the AI provider it shares
+  data with, lists exactly what is sent (including individual sales and a
+  customer's purchase history; never names or emails), and asks again after
+  switching to another provider.
+
 - iPhone, iPad and Mac show Google sales with a plain storefront icon instead
   of the Android robot.
 

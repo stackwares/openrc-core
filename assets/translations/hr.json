@@ -564,7 +564,7 @@
     "aiPrivacyBody": "Šalju se samo ID-ovi proizvoda i razdoblje naplate koje označavaju. Nikakvi podaci o prihodu ni kupcima.",
     "parserNote": "Razdoblje označava prema ID-u proizvoda.",
     "aiNoKeyBody": "Povežite model za prijedloge naziva pomoću AI-ja ili koristite ugrađene nazive.",
-    "aiConsentBody": "AI je isključen za ovu aplikaciju. Dopustite korištenje podataka za AI u Postavke, Privatnost ili koristite ugrađene nazive.",
+    "aiConsentBody": "AI treba vaše dopuštenje za povezanog pružatelja. Dopustite to u Postavke, Privatnost ili koristite ugrađene nazive.",
     "aiProgress": "Imenovanje {done} od {total}...",
     "stop": "Zaustavi",
     "aiNothing": "Nema naziva za predložiti.",
@@ -1054,7 +1054,8 @@
     "save": "Spremi",
     "privacy": "Privatnost",
     "aiConsent": "Dopusti Pitaj",
-    "aiConsentHint": "Šalje vaše pitanje i rezultate grafikona pružatelju modela kojeg odaberete. Ključ ostaje na ovom uređaju.",
+    "aiConsentHint": "Pitaj i AI nazivi proizvoda šalju vaša pitanja i RevenueCat podatke potrebne za odgovor, uključujući pojedinačne prodaje, pružatelju AI-ja kojeg povežete. Vaš ključ ostaje na ovom uređaju.",
+    "aiConsentHintProvider": "Pitaj i AI nazivi proizvoda šalju vaša pitanja i RevenueCat podatke potrebne za odgovor, uključujući pojedinačne prodaje, usluzi {provider}. Vaš ključ ostaje na ovom uređaju.",
     "shareUsage": "Dijeli anonimnu upotrebu",
     "shareUsageHint": "Izvješća o rušenju i koji se zasloni koriste. Nikad vaš račun, aplikacije ni prihod.",
     "help": "Pomoć",
@@ -1257,7 +1258,7 @@
     },
     "aiConsent": {
       "title": "Koristiti Pitaj s vašim brojkama?",
-      "body": "Pitaj šalje vaše pitanje i rezultate grafikona pružatelju modela kojeg odaberete. Ključ ostaje na ovom uređaju. Transakcije, Prihod i Grafikoni uvijek rade i bez toga.",
+      "body": "Pitaj šalje vaša pitanja i RevenueCat podatke potrebne za odgovor pružatelju AI-ja kojeg povežete: OpenRouter, OpenAI, Anthropic, DeepSeek ili poslužitelju koji unesete. To može uključivati nazive aplikacija i proizvoda, ukupne iznose, grafikone i pojedinačne prodaje s poviješću kupnji kupca (država, platforma, iznosi, datumi i ID-jevi transakcija). ID-jevi kupaca skraćuju se; imena i e-adrese nikada se ne šalju. Ništa se ne šalje dok ne povežete pružatelja i ne potvrdite to. Ključ ostaje na ovom uređaju. Transakcije, Prihod i Grafikoni uvijek rade i bez Pitaj.",
       "continue": "Nastavi s Pitaj",
       "notNow": "Ne sada"
     },
@@ -1274,7 +1275,9 @@
     },
     "askGate": {
       "title": "Pitaj je za sada isključen",
-      "body": "Pitaj šalje vaše pitanje i rezultate grafikona pružatelju modela kojeg odaberete. Ključ ostaje na ovom uređaju. Uključite ovo za početak razgovora. Transakcije, Prihod i Grafikoni ostaju nepromijenjeni.",
+      "body": "Pitaj šalje vaša pitanja i RevenueCat podatke potrebne za odgovor pružatelju AI-ja kojeg povežete: OpenRouter, OpenAI, Anthropic, DeepSeek ili poslužitelju koji unesete. To može uključivati nazive aplikacija i proizvoda, ukupne iznose, grafikone i pojedinačne prodaje s poviješću kupnji kupca (država, platforma, iznosi, datumi i ID-jevi transakcija). ID-jevi kupaca skraćuju se; imena i e-adrese nikada se ne šalju. Uključite ovo za postavljanje pružatelja. Transakcije, Prihod i Grafikoni ostaju nepromijenjeni.",
+      "titleProvider": "Podijeliti podatke s uslugom {provider}?",
+      "bodyProvider": "Pitaj će poslati vaša pitanja i RevenueCat podatke potrebne za odgovor usluzi {provider}, koja ih obrađuje prema vlastitoj politici privatnosti. To može uključivati nazive aplikacija i proizvoda, ukupne iznose, grafikone i pojedinačne prodaje s poviješću kupnji kupca (država, platforma, iznosi, datumi i ID-jevi transakcija). ID-jevi kupaca skraćuju se; imena i e-adrese nikada se ne šalju. Ništa se ne šalje dok to ne dopustite, a možete to isključiti u Postavkama, Privatnost.",
       "allow": "Dopusti Pitaj"
     }
   },

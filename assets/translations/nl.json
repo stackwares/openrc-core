@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Alleen product-ID’s en de factureringsperiode die erin staat worden verstuurd. Geen omzet- of klantgegevens.",
     "parserNote": "Benoemt de periode op basis van de product-ID.",
     "aiNoKeyBody": "Koppel een model om namen met AI voor te stellen, of gebruik ingebouwde namen.",
-    "aiConsentBody": "AI staat uit voor deze app. Sta het gebruik van gegevens door AI toe onder Instellingen, Privacy, of gebruik ingebouwde namen.",
+    "aiConsentBody": "AI heeft je toestemming nodig voor de gekoppelde aanbieder. Sta het toe onder Instellingen, Privacy, of gebruik ingebouwde namen.",
     "aiProgress": "{done} van {total} benoemd...",
     "stop": "Stop",
     "aiNothing": "Geen namen om voor te stellen.",
@@ -1015,7 +1015,8 @@
     "save": "Bewaar",
     "privacy": "Privacy",
     "aiConsent": "Sta Vraag toe",
-    "aiConsentHint": "Stuurt je vraag en de grafiekresultaten naar de modelaanbieder die je kiest. De sleutel blijft op dit apparaat.",
+    "aiConsentHint": "Vraag en AI-productnamen sturen je vragen en de RevenueCat-gegevens die nodig zijn om ze te beantwoorden, inclusief afzonderlijke verkopen, naar de AI-aanbieder die je koppelt. Je sleutel blijft op dit apparaat.",
+    "aiConsentHintProvider": "Vraag en AI-productnamen sturen je vragen en de RevenueCat-gegevens die nodig zijn om ze te beantwoorden, inclusief afzonderlijke verkopen, naar {provider}. Je sleutel blijft op dit apparaat.",
     "shareUsage": "Deel anoniem gebruik",
     "shareUsageHint": "Crashrapporten en welke schermen worden gebruikt. Nooit je account, apps of omzet.",
     "help": "Help",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Vraag gebruiken met je cijfers?",
-      "body": "Vraag stuurt je vraag en de grafiekresultaten naar de modelaanbieder die je kiest. De sleutel blijft op dit apparaat. Transacties, Omzet en Grafieken werken altijd zonder.",
+      "body": "Vraag stuurt je vragen en de RevenueCat-gegevens die nodig zijn om ze te beantwoorden naar de AI-aanbieder die je koppelt: OpenRouter, OpenAI, Anthropic, DeepSeek of een server die je invoert. Dat kan app- en productnamen, totalen, grafieken en afzonderlijke verkopen met de aankoopgeschiedenis van een klant omvatten (land, platform, bedragen, datums en transactie-ID's). Klant-ID's worden ingekort; namen en e-mailadressen worden nooit verzonden. Er wordt niets verzonden totdat je een aanbieder koppelt en dat bevestigt. Je sleutel blijft op dit apparaat. Transacties, Omzet en Grafieken werken altijd zonder Vraag.",
       "continue": "Ga verder met Vraag",
       "notNow": "Niet nu"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "Vraag staat voorlopig uit",
-      "body": "Vraag stuurt je vraag en de grafiekresultaten naar de modelaanbieder die je kiest. De sleutel blijft op dit apparaat. Zet dit aan om een gesprek te starten. Transacties, Omzet en Grafieken blijven ongewijzigd.",
+      "body": "Vraag stuurt je vragen en de RevenueCat-gegevens die nodig zijn om ze te beantwoorden naar de AI-aanbieder die je koppelt: OpenRouter, OpenAI, Anthropic, DeepSeek of een server die je invoert. Dat kan app- en productnamen, totalen, grafieken en afzonderlijke verkopen met de aankoopgeschiedenis van een klant omvatten (land, platform, bedragen, datums en transactie-ID's). Klant-ID's worden ingekort; namen en e-mailadressen worden nooit verzonden. Zet dit aan om een aanbieder in te stellen. Transacties, Omzet en Grafieken blijven ongewijzigd.",
+      "titleProvider": "Gegevens delen met {provider}?",
+      "bodyProvider": "Vraag zal je vragen en de RevenueCat-gegevens die nodig zijn om ze te beantwoorden naar {provider} sturen. Daar worden ze verwerkt volgens het eigen privacybeleid. Dat kan app- en productnamen, totalen, grafieken en afzonderlijke verkopen met de aankoopgeschiedenis van een klant omvatten (land, platform, bedragen, datums en transactie-ID's). Klant-ID's worden ingekort; namen en e-mailadressen worden nooit verzonden. Er wordt niets verzonden totdat je het toestaat, en je kunt het uitzetten in Instellingen, Privacy.",
       "allow": "Sta Vraag toe"
     }
   },

@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Only product IDs and the billing period they name are sent. No revenue or customer data.",
     "parserNote": "Labels the period from the product ID.",
     "aiNoKeyBody": "Connect a model to suggest names with AI, or use built-in names.",
-    "aiConsentBody": "AI is turned off for this app. Allow AI data use under Settings, Privacy, or use built-in names.",
+    "aiConsentBody": "AI needs your permission for the connected provider. Allow it under Settings, Privacy, or use built-in names.",
     "aiProgress": "Naming {done} of {total}...",
     "stop": "Stop",
     "aiNothing": "No names to suggest.",
@@ -1015,7 +1015,8 @@
     "save": "Save",
     "privacy": "Privacy",
     "aiConsent": "Allow Ask",
-    "aiConsentHint": "Sends your question and chart results to the model provider you choose. The key stays on this device.",
+    "aiConsentHint": "Ask and AI product names send your questions and the RevenueCat data needed to answer them, including individual sales, to the AI provider you connect. Your key stays on this device.",
+    "aiConsentHintProvider": "Ask and AI product names send your questions and the RevenueCat data needed to answer them, including individual sales, to {provider}. Your key stays on this device.",
     "shareUsage": "Share anonymous usage",
     "shareUsageHint": "Crash reports and which screens are used. Never your account, apps or revenue.",
     "help": "Help",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Use Ask with your numbers?",
-      "body": "Ask sends your question and the chart results to the model provider you choose. The key stays on this device. Transactions, Revenue, and Charts always work without it.",
+      "body": "Ask sends your questions, and the RevenueCat data needed to answer them, to the AI provider you connect: OpenRouter, OpenAI, Anthropic, DeepSeek or a server you enter. That can include app and product names, totals, charts, and individual sales with a customer's purchase history (country, platform, amounts, dates and transaction IDs). Customer IDs are shortened; names and emails are never sent. Nothing is sent until you connect a provider and confirm it. Your key stays on this device. Transactions, Revenue and Charts always work without Ask.",
       "continue": "Continue with Ask",
       "notNow": "Not now"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "Ask is off for now",
-      "body": "Ask sends your question and the chart results to the model provider you choose. The key stays on this device. Turn this on to start a conversation. Transactions, Revenue, and Charts are unchanged.",
+      "body": "Ask sends your questions, and the RevenueCat data needed to answer them, to the AI provider you connect: OpenRouter, OpenAI, Anthropic, DeepSeek or a server you enter. That can include app and product names, totals, charts, and individual sales with a customer's purchase history (country, platform, amounts, dates and transaction IDs). Customer IDs are shortened; names and emails are never sent. Turn this on to set up a provider. Transactions, Revenue and Charts are unchanged.",
+      "titleProvider": "Share data with {provider}?",
+      "bodyProvider": "Ask will send your questions, and the RevenueCat data needed to answer them, to {provider}, which handles it under its own privacy policy. That can include app and product names, totals, charts, and individual sales with a customer's purchase history (country, platform, amounts, dates and transaction IDs). Customer IDs are shortened; names and emails are never sent. Nothing is sent until you allow it, and you can turn it off in Settings, Privacy.",
       "allow": "Allow Ask"
     }
   },

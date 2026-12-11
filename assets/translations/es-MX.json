@@ -548,7 +548,7 @@
     "aiPrivacyBody": "Solo se envían los ID de producto y el período que indican. Sin ingresos ni datos de clientes.",
     "parserNote": "Etiqueta el período según el ID del producto.",
     "aiNoKeyBody": "Conecta un modelo para sugerir nombres con IA o usa los nombres integrados.",
-    "aiConsentBody": "La IA está desactivada para esta app. Permite el uso de datos de IA en Configuración, Privacidad, o usa los nombres integrados.",
+    "aiConsentBody": "La IA necesita tu permiso para el proveedor conectado. Permítelo en Configuración, Privacidad, o usa los nombres integrados.",
     "aiProgress": "Nombrando {done} de {total}...",
     "stop": "Detener",
     "aiNothing": "No hay nombres que sugerir.",
@@ -841,7 +841,8 @@
     "save": "Guardar",
     "privacy": "Privacidad",
     "aiConsent": "Permitir Preguntar",
-    "aiConsentHint": "Envía tu pregunta y los resultados de los gráficos al proveedor de modelo que elijas. La clave se queda en este dispositivo.",
+    "aiConsentHint": "Preguntar y los nombres de producto con IA envían tus preguntas y los datos de RevenueCat necesarios para responderlas, incluidas las ventas individuales, al proveedor de IA que conectes. La clave se queda en este dispositivo.",
+    "aiConsentHintProvider": "Preguntar y los nombres de producto con IA envían tus preguntas y los datos de RevenueCat necesarios para responderlas, incluidas las ventas individuales, a {provider}. La clave se queda en este dispositivo.",
     "shareUsage": "Compartir uso anónimo",
     "shareUsageHint": "Informes de errores y pantallas que usas. Nunca tu cuenta, tus apps ni tus ingresos.",
     "watchIntroduction": "Ver la introducción",
@@ -1299,7 +1300,7 @@
     },
     "aiConsent": {
       "title": "¿Usar Preguntar con tus números?",
-      "body": "Preguntar envía tu pregunta y los resultados de los gráficos al proveedor de modelo que elijas. La clave se queda en este dispositivo. Transacciones, Ingresos y Gráficos siempre funcionan sin esto.",
+      "body": "Preguntar envía tus preguntas y los datos de RevenueCat necesarios para responderlas al proveedor de IA que conectes: OpenRouter, OpenAI, Anthropic, DeepSeek o un servidor que introduzcas. Eso puede incluir nombres de apps y de productos, totales, gráficos y ventas individuales con el historial de compras de un cliente (país, plataforma, importes, fechas e ID de transacción). Los ID de cliente se acortan; los nombres y los correos electrónicos nunca se envían. No se envía nada hasta que conectes un proveedor y lo confirmes. La clave se queda en este dispositivo. Transacciones, Ingresos y Gráficos siempre funcionan sin Preguntar.",
       "continue": "Continuar con Preguntar",
       "notNow": "Ahora no"
     },
@@ -1316,7 +1317,9 @@
     },
     "askGate": {
       "title": "Preguntar está desactivado por ahora",
-      "body": "Preguntar envía tu pregunta y los resultados de los gráficos al proveedor de modelo que elijas. La clave se queda en este dispositivo. Actívalo para empezar una conversación. Transacciones, Ingresos y Gráficos no cambian.",
+      "body": "Preguntar envía tus preguntas y los datos de RevenueCat necesarios para responderlas al proveedor de IA que conectes: OpenRouter, OpenAI, Anthropic, DeepSeek o un servidor que introduzcas. Eso puede incluir nombres de apps y de productos, totales, gráficos y ventas individuales con el historial de compras de un cliente (país, plataforma, importes, fechas e ID de transacción). Los ID de cliente se acortan; los nombres y los correos electrónicos nunca se envían. Actívalo para configurar un proveedor. Transacciones, Ingresos y Gráficos no cambian.",
+      "titleProvider": "¿Compartir datos con {provider}?",
+      "bodyProvider": "Preguntar enviará tus preguntas y los datos de RevenueCat necesarios para responderlas a {provider}, que los trata según su propia política de privacidad. Eso puede incluir nombres de apps y de productos, totales, gráficos y ventas individuales con el historial de compras de un cliente (país, plataforma, importes, fechas e ID de transacción). Los ID de cliente se acortan; los nombres y los correos electrónicos nunca se envían. No se envía nada hasta que lo permitas, y puedes desactivarlo en Configuración, Privacidad.",
       "allow": "Permitir Preguntar"
     }
   },

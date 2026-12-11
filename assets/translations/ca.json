@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Només s’envien els ID dels productes i el període de facturació que indiquen. Cap dada d’ingressos ni de clients.",
     "parserNote": "Etiqueta el període a partir de l’ID del producte.",
     "aiNoKeyBody": "Connecta un model per suggerir noms amb IA o fes servir els noms integrats.",
-    "aiConsentBody": "La IA està desactivada per a aquesta app. Permet l’ús de dades amb IA a Configuració, Privadesa, o fes servir els noms integrats.",
+    "aiConsentBody": "La IA necessita el teu permís per al proveïdor connectat. Permet-ho a Configuració, Privadesa, o fes servir els noms integrats.",
     "aiProgress": "Posant nom a {done} de {total}...",
     "stop": "Atura",
     "aiNothing": "No hi ha cap nom per suggerir.",
@@ -1015,7 +1015,8 @@
     "save": "Desa",
     "privacy": "Privadesa",
     "aiConsent": "Permet Pregunta",
-    "aiConsentHint": "Envia la teva pregunta i els resultats dels gràfics al proveïdor de models que triïs. La clau es queda en aquest dispositiu.",
+    "aiConsentHint": "Pregunta i els noms de producte amb IA envien les teves preguntes i les dades de RevenueCat necessàries per respondre-les, incloses les vendes individuals, al proveïdor d’IA que connectis. La clau es queda en aquest dispositiu.",
+    "aiConsentHintProvider": "Pregunta i els noms de producte amb IA envien les teves preguntes i les dades de RevenueCat necessàries per respondre-les, incloses les vendes individuals, a {provider}. La clau es queda en aquest dispositiu.",
     "shareUsage": "Comparteix l’ús anònim",
     "shareUsageHint": "Informes d’errors i quines pantalles es fan servir. Mai el teu compte, apps ni ingressos.",
     "help": "Ajuda",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Vols fer servir Pregunta amb les teves xifres?",
-      "body": "Pregunta envia la teva pregunta i els resultats dels gràfics al proveïdor de models que triïs. La clau es queda en aquest dispositiu. Transaccions, Ingressos i Gràfics sempre funcionen sense això.",
+      "body": "Pregunta envia les teves preguntes i les dades de RevenueCat necessàries per respondre-les al proveïdor d’IA que connectis: OpenRouter, OpenAI, Anthropic, DeepSeek o un servidor que introdueixis. Això pot incloure noms d’apps i de productes, totals, gràfics i vendes individuals amb l’historial de compres d’un client (país, plataforma, imports, dates i ID de transacció). Els ID de client s’abreugen; els noms i els correus electrònics no s’envien mai. No s’envia res fins que connectes un proveïdor i ho confirmes. La clau es queda en aquest dispositiu. Transaccions, Ingressos i Gràfics sempre funcionen sense Pregunta.",
       "continue": "Continua amb Pregunta",
       "notNow": "Ara no"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "Pregunta està desactivat de moment",
-      "body": "Pregunta envia la teva pregunta i els resultats dels gràfics al proveïdor de models que triïs. La clau es queda en aquest dispositiu. Activa-ho per començar una conversa. Transaccions, Ingressos i Gràfics no canvien.",
+      "body": "Pregunta envia les teves preguntes i les dades de RevenueCat necessàries per respondre-les al proveïdor d’IA que connectis: OpenRouter, OpenAI, Anthropic, DeepSeek o un servidor que introdueixis. Això pot incloure noms d’apps i de productes, totals, gràfics i vendes individuals amb l’historial de compres d’un client (país, plataforma, imports, dates i ID de transacció). Els ID de client s’abreugen; els noms i els correus electrònics no s’envien mai. Activa-ho per configurar un proveïdor. Transaccions, Ingressos i Gràfics no canvien.",
+      "titleProvider": "Compartir dades amb {provider}?",
+      "bodyProvider": "Pregunta enviarà les teves preguntes i les dades de RevenueCat necessàries per respondre-les a {provider}, que les tracta segons la seva pròpia política de privadesa. Això pot incloure noms d’apps i de productes, totals, gràfics i vendes individuals amb l’historial de compres d’un client (país, plataforma, imports, dates i ID de transacció). Els ID de client s’abreugen; els noms i els correus electrònics no s’envien mai. No s’envia res fins que ho permetis, i ho pots desactivar a Configuració, Privadesa.",
       "allow": "Permet Pregunta"
     }
   },

@@ -542,7 +542,7 @@
     "aiPrivacyBody": "Hanya ID produk dan tempoh pengebilan yang dinyatakan dihantar. Tiada data hasil atau pelanggan.",
     "parserNote": "Melabel tempoh daripada ID produk.",
     "aiNoKeyBody": "Sambungkan model untuk mencadangkan nama dengan AI, atau gunakan nama terbina dalam.",
-    "aiConsentBody": "AI dimatikan untuk apl ini. Benarkan penggunaan data AI di Tetapan, Privasi, atau gunakan nama terbina dalam.",
+    "aiConsentBody": "AI memerlukan kebenaran anda untuk penyedia yang disambungkan. Benarkan di Tetapan, Privasi, atau gunakan nama terbina dalam.",
     "aiProgress": "Menamakan {done} daripada {total}...",
     "stop": "Henti",
     "aiNothing": "Tiada nama untuk dicadangkan.",
@@ -976,7 +976,8 @@
     "save": "Simpan",
     "privacy": "Privasi",
     "aiConsent": "Benarkan Tanya",
-    "aiConsentHint": "Menghantar soalan dan keputusan carta anda kepada penyedia model yang anda pilih. Kunci kekal pada peranti ini.",
+    "aiConsentHint": "Tanya dan nama produk AI menghantar soalan anda dan data RevenueCat yang diperlukan untuk menjawabnya, termasuk jualan individu, kepada penyedia AI yang anda sambungkan. Kunci anda kekal pada peranti ini.",
+    "aiConsentHintProvider": "Tanya dan nama produk AI menghantar soalan anda dan data RevenueCat yang diperlukan untuk menjawabnya, termasuk jualan individu, kepada {provider}. Kunci anda kekal pada peranti ini.",
     "shareUsage": "Kongsi penggunaan tanpa nama",
     "shareUsageHint": "Laporan ranap dan skrin yang digunakan. Tidak sekali-kali akaun, apl atau hasil anda.",
     "help": "Bantuan",
@@ -1177,7 +1178,7 @@
     },
     "aiConsent": {
       "title": "Gunakan Tanya dengan angka anda?",
-      "body": "Tanya menghantar soalan dan keputusan carta anda kepada penyedia model yang anda pilih. Kunci kekal pada peranti ini. Transaksi, Hasil dan Carta sentiasa berfungsi tanpanya.",
+      "body": "Tanya menghantar soalan anda dan data RevenueCat yang diperlukan untuk menjawabnya kepada penyedia AI yang anda sambungkan: OpenRouter, OpenAI, Anthropic, DeepSeek atau pelayan yang anda masukkan. Ini boleh termasuk nama apl dan produk, jumlah, carta, dan jualan individu bersama sejarah pembelian pelanggan (negara, platform, amaun, tarikh dan ID transaksi). ID pelanggan dipendekkan; nama dan e-mel tidak pernah dihantar. Tiada apa-apa dihantar sehingga anda menyambungkan penyedia dan mengesahkannya. Kunci kekal pada peranti ini. Transaksi, Hasil dan Carta sentiasa berfungsi tanpa Tanya.",
       "continue": "Teruskan dengan Tanya",
       "notNow": "Bukan sekarang"
     },
@@ -1194,7 +1195,9 @@
     },
     "askGate": {
       "title": "Tanya dimatikan buat masa ini",
-      "body": "Tanya menghantar soalan dan keputusan carta anda kepada penyedia model yang anda pilih. Kunci kekal pada peranti ini. Hidupkan ini untuk memulakan perbualan. Transaksi, Hasil dan Carta tidak berubah.",
+      "body": "Tanya menghantar soalan anda dan data RevenueCat yang diperlukan untuk menjawabnya kepada penyedia AI yang anda sambungkan: OpenRouter, OpenAI, Anthropic, DeepSeek atau pelayan yang anda masukkan. Ini boleh termasuk nama apl dan produk, jumlah, carta, dan jualan individu bersama sejarah pembelian pelanggan (negara, platform, amaun, tarikh dan ID transaksi). ID pelanggan dipendekkan; nama dan e-mel tidak pernah dihantar. Hidupkan ini untuk menyediakan penyedia. Transaksi, Hasil dan Carta tidak berubah.",
+      "titleProvider": "Kongsi data dengan {provider}?",
+      "bodyProvider": "Tanya akan menghantar soalan anda dan data RevenueCat yang diperlukan untuk menjawabnya kepada {provider}, yang mengendalikannya di bawah dasar privasinya sendiri. Ini boleh termasuk nama apl dan produk, jumlah, carta, dan jualan individu bersama sejarah pembelian pelanggan (negara, platform, amaun, tarikh dan ID transaksi). ID pelanggan dipendekkan; nama dan e-mel tidak pernah dihantar. Tiada apa-apa dihantar sehingga anda membenarkannya, dan anda boleh mematikannya di Tetapan, Privasi.",
       "allow": "Benarkan Tanya"
     }
   },

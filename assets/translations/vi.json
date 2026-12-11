@@ -542,7 +542,7 @@
     "aiPrivacyBody": "Chỉ gửi ID sản phẩm và chu kỳ thanh toán trong đó. Không gửi doanh thu hay dữ liệu khách hàng.",
     "parserNote": "Gán nhãn chu kỳ dựa trên ID sản phẩm.",
     "aiNoKeyBody": "Kết nối một mô hình để gợi ý tên bằng AI, hoặc dùng tên tích hợp sẵn.",
-    "aiConsentBody": "AI đang tắt cho ứng dụng này. Hãy cho phép dùng dữ liệu cho AI trong Cài đặt > Quyền riêng tư, hoặc dùng tên tích hợp sẵn.",
+    "aiConsentBody": "AI cần quyền của bạn đối với nhà cung cấp đã kết nối. Hãy cho phép trong Cài đặt > Quyền riêng tư, hoặc dùng tên tích hợp sẵn.",
     "aiProgress": "Đang đặt tên {done}/{total}...",
     "stop": "Dừng",
     "aiNothing": "Không có tên nào để gợi ý.",
@@ -976,7 +976,8 @@
     "save": "Lưu",
     "privacy": "Quyền riêng tư",
     "aiConsent": "Cho phép Hỏi",
-    "aiConsentHint": "Gửi câu hỏi và kết quả biểu đồ của bạn đến nhà cung cấp mô hình bạn chọn. Khóa chỉ lưu trên thiết bị này.",
+    "aiConsentHint": "Hỏi và tên sản phẩm bằng AI gửi câu hỏi của bạn và dữ liệu RevenueCat cần thiết để trả lời, bao gồm từng giao dịch bán, đến nhà cung cấp AI mà bạn kết nối. Khóa của bạn chỉ lưu trên thiết bị này.",
+    "aiConsentHintProvider": "Hỏi và tên sản phẩm bằng AI gửi câu hỏi của bạn và dữ liệu RevenueCat cần thiết để trả lời, bao gồm từng giao dịch bán, đến {provider}. Khóa của bạn chỉ lưu trên thiết bị này.",
     "shareUsage": "Chia sẻ dữ liệu sử dụng ẩn danh",
     "shareUsageHint": "Báo cáo sự cố và các màn hình được dùng. Không bao giờ gửi tài khoản, ứng dụng hay doanh thu của bạn.",
     "help": "Trợ giúp",
@@ -1177,7 +1178,7 @@
     },
     "aiConsent": {
       "title": "Dùng Hỏi với số liệu của bạn?",
-      "body": "Hỏi gửi câu hỏi và kết quả biểu đồ đến nhà cung cấp mô hình bạn chọn. Khóa chỉ lưu trên thiết bị này. Giao dịch, Doanh thu và Biểu đồ luôn dùng được mà không cần Hỏi.",
+      "body": "Hỏi gửi câu hỏi của bạn và dữ liệu RevenueCat cần thiết để trả lời đến nhà cung cấp AI mà bạn kết nối: OpenRouter, OpenAI, Anthropic, DeepSeek hoặc một máy chủ bạn nhập. Dữ liệu này có thể gồm tên ứng dụng và sản phẩm, tổng số, biểu đồ, và từng giao dịch bán kèm lịch sử mua hàng của khách (quốc gia, nền tảng, số tiền, ngày và ID giao dịch). ID khách hàng được rút gọn; tên và email không bao giờ được gửi. Không có gì được gửi cho đến khi bạn kết nối nhà cung cấp và xác nhận. Khóa chỉ lưu trên thiết bị này. Giao dịch, Doanh thu và Biểu đồ luôn dùng được mà không cần Hỏi.",
       "continue": "Tiếp tục với Hỏi",
       "notNow": "Để sau"
     },
@@ -1194,7 +1195,9 @@
     },
     "askGate": {
       "title": "Hỏi đang tắt",
-      "body": "Hỏi gửi câu hỏi và kết quả biểu đồ đến nhà cung cấp mô hình bạn chọn. Khóa chỉ lưu trên thiết bị này. Hãy bật để bắt đầu trò chuyện. Giao dịch, Doanh thu và Biểu đồ không thay đổi.",
+      "body": "Hỏi gửi câu hỏi của bạn và dữ liệu RevenueCat cần thiết để trả lời đến nhà cung cấp AI mà bạn kết nối: OpenRouter, OpenAI, Anthropic, DeepSeek hoặc một máy chủ bạn nhập. Dữ liệu này có thể gồm tên ứng dụng và sản phẩm, tổng số, biểu đồ, và từng giao dịch bán kèm lịch sử mua hàng của khách (quốc gia, nền tảng, số tiền, ngày và ID giao dịch). ID khách hàng được rút gọn; tên và email không bao giờ được gửi. Hãy bật để thiết lập nhà cung cấp. Giao dịch, Doanh thu và Biểu đồ không thay đổi.",
+      "titleProvider": "Chia sẻ dữ liệu với {provider}?",
+      "bodyProvider": "Hỏi sẽ gửi câu hỏi của bạn và dữ liệu RevenueCat cần thiết để trả lời đến {provider}, nơi xử lý dữ liệu theo chính sách quyền riêng tư của riêng họ. Dữ liệu này có thể gồm tên ứng dụng và sản phẩm, tổng số, biểu đồ, và từng giao dịch bán kèm lịch sử mua hàng của khách (quốc gia, nền tảng, số tiền, ngày và ID giao dịch). ID khách hàng được rút gọn; tên và email không bao giờ được gửi. Không có gì được gửi cho đến khi bạn cho phép, và bạn có thể tắt trong Cài đặt > Quyền riêng tư.",
       "allow": "Cho phép Hỏi"
     }
   },

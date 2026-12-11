@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Csak a termékazonosítók és az általuk jelölt számlázási időszak kerül elküldésre. Bevételi és ügyféladat nem.",
     "parserNote": "Az időszakot a termékazonosítóból állapítja meg.",
     "aiNoKeyBody": "Csatlakoztasson egy modellt az MI-alapú névjavaslatokhoz, vagy használja a beépített neveket.",
-    "aiConsentBody": "Az MI ki van kapcsolva ennél az alkalmazásnál. Engedélyezze az MI adathasználatát a Beállítások, Adatvédelem menüben, vagy használja a beépített neveket.",
+    "aiConsentBody": "Az MI-hez engedélyére van szükség a csatlakoztatott szolgáltatóhoz. Engedélyezze a Beállítások, Adatvédelem menüben, vagy használja a beépített neveket.",
     "aiProgress": "Elnevezés: {done} / {total}...",
     "stop": "Leállítás",
     "aiNothing": "Nincs javasolható név.",
@@ -1015,7 +1015,8 @@
     "save": "Mentés",
     "privacy": "Adatvédelem",
     "aiConsent": "Kérdezés engedélyezése",
-    "aiConsentHint": "Elküldi a kérdését és a diagrameredményeket az Ön által választott modellszolgáltatónak. A kulcs ezen az eszközön marad.",
+    "aiConsentHint": "A Kérdezés és az MI-termékelnevezés elküldi a kérdéseit és a megválaszolásukhoz szükséges RevenueCat-adatokat, az egyedi eladásokat is beleértve, az Ön által csatlakoztatott MI-szolgáltatónak. A kulcsa ezen az eszközön marad.",
+    "aiConsentHintProvider": "A Kérdezés és az MI-termékelnevezés elküldi a kérdéseit és a megválaszolásukhoz szükséges RevenueCat-adatokat, az egyedi eladásokat is beleértve, a(z) {provider} szolgáltatásnak. A kulcsa ezen az eszközön marad.",
     "shareUsage": "Névtelen használat megosztása",
     "shareUsageHint": "Összeomlási jelentések és a használt képernyők. Soha nem a fiókja, az alkalmazásai vagy a bevétele.",
     "help": "Súgó",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Használja a Kérdezést a számaival?",
-      "body": "A Kérdezés elküldi a kérdését és a diagrameredményeket az Ön által választott modellszolgáltatónak. A kulcs ezen az eszközön marad. A Tranzakciók, a Bevétel és a Diagramok enélkül is mindig működnek.",
+      "body": "A Kérdezés elküldi a kérdéseit és a megválaszolásukhoz szükséges RevenueCat-adatokat az Ön által csatlakoztatott MI-szolgáltatónak: OpenRouter, OpenAI, Anthropic, DeepSeek vagy egy Ön által megadott szerver. Ez tartalmazhat alkalmazás- és terméknevekeket, összegeket, diagramokat, valamint egyedi eladásokat az ügyfél vásárlási előzményeivel (ország, platform, összegek, dátumok és tranzakcióazonosítók). Az ügyfélazonosítókat lerövidítjük; a neveket és az e-mail-címeket soha nem küldjük el. Semmi sem kerül elküldésre, amíg nem csatlakoztat szolgáltatót, és nem hagyja jóvá. A kulcs ezen az eszközön marad. A Tranzakciók, a Bevétel és a Diagramok a Kérdezés nélkül is mindig működnek.",
       "continue": "Folytatás a Kérdezéssel",
       "notNow": "Most nem"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "A Kérdezés egyelőre ki van kapcsolva",
-      "body": "A Kérdezés elküldi a kérdését és a diagrameredményeket az Ön által választott modellszolgáltatónak. A kulcs ezen az eszközön marad. Kapcsolja be a beszélgetés megkezdéséhez. A Tranzakciók, a Bevétel és a Diagramok változatlanok.",
+      "body": "A Kérdezés elküldi a kérdéseit és a megválaszolásukhoz szükséges RevenueCat-adatokat az Ön által csatlakoztatott MI-szolgáltatónak: OpenRouter, OpenAI, Anthropic, DeepSeek vagy egy Ön által megadott szerver. Ez tartalmazhat alkalmazás- és terméknevekeket, összegeket, diagramokat, valamint egyedi eladásokat az ügyfél vásárlási előzményeivel (ország, platform, összegek, dátumok és tranzakcióazonosítók). Az ügyfélazonosítókat lerövidítjük; a neveket és az e-mail-címeket soha nem küldjük el. Kapcsolja be a szolgáltató beállításához. A Tranzakciók, a Bevétel és a Diagramok változatlanok.",
+      "titleProvider": "Megosztja az adatokat a(z) {provider} szolgáltatással?",
+      "bodyProvider": "A Kérdezés elküldi a kérdéseit és a megválaszolásukhoz szükséges RevenueCat-adatokat a(z) {provider} szolgáltatásnak, amely a saját adatvédelmi irányelvei szerint kezeli azokat. Ez tartalmazhat alkalmazás- és terméknevekeket, összegeket, diagramokat, valamint egyedi eladásokat az ügyfél vásárlási előzményeivel (ország, platform, összegek, dátumok és tranzakcióazonosítók). Az ügyfélazonosítókat lerövidítjük; a neveket és az e-mail-címeket soha nem küldjük el. Semmi sem kerül elküldésre, amíg nem engedélyezi, és a Beállítások, Adatvédelem menüben kikapcsolhatja.",
       "allow": "Kérdezés engedélyezése"
     }
   },

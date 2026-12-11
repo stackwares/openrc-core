@@ -6,7 +6,7 @@ HOW TO REVIEW
 2. IMPORTANT: this demo account contains RevenueCat Test Store (sandbox) purchases only, so first open Settings (gear icon) and switch on "Show sandbox data" (it is off by default and applies to every user the same way; live sales are shown when it is off). Home then lists the demo transactions with revenue.
 3. Home: the demo project's transactions. Tap the title to pick a day or a date range (Range tab: presets such as Last 7 days, This month, or any dates on the calendar). On iPhone the quick picks and arrows sit in the second header row.
 4. Revenue: revenue, store fees and upcoming payouts. Charts: MRR, ARR, trials, churn for any range (RevenueCat computes charts from live data, so they stay mostly empty for this sandbox-only account).
-5. Ask (optional AI assistant): off by default. It needs the user's own API key from an AI provider they choose (OpenRouter, OpenAI, Anthropic, DeepSeek and others) and an explicit consent toggle ("Allow Ask" in the Ask tab and Settings > Privacy) that explains what is sent and to which provider before any request is made. Product naming in Settings uses the same consent.
+5. Ask (optional AI assistant): off by default. It needs the user's own API key from an AI provider they choose (OpenRouter, OpenAI, Anthropic, DeepSeek and others) and explicit permission for that provider. Before anything is sent, the Ask tab shows "Share data with <provider>?" (e.g. OpenRouter), listing exactly what goes to it: the question, app and product names, totals, charts, and individual sales with a customer's purchase history (country, platform, amounts, dates, transaction IDs). Customer IDs are shortened; names and emails are never sent. Nothing is sent until the user turns on "Allow Ask"; switching to another provider asks again, and it can be turned off in Settings > Privacy. Product naming in Settings uses the same permission.
 6. Notifications (optional): Settings lets the developer receive push notifications for their own RevenueCat events; permission is only requested when they turn it on.
 7. Settings > Help has Get support and Privacy policy links (the policy is also linked from the App Store listing).
 There are no in-app purchases, no ads, no hidden or remotely enabled features.
@@ -16,6 +16,9 @@ EXTERNAL SERVICES
 - Firebase Cloud Messaging and a stateless OpenRC notifier (only if notifications are turned on).
 - The AI provider the user picks for Ask (only with their own key and consent).
 - No analytics, crash reporting or tracking runs in the iOS or Mac app. The PostHog Flutter plugin is linked (it serves the separate web build, whose privacy manifest it brings along) but is never started on iOS, iPadOS or macOS, so nothing is sent; the App Privacy answers reflect that.
+
+REVENUECAT ACCESS
+OpenRC signs in with the developer's own RevenueCat credentials and reads their data through the API RevenueCat's own web dashboard uses (not its documented public API). RevenueCat allows third-party developers to use this API and has confirmed so to us in writing; we can provide that email on request.
 
 REGIONAL DIFFERENCES
 The app works the same in every available region. It is not offered in mainland China.

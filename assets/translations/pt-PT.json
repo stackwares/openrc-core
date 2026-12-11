@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Só são enviados os IDs dos produtos e o período de faturação que indicam. Nenhum dado de receitas ou de clientes.",
     "parserNote": "Indica o período a partir do ID do produto.",
     "aiNoKeyBody": "Ligue um modelo para sugerir nomes com IA ou use os nomes integrados.",
-    "aiConsentBody": "A IA está desativada nesta app. Permita a utilização de dados por IA em Definições, Privacidade, ou use os nomes integrados.",
+    "aiConsentBody": "A IA precisa da sua permissão para o fornecedor ligado. Permita-o em Definições, Privacidade, ou use os nomes integrados.",
     "aiProgress": "A nomear {done} de {total}...",
     "stop": "Parar",
     "aiNothing": "Sem nomes para sugerir.",
@@ -1015,7 +1015,8 @@
     "save": "Guardar",
     "privacy": "Privacidade",
     "aiConsent": "Permitir Perguntar",
-    "aiConsentHint": "Envia a sua pergunta e os resultados dos gráficos ao fornecedor de modelo que escolher. A chave fica neste dispositivo.",
+    "aiConsentHint": "O Perguntar e os nomes de produtos com IA enviam as suas perguntas e os dados do RevenueCat necessários para lhes responder, incluindo vendas individuais, ao fornecedor de IA que ligar. A sua chave fica neste dispositivo.",
+    "aiConsentHintProvider": "O Perguntar e os nomes de produtos com IA enviam as suas perguntas e os dados do RevenueCat necessários para lhes responder, incluindo vendas individuais, a {provider}. A sua chave fica neste dispositivo.",
     "shareUsage": "Partilhar utilização anónima",
     "shareUsageHint": "Relatórios de falhas e ecrãs utilizados. Nunca a sua conta, apps ou receita.",
     "help": "Ajuda",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Usar o Perguntar com os seus números?",
-      "body": "O Perguntar envia a sua pergunta e os resultados dos gráficos ao fornecedor de modelo que escolher. A chave fica neste dispositivo. Transações, Receita e Gráficos funcionam sempre sem isto.",
+      "body": "O Perguntar envia as suas perguntas e os dados do RevenueCat necessários para lhes responder ao fornecedor de IA que ligar: OpenRouter, OpenAI, Anthropic, DeepSeek ou um servidor que introduzir. Isto pode incluir nomes de apps e de produtos, totais, gráficos e vendas individuais com o histórico de compras de um cliente (país, plataforma, montantes, datas e IDs de transação). Os IDs de cliente são encurtados; os nomes e os e-mails nunca são enviados. Nada é enviado até ligar um fornecedor e o confirmar. A chave fica neste dispositivo. Transações, Receita e Gráficos funcionam sempre sem o Perguntar.",
       "continue": "Continuar com o Perguntar",
       "notNow": "Agora não"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "O Perguntar está desativado por agora",
-      "body": "O Perguntar envia a sua pergunta e os resultados dos gráficos ao fornecedor de modelo que escolher. A chave fica neste dispositivo. Ative-o para iniciar uma conversa. Transações, Receita e Gráficos não mudam.",
+      "body": "O Perguntar envia as suas perguntas e os dados do RevenueCat necessários para lhes responder ao fornecedor de IA que ligar: OpenRouter, OpenAI, Anthropic, DeepSeek ou um servidor que introduzir. Isto pode incluir nomes de apps e de produtos, totais, gráficos e vendas individuais com o histórico de compras de um cliente (país, plataforma, montantes, datas e IDs de transação). Os IDs de cliente são encurtados; os nomes e os e-mails nunca são enviados. Ative-o para configurar um fornecedor. Transações, Receita e Gráficos não mudam.",
+      "titleProvider": "Partilhar dados com {provider}?",
+      "bodyProvider": "O Perguntar vai enviar as suas perguntas e os dados do RevenueCat necessários para lhes responder a {provider}, que os trata de acordo com a sua própria política de privacidade. Isto pode incluir nomes de apps e de produtos, totais, gráficos e vendas individuais com o histórico de compras de um cliente (país, plataforma, montantes, datas e IDs de transação). Os IDs de cliente são encurtados; os nomes e os e-mails nunca são enviados. Nada é enviado até o permitir, e pode desativá-lo em Definições, Privacidade.",
       "allow": "Permitir Perguntar"
     }
   },

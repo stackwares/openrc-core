@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Bare produkt-ID-er og faktureringsperioden de angir sendes. Ingen inntekts- eller kundedata.",
     "parserNote": "Angir perioden ut fra produkt-ID-en.",
     "aiNoKeyBody": "Koble til en modell for å få navneforslag med AI, eller bruk innebygde navn.",
-    "aiConsentBody": "AI er slått av for denne appen. Tillat bruk av AI-data under Innstillinger, Personvern, eller bruk innebygde navn.",
+    "aiConsentBody": "AI trenger tillatelsen din for den tilkoblede leverandøren. Tillat det under Innstillinger, Personvern, eller bruk innebygde navn.",
     "aiProgress": "Navngir {done} av {total}...",
     "stop": "Stopp",
     "aiNothing": "Ingen navn å foreslå.",
@@ -1015,7 +1015,8 @@
     "save": "Lagre",
     "privacy": "Personvern",
     "aiConsent": "Tillat Spør",
-    "aiConsentHint": "Sender spørsmålet ditt og diagramresultatene til modelleverandøren du velger. Nøkkelen blir på denne enheten.",
+    "aiConsentHint": "Spør og AI-produktnavn sender spørsmålene dine og RevenueCat-dataene som trengs for å svare på dem, inkludert enkeltsalg, til AI-leverandøren du kobler til. Nøkkelen din blir på denne enheten.",
+    "aiConsentHintProvider": "Spør og AI-produktnavn sender spørsmålene dine og RevenueCat-dataene som trengs for å svare på dem, inkludert enkeltsalg, til {provider}. Nøkkelen din blir på denne enheten.",
     "shareUsage": "Del anonym bruk",
     "shareUsageHint": "Krasjrapporter og hvilke skjermer som brukes. Aldri kontoen din, appene dine eller inntekten din.",
     "help": "Hjelp",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Bruke Spør med tallene dine?",
-      "body": "Spør sender spørsmålet ditt og diagramresultatene til modelleverandøren du velger. Nøkkelen blir på denne enheten. Transaksjoner, Inntekt og Diagrammer fungerer alltid uten.",
+      "body": "Spør sender spørsmålene dine og RevenueCat-dataene som trengs for å svare på dem, til AI-leverandøren du kobler til: OpenRouter, OpenAI, Anthropic, DeepSeek eller en server du skriver inn. Det kan omfatte app- og produktnavn, totaler, diagrammer og enkeltsalg med en kundes kjøpshistorikk (land, plattform, beløp, datoer og transaksjons-ID-er). Kunde-ID-er forkortes; navn og e-postadresser sendes aldri. Ingenting sendes før du kobler til en leverandør og bekrefter det. Nøkkelen blir på denne enheten. Transaksjoner, Inntekt og Diagrammer fungerer alltid uten Spør.",
       "continue": "Fortsett med Spør",
       "notNow": "Ikke nå"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "Spør er av for nå",
-      "body": "Spør sender spørsmålet ditt og diagramresultatene til modelleverandøren du velger. Nøkkelen blir på denne enheten. Slå dette på for å starte en samtale. Transaksjoner, Inntekt og Diagrammer er uendret.",
+      "body": "Spør sender spørsmålene dine og RevenueCat-dataene som trengs for å svare på dem, til AI-leverandøren du kobler til: OpenRouter, OpenAI, Anthropic, DeepSeek eller en server du skriver inn. Det kan omfatte app- og produktnavn, totaler, diagrammer og enkeltsalg med en kundes kjøpshistorikk (land, plattform, beløp, datoer og transaksjons-ID-er). Kunde-ID-er forkortes; navn og e-postadresser sendes aldri. Slå dette på for å sette opp en leverandør. Transaksjoner, Inntekt og Diagrammer er uendret.",
+      "titleProvider": "Dele data med {provider}?",
+      "bodyProvider": "Spør vil sende spørsmålene dine og RevenueCat-dataene som trengs for å svare på dem, til {provider}, som behandler dem etter sin egen personvernerklæring. Det kan omfatte app- og produktnavn, totaler, diagrammer og enkeltsalg med en kundes kjøpshistorikk (land, plattform, beløp, datoer og transaksjons-ID-er). Kunde-ID-er forkortes; navn og e-postadresser sendes aldri. Ingenting sendes før du tillater det, og du kan slå det av under Innstillinger, Personvern.",
       "allow": "Tillat Spør"
     }
   },

@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Vain tuotetunnukset ja niiden ilmaisema laskutusjakso lähetetään. Ei tulo- tai asiakastietoja.",
     "parserNote": "Merkitsee jakson tuotetunnuksen perusteella.",
     "aiNoKeyBody": "Yhdistä malli ehdottaaksesi nimiä tekoälyllä tai käytä sisäänrakennettuja nimiä.",
-    "aiConsentBody": "Tekoäly on pois käytöstä tässä sovelluksessa. Salli tekoälyn tietojenkäyttö kohdassa Asetukset, Tietosuoja, tai käytä sisäänrakennettuja nimiä.",
+    "aiConsentBody": "Tekoäly tarvitsee lupasi yhdistetylle tarjoajalle. Salli se kohdassa Asetukset, Tietosuoja, tai käytä sisäänrakennettuja nimiä.",
     "aiProgress": "Nimetään {done}/{total}...",
     "stop": "Pysäytä",
     "aiNothing": "Ei ehdotettavia nimiä.",
@@ -1015,7 +1015,8 @@
     "save": "Tallenna",
     "privacy": "Tietosuoja",
     "aiConsent": "Salli Kysy",
-    "aiConsentHint": "Lähettää kysymyksesi ja kaaviotulokset valitsemallesi mallin tarjoajalle. Avain pysyy tällä laitteella.",
+    "aiConsentHint": "Kysy ja tekoälyn tuotenimet lähettävät kysymyksesi ja niiden vastaamiseen tarvittavat RevenueCat-tiedot, myös yksittäiset myynnit, yhdistämällesi tekoälytarjoajalle. Avaimesi pysyy tällä laitteella.",
+    "aiConsentHintProvider": "Kysy ja tekoälyn tuotenimet lähettävät kysymyksesi ja niiden vastaamiseen tarvittavat RevenueCat-tiedot, myös yksittäiset myynnit, palvelulle {provider}. Avaimesi pysyy tällä laitteella.",
     "shareUsage": "Jaa anonyymi käyttötieto",
     "shareUsageHint": "Kaatumisraportit ja käytetyt näkymät. Ei koskaan tiliäsi, sovelluksiasi tai liikevaihtoasi.",
     "help": "Ohje",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Käytetäänkö Kysy-toimintoa lukujesi kanssa?",
-      "body": "Kysy lähettää kysymyksesi ja kaaviotulokset valitsemallesi mallin tarjoajalle. Avain pysyy tällä laitteella. Tapahtumat, Liikevaihto ja Kaaviot toimivat aina ilman sitä.",
+      "body": "Kysy lähettää kysymyksesi ja niiden vastaamiseen tarvittavat RevenueCat-tiedot yhdistämällesi tekoälytarjoajalle: OpenRouter, OpenAI, Anthropic, DeepSeek tai itse syöttämäsi palvelin. Mukana voi olla sovellusten ja tuotteiden nimiä, summia, kaavioita sekä yksittäisiä myyntejä asiakkaan ostohistorian kanssa (maa, alusta, summat, päivämäärät ja tapahtumatunnukset). Asiakastunnukset lyhennetään; nimiä ja sähköpostiosoitteita ei koskaan lähetetä. Mitään ei lähetetä, ennen kuin yhdistät tarjoajan ja vahvistat sen. Avain pysyy tällä laitteella. Tapahtumat, Liikevaihto ja Kaaviot toimivat aina ilman Kysy-toimintoa.",
       "continue": "Jatka Kysy-toiminnolla",
       "notNow": "Ei nyt"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "Kysy on toistaiseksi pois päältä",
-      "body": "Kysy lähettää kysymyksesi ja kaaviotulokset valitsemallesi mallin tarjoajalle. Avain pysyy tällä laitteella. Ota tämä käyttöön aloittaaksesi keskustelun. Tapahtumat, Liikevaihto ja Kaaviot eivät muutu.",
+      "body": "Kysy lähettää kysymyksesi ja niiden vastaamiseen tarvittavat RevenueCat-tiedot yhdistämällesi tekoälytarjoajalle: OpenRouter, OpenAI, Anthropic, DeepSeek tai itse syöttämäsi palvelin. Mukana voi olla sovellusten ja tuotteiden nimiä, summia, kaavioita sekä yksittäisiä myyntejä asiakkaan ostohistorian kanssa (maa, alusta, summat, päivämäärät ja tapahtumatunnukset). Asiakastunnukset lyhennetään; nimiä ja sähköpostiosoitteita ei koskaan lähetetä. Ota tämä käyttöön määrittääksesi tarjoajan. Tapahtumat, Liikevaihto ja Kaaviot eivät muutu.",
+      "titleProvider": "Jaetaanko tietoja palvelulle {provider}?",
+      "bodyProvider": "Kysy lähettää kysymyksesi ja niiden vastaamiseen tarvittavat RevenueCat-tiedot palvelulle {provider}, joka käsittelee ne omien tietosuojakäytäntöjensä mukaisesti. Mukana voi olla sovellusten ja tuotteiden nimiä, summia, kaavioita sekä yksittäisiä myyntejä asiakkaan ostohistorian kanssa (maa, alusta, summat, päivämäärät ja tapahtumatunnukset). Asiakastunnukset lyhennetään; nimiä ja sähköpostiosoitteita ei koskaan lähetetä. Mitään ei lähetetä, ennen kuin sallit sen, ja voit poistaa sen käytöstä kohdassa Asetukset, Tietosuoja.",
       "allow": "Salli Kysy"
     }
   },

@@ -548,7 +548,7 @@
     "aiPrivacyBody": "Seuls les ID de produit et la période qu’ils indiquent sont envoyés. Aucun revenu ni donnée client.",
     "parserNote": "Nomme la période à partir de l’ID du produit.",
     "aiNoKeyBody": "Connectez un modèle pour suggérer des noms avec l’IA, ou utilisez les noms intégrés.",
-    "aiConsentBody": "L’IA est désactivée pour cette app. Autorisez l’utilisation des données d’IA dans Réglages, Confidentialité, ou utilisez les noms intégrés.",
+    "aiConsentBody": "L’IA a besoin de votre autorisation pour le fournisseur connecté. Autorisez-la dans Réglages, Confidentialité, ou utilisez les noms intégrés.",
     "aiProgress": "Nommage de {done} sur {total}...",
     "stop": "Arrêter",
     "aiNothing": "Aucun nom à suggérer.",
@@ -841,7 +841,8 @@
     "save": "Enregistrer",
     "privacy": "Confidentialité",
     "aiConsent": "Autoriser Demander",
-    "aiConsentHint": "Envoie votre question et les résultats des graphiques au fournisseur de modèle que vous choisissez. La clé reste sur cet appareil.",
+    "aiConsentHint": "Demander et les noms de produits par IA envoient vos questions et les données RevenueCat nécessaires pour y répondre, y compris les ventes individuelles, au fournisseur d’IA que vous connectez. Votre clé reste sur cet appareil.",
+    "aiConsentHintProvider": "Demander et les noms de produits par IA envoient vos questions et les données RevenueCat nécessaires pour y répondre, y compris les ventes individuelles, à {provider}. Votre clé reste sur cet appareil.",
     "shareUsage": "Partager l’utilisation anonyme",
     "shareUsageHint": "Rapports de plantage et écrans utilisés. Jamais votre compte, vos applications ni vos revenus.",
     "watchIntroduction": "Voir l’introduction",
@@ -1299,7 +1300,7 @@
     },
     "aiConsent": {
       "title": "Utiliser Demander avec vos chiffres ?",
-      "body": "Demander envoie votre question et les résultats des graphiques au fournisseur de modèle que vous choisissez. La clé reste sur cet appareil. Transactions, Revenus et Graphiques fonctionnent toujours sans cela.",
+      "body": "Demander envoie vos questions et les données RevenueCat nécessaires pour y répondre au fournisseur d’IA que vous connectez : OpenRouter, OpenAI, Anthropic, DeepSeek ou un serveur que vous saisissez. Cela peut inclure des noms d’apps et de produits, des totaux, des graphiques et des ventes individuelles avec l’historique d’achats d’un client (pays, plateforme, montants, dates et ID de transaction). Les ID client sont raccourcis ; les noms et les e-mails ne sont jamais envoyés. Rien n’est envoyé tant que vous n’avez pas connecté un fournisseur et confirmé. La clé reste sur cet appareil. Transactions, Revenus et Graphiques fonctionnent toujours sans Demander.",
       "continue": "Continuer avec Demander",
       "notNow": "Pas maintenant"
     },
@@ -1316,7 +1317,9 @@
     },
     "askGate": {
       "title": "Demander est désactivé pour l’instant",
-      "body": "Demander envoie votre question et les résultats des graphiques au fournisseur de modèle que vous choisissez. La clé reste sur cet appareil. Activez cela pour commencer une conversation. Transactions, Revenus et Graphiques restent inchangés.",
+      "body": "Demander envoie vos questions et les données RevenueCat nécessaires pour y répondre au fournisseur d’IA que vous connectez : OpenRouter, OpenAI, Anthropic, DeepSeek ou un serveur que vous saisissez. Cela peut inclure des noms d’apps et de produits, des totaux, des graphiques et des ventes individuelles avec l’historique d’achats d’un client (pays, plateforme, montants, dates et ID de transaction). Les ID client sont raccourcis ; les noms et les e-mails ne sont jamais envoyés. Activez cela pour configurer un fournisseur. Transactions, Revenus et Graphiques restent inchangés.",
+      "titleProvider": "Partager des données avec {provider} ?",
+      "bodyProvider": "Demander enverra vos questions et les données RevenueCat nécessaires pour y répondre à {provider}, qui les traite selon sa propre politique de confidentialité. Cela peut inclure des noms d’apps et de produits, des totaux, des graphiques et des ventes individuelles avec l’historique d’achats d’un client (pays, plateforme, montants, dates et ID de transaction). Les ID client sont raccourcis ; les noms et les e-mails ne sont jamais envoyés. Rien n’est envoyé tant que vous ne l’autorisez pas, et vous pouvez le désactiver dans Réglages, Confidentialité.",
       "allow": "Autoriser Demander"
     }
   },

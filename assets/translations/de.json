@@ -548,7 +548,7 @@
     "aiPrivacyBody": "Nur Produkt-IDs und der darin genannte Abrechnungszeitraum werden gesendet. Keine Umsätze oder Kundendaten.",
     "parserNote": "Benennt den Zeitraum aus der Produkt-ID.",
     "aiNoKeyBody": "Verbinde ein Modell, um Namen mit KI vorzuschlagen, oder nutze eingebaute Namen.",
-    "aiConsentBody": "KI ist für diese App ausgeschaltet. Erlaube die KI-Datennutzung unter Einstellungen, Datenschutz, oder nutze eingebaute Namen.",
+    "aiConsentBody": "KI braucht deine Erlaubnis für den verbundenen Anbieter. Erlaube sie unter Einstellungen, Datenschutz, oder nutze eingebaute Namen.",
     "aiProgress": "Benenne {done} von {total}...",
     "stop": "Stopp",
     "aiNothing": "Keine Namen vorzuschlagen.",
@@ -841,7 +841,8 @@
     "save": "Speichern",
     "privacy": "Datenschutz",
     "aiConsent": "Fragen erlauben",
-    "aiConsentHint": "Sendet deine Frage und die Diagrammergebnisse an den Modellanbieter, den du wählst. Der Schlüssel bleibt auf diesem Gerät.",
+    "aiConsentHint": "Fragen und KI-Produktnamen senden deine Fragen und die RevenueCat-Daten, die zur Beantwortung nötig sind, einschließlich einzelner Verkäufe, an den KI-Anbieter, den du verbindest. Dein Schlüssel bleibt auf diesem Gerät.",
+    "aiConsentHintProvider": "Fragen und KI-Produktnamen senden deine Fragen und die RevenueCat-Daten, die zur Beantwortung nötig sind, einschließlich einzelner Verkäufe, an {provider}. Dein Schlüssel bleibt auf diesem Gerät.",
     "shareUsage": "Anonyme Nutzungsdaten teilen",
     "shareUsageHint": "Absturzberichte und genutzte Bildschirme. Niemals dein Konto, deine Apps oder dein Umsatz.",
     "watchIntroduction": "Einführung ansehen",
@@ -1299,7 +1300,7 @@
     },
     "aiConsent": {
       "title": "Fragen mit deinen Zahlen nutzen?",
-      "body": "Fragen sendet deine Frage und die Diagrammergebnisse an den Modellanbieter, den du wählst. Der Schlüssel bleibt auf diesem Gerät. Transaktionen, Umsatz und Diagramme funktionieren immer ohne.",
+      "body": "Fragen sendet deine Fragen und die RevenueCat-Daten, die zur Beantwortung nötig sind, an den KI-Anbieter, den du verbindest: OpenRouter, OpenAI, Anthropic, DeepSeek oder einen Server, den du eingibst. Dazu können App- und Produktnamen, Summen, Diagramme und einzelne Verkäufe mit dem Kaufverlauf eines Kunden gehören (Land, Plattform, Beträge, Daten und Transaktions-IDs). Kunden-IDs werden gekürzt; Namen und E-Mail-Adressen werden nie gesendet. Es wird nichts gesendet, bis du einen Anbieter verbindest und das bestätigst. Dein Schlüssel bleibt auf diesem Gerät. Transaktionen, Umsatz und Diagramme funktionieren immer auch ohne Fragen.",
       "continue": "Mit Fragen weiter",
       "notNow": "Jetzt nicht"
     },
@@ -1316,7 +1317,9 @@
     },
     "askGate": {
       "title": "Fragen ist vorerst aus",
-      "body": "Fragen sendet deine Frage und die Diagrammergebnisse an den Modellanbieter, den du wählst. Der Schlüssel bleibt auf diesem Gerät. Schalte das ein, um ein Gespräch zu starten. Transaktionen, Umsatz und Diagramme bleiben unverändert.",
+      "body": "Fragen sendet deine Fragen und die RevenueCat-Daten, die zur Beantwortung nötig sind, an den KI-Anbieter, den du verbindest: OpenRouter, OpenAI, Anthropic, DeepSeek oder einen Server, den du eingibst. Dazu können App- und Produktnamen, Summen, Diagramme und einzelne Verkäufe mit dem Kaufverlauf eines Kunden gehören (Land, Plattform, Beträge, Daten und Transaktions-IDs). Kunden-IDs werden gekürzt; Namen und E-Mail-Adressen werden nie gesendet. Schalte das ein, um einen Anbieter einzurichten. Transaktionen, Umsatz und Diagramme bleiben unverändert.",
+      "titleProvider": "Daten mit {provider} teilen?",
+      "bodyProvider": "Fragen sendet deine Fragen und die RevenueCat-Daten, die zur Beantwortung nötig sind, an {provider}. Dort werden sie nach der eigenen Datenschutzrichtlinie verarbeitet. Dazu können App- und Produktnamen, Summen, Diagramme und einzelne Verkäufe mit dem Kaufverlauf eines Kunden gehören (Land, Plattform, Beträge, Daten und Transaktions-IDs). Kunden-IDs werden gekürzt; Namen und E-Mail-Adressen werden nie gesendet. Es wird nichts gesendet, bis du es erlaubst, und du kannst es unter Einstellungen, Datenschutz ausschalten.",
       "allow": "Fragen erlauben"
     }
   },

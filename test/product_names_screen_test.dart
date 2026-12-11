@@ -311,7 +311,7 @@ void main() {
       await tester.tap(find.widgetWithText(FilledButton, 'Suggest names'));
       await tester.pumpAndSettle();
 
-      expect(find.textContaining('AI is turned off'), findsOneWidget);
+      expect(find.textContaining('AI needs your permission'), findsOneWidget);
       expect(find.text('Built-in names'), findsOneWidget);
       // The parser path still works.
       await tester.tap(find.text('Built-in names'));

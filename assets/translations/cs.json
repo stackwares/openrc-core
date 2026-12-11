@@ -223,7 +223,7 @@
     "aiPrivacyBody": "Odesílají se jen ID produktů a fakturační období, které označují. Žádná data o tržbách ani zákaznících.",
     "parserNote": "Období se určí podle ID produktu.",
     "aiNoKeyBody": "Připojte model, aby AI mohla navrhovat názvy, nebo použijte vestavěné názvy.",
-    "aiConsentBody": "AI je pro tuto aplikaci vypnutá. Povolte použití dat AI v Nastavení, Soukromí, nebo použijte vestavěné názvy.",
+    "aiConsentBody": "AI potřebuje vaše svolení pro připojeného poskytovatele. Povolte to v Nastavení, Soukromí, nebo použijte vestavěné názvy.",
     "aiProgress": "Pojmenování {done} z {total}...",
     "stop": "Zastavit",
     "aiNothing": "Žádné názvy k navržení.",
@@ -741,7 +741,8 @@
     "save": "Uložit",
     "privacy": "Soukromí",
     "aiConsent": "Povolit Zeptat se",
-    "aiConsentHint": "Odešle vaši otázku a výsledky grafů poskytovateli modelu, kterého zvolíte. Klíč zůstává v tomto zařízení.",
+    "aiConsentHint": "Zeptat se a názvy produktů pomocí AI odesílají vaše otázky a data z RevenueCat potřebná k odpovědi, včetně jednotlivých prodejů, poskytovateli AI, kterého připojíte. Váš klíč zůstává v tomto zařízení.",
+    "aiConsentHintProvider": "Zeptat se a názvy produktů pomocí AI odesílají vaše otázky a data z RevenueCat potřebná k odpovědi, včetně jednotlivých prodejů, službě {provider}. Váš klíč zůstává v tomto zařízení.",
     "shareUsage": "Sdílet anonymní využití",
     "shareUsageHint": "Zprávy o pádech a informace o používaných obrazovkách. Nikdy váš účet, aplikace ani tržby.",
     "help": "Nápověda",
@@ -945,7 +946,7 @@
     },
     "aiConsent": {
       "title": "Používat Zeptat se s vašimi čísly?",
-      "body": "Zeptat se odešle vaši otázku a výsledky grafů poskytovateli modelu, kterého zvolíte. Klíč zůstává v tomto zařízení. Transakce, Tržby a Grafy fungují vždy i bez toho.",
+      "body": "Zeptat se odesílá vaše otázky a data z RevenueCat potřebná k odpovědi poskytovateli AI, kterého připojíte: OpenRouter, OpenAI, Anthropic, DeepSeek nebo serveru, který zadáte. To může zahrnovat názvy aplikací a produktů, součty, grafy a jednotlivé prodeje s historií nákupů zákazníka (země, platforma, částky, data a ID transakcí). ID zákazníků jsou zkrácená; jména a e-maily se nikdy neodesílají. Nic se neodešle, dokud nepřipojíte poskytovatele a nepotvrdíte to. Klíč zůstává v tomto zařízení. Transakce, Tržby a Grafy fungují vždy i bez Zeptat se.",
       "continue": "Pokračovat se Zeptat se",
       "notNow": "Teď ne"
     },
@@ -962,7 +963,9 @@
     },
     "askGate": {
       "title": "Zeptat se je zatím vypnuto",
-      "body": "Zeptat se odešle vaši otázku a výsledky grafů poskytovateli modelu, kterého zvolíte. Klíč zůstává v tomto zařízení. Zapnutím začnete konverzaci. Transakce, Tržby a Grafy zůstávají beze změny.",
+      "body": "Zeptat se odesílá vaše otázky a data z RevenueCat potřebná k odpovědi poskytovateli AI, kterého připojíte: OpenRouter, OpenAI, Anthropic, DeepSeek nebo serveru, který zadáte. To může zahrnovat názvy aplikací a produktů, součty, grafy a jednotlivé prodeje s historií nákupů zákazníka (země, platforma, částky, data a ID transakcí). ID zákazníků jsou zkrácená; jména a e-maily se nikdy neodesílají. Zapnutím nastavíte poskytovatele. Transakce, Tržby a Grafy zůstávají beze změny.",
+      "titleProvider": "Sdílet data se službou {provider}?",
+      "bodyProvider": "Zeptat se odešle vaše otázky a data z RevenueCat potřebná k odpovědi službě {provider}, která je zpracovává podle vlastních zásad ochrany osobních údajů. To může zahrnovat názvy aplikací a produktů, součty, grafy a jednotlivé prodeje s historií nákupů zákazníka (země, platforma, částky, data a ID transakcí). ID zákazníků jsou zkrácená; jména a e-maily se nikdy neodesílají. Nic se neodešle, dokud to nepovolíte, a můžete to vypnout v Nastavení, Soukromí.",
       "allow": "Povolit Zeptat se"
     }
   },

@@ -223,7 +223,7 @@
     "aiPrivacyBody": "Odosielajú sa len ID produktov a fakturačné obdobie, ktoré označujú. Žiadne údaje o tržbách ani zákazníkoch.",
     "parserNote": "Obdobie sa určí podľa ID produktu.",
     "aiNoKeyBody": "Pripojte model, aby AI mohla navrhovať názvy, alebo použite vstavané názvy.",
-    "aiConsentBody": "AI je pre túto aplikáciu vypnutá. Povoľte použitie údajov AI v Nastaveniach, Súkromie, alebo použite vstavané názvy.",
+    "aiConsentBody": "AI potrebuje vaše povolenie pre pripojeného poskytovateľa. Povoľte to v Nastaveniach, Súkromie, alebo použite vstavané názvy.",
     "aiProgress": "Pomenovanie {done} z {total}...",
     "stop": "Zastaviť",
     "aiNothing": "Žiadne názvy na navrhnutie.",
@@ -741,7 +741,8 @@
     "save": "Uložiť",
     "privacy": "Súkromie",
     "aiConsent": "Povoliť Opýtať sa",
-    "aiConsentHint": "Odošle vašu otázku a výsledky grafov poskytovateľovi modelu, ktorého zvolíte. Kľúč zostáva v tomto zariadení.",
+    "aiConsentHint": "Opýtať sa a názvy produktov pomocou AI odosielajú vaše otázky a údaje z RevenueCat potrebné na odpoveď, vrátane jednotlivých predajov, poskytovateľovi AI, ktorého pripojíte. Váš kľúč zostáva v tomto zariadení.",
+    "aiConsentHintProvider": "Opýtať sa a názvy produktov pomocou AI odosielajú vaše otázky a údaje z RevenueCat potrebné na odpoveď, vrátane jednotlivých predajov, službe {provider}. Váš kľúč zostáva v tomto zariadení.",
     "shareUsage": "Zdieľať anonymné využitie",
     "shareUsageHint": "Správy o pádoch a informácie o používaných obrazovkách. Nikdy váš účet, aplikácie ani tržby.",
     "help": "Pomocník",
@@ -945,7 +946,7 @@
     },
     "aiConsent": {
       "title": "Používať Opýtať sa s vašimi číslami?",
-      "body": "Opýtať sa odošle vašu otázku a výsledky grafov poskytovateľovi modelu, ktorého zvolíte. Kľúč zostáva v tomto zariadení. Transakcie, Tržby a Grafy fungujú vždy aj bez toho.",
+      "body": "Opýtať sa odošle vaše otázky a údaje z RevenueCat potrebné na odpoveď poskytovateľovi AI, ktorého pripojíte: OpenRouter, OpenAI, Anthropic, DeepSeek alebo serveru, ktorý zadáte. Môže ísť o názvy aplikácií a produktov, súčty, grafy a jednotlivé predaje s históriou nákupov zákazníka (krajina, platforma, sumy, dátumy a ID transakcií). ID zákazníkov sa skracujú; mená a e-maily sa nikdy neodosielajú. Nič sa neodošle, kým nepripojíte poskytovateľa a nepotvrdíte to. Kľúč zostáva v tomto zariadení. Transakcie, Tržby a Grafy fungujú vždy aj bez Opýtať sa.",
       "continue": "Pokračovať s Opýtať sa",
       "notNow": "Teraz nie"
     },
@@ -962,7 +963,9 @@
     },
     "askGate": {
       "title": "Opýtať sa je zatiaľ vypnuté",
-      "body": "Opýtať sa odošle vašu otázku a výsledky grafov poskytovateľovi modelu, ktorého zvolíte. Kľúč zostáva v tomto zariadení. Zapnutím začnete konverzáciu. Transakcie, Tržby a Grafy zostávajú bez zmeny.",
+      "body": "Opýtať sa odošle vaše otázky a údaje z RevenueCat potrebné na odpoveď poskytovateľovi AI, ktorého pripojíte: OpenRouter, OpenAI, Anthropic, DeepSeek alebo serveru, ktorý zadáte. Môže ísť o názvy aplikácií a produktov, súčty, grafy a jednotlivé predaje s históriou nákupov zákazníka (krajina, platforma, sumy, dátumy a ID transakcií). ID zákazníkov sa skracujú; mená a e-maily sa nikdy neodosielajú. Zapnutím nastavíte poskytovateľa. Transakcie, Tržby a Grafy zostávajú bez zmeny.",
+      "titleProvider": "Zdieľať údaje so službou {provider}?",
+      "bodyProvider": "Opýtať sa odošle vaše otázky a údaje z RevenueCat potrebné na odpoveď službe {provider}, ktorá ich spracúva podľa vlastných zásad ochrany osobných údajov. Môže ísť o názvy aplikácií a produktov, súčty, grafy a jednotlivé predaje s históriou nákupov zákazníka (krajina, platforma, sumy, dátumy a ID transakcií). ID zákazníkov sa skracujú; mená a e-maily sa nikdy neodosielajú. Nič sa neodošle, kým to nepovolíte, a môžete to vypnúť v Nastaveniach, Súkromie.",
       "allow": "Povoliť Opýtať sa"
     }
   },

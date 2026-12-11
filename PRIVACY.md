@@ -57,9 +57,18 @@ Ask is off until you paste a provider key in the Ask tab. The key stays in
 this device's secure storage (one key per provider). Signing out of
 RevenueCat does **not** delete LLM keys.
 
-When you ask a question, OpenRC fetches RevenueCat data on device, redacts
-subscriber ids, and sends those **tool results** (not your RevenueCat
-session) to the provider you chose. On **web**, that call also goes through
+When you ask a question, OpenRC fetches RevenueCat data on device and sends
+your question and those **tool results** (not your RevenueCat session) to the
+provider you chose: OpenRouter, OpenAI, Anthropic, DeepSeek, or a server you
+enter. Tool results can include app and product names, totals, charts, and
+individual sales with a customer's purchase history (country, platform,
+amounts, dates and transaction IDs). Customer IDs are shortened; customer
+names and emails are never sent. The provider handles this data under its own
+privacy policy.
+
+On iPhone, iPad and Mac nothing is sent until you allow it for that provider:
+the Ask tab names the provider and asks first, and switching to another
+provider asks again. Turn it off any time in Settings → Privacy → Allow Ask. On **web**, that call also goes through
 the same stateless relay (`/llm/{provider}/…`). The relay does not store or
 log bodies, tokens, or headers. Custom unknown hosts work only in the native
 apps.

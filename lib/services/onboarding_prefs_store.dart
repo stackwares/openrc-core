@@ -12,6 +12,7 @@ class OnboardingPrefs {
     this.role,
     this.focus,
     this.aiConsentGranted = false,
+    this.aiConsentRecipient,
     this.focusApplied = false,
     this.pendingHomeArrived = false,
   });
@@ -22,6 +23,11 @@ class OnboardingPrefs {
   final String? role;
   final String? focus;
   final bool aiConsentGranted;
+
+  /// Who the Apple AI consent was given for: a provider id (`openrouter`) or
+  /// `custom:<host>`. Null when it was given before any provider was set up
+  /// (the onboarding page), which covers no provider yet.
+  final String? aiConsentRecipient;
   final bool focusApplied;
   final bool pendingHomeArrived;
 
@@ -34,6 +40,8 @@ class OnboardingPrefs {
     String? role,
     String? focus,
     bool? aiConsentGranted,
+    String? aiConsentRecipient,
+    bool clearAiConsentRecipient = false,
     bool? focusApplied,
     bool? pendingHomeArrived,
     bool clearLastStep = false,
@@ -47,6 +55,9 @@ class OnboardingPrefs {
       role: clearRole ? null : (role ?? this.role),
       focus: clearFocus ? null : (focus ?? this.focus),
       aiConsentGranted: aiConsentGranted ?? this.aiConsentGranted,
+      aiConsentRecipient: clearAiConsentRecipient
+          ? null
+          : (aiConsentRecipient ?? this.aiConsentRecipient),
       focusApplied: focusApplied ?? this.focusApplied,
       pendingHomeArrived: pendingHomeArrived ?? this.pendingHomeArrived,
     );
@@ -65,6 +76,7 @@ class OnboardingPrefsNotifier extends StateNotifier<OnboardingPrefs> {
   static const roleKey = 'onboarding_role';
   static const focusKey = 'onboarding_focus';
   static const aiConsentKey = 'ai_consent_granted';
+  static const aiConsentRecipientKey = 'ai_consent_recipient';
   static const focusAppliedKey = 'onboarding_focus_applied';
   static const pendingHomeArrivedKey = 'onboarding_pending_home_arrived';
   static const completeStepId = 'complete';
@@ -87,6 +99,7 @@ class OnboardingPrefsNotifier extends StateNotifier<OnboardingPrefs> {
       role: _nonEmpty(prefs.getString(roleKey)),
       focus: _nonEmpty(prefs.getString(focusKey)),
       aiConsentGranted: prefs.getBool(aiConsentKey) ?? false,
+      aiConsentRecipient: _nonEmpty(prefs.getString(aiConsentRecipientKey)),
       focusApplied: prefs.getBool(focusAppliedKey) ?? false,
       pendingHomeArrived: prefs.getBool(pendingHomeArrivedKey) ?? false,
     );
@@ -125,10 +138,23 @@ class OnboardingPrefsNotifier extends StateNotifier<OnboardingPrefs> {
     state = state.copyWith(focus: focus);
   }
 
-  Future<void> setAiConsentGranted(bool value) async {
+  /// Records the Apple AI consent. [recipient] names who it covers (see
+  /// [OnboardingPrefs.aiConsentRecipient]); null covers no provider yet.
+  /// Turning consent off forgets the recipient.
+  Future<void> setAiConsentGranted(bool value, {String? recipient}) async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool(aiConsentKey, value);
-    state = state.copyWith(aiConsentGranted: value);
+    final kept = value ? recipient : null;
+    if (kept == null) {
+      await prefs.remove(aiConsentRecipientKey);
+    } else {
+      await prefs.setString(aiConsentRecipientKey, kept);
+    }
+    state = state.copyWith(
+      aiConsentGranted: value,
+      aiConsentRecipient: kept,
+      clearAiConsentRecipient: kept == null,
+    );
   }
 
   /// First-launch finish. [fromWizard] arms `onboarding_home_arrived`.

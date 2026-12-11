@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Kun produkt-ID'er og den faktureringsperiode, de angiver, sendes. Ingen omsætnings- eller kundedata.",
     "parserNote": "Angiver perioden ud fra produkt-ID'et.",
     "aiNoKeyBody": "Tilslut en model for at få navneforslag med AI, eller brug indbyggede navne.",
-    "aiConsentBody": "AI er slået fra i denne app. Tillad brug af AI-data under Indstillinger, Anonymitet, eller brug indbyggede navne.",
+    "aiConsentBody": "AI har brug for din tilladelse til den tilsluttede udbyder. Tillad det under Indstillinger, Anonymitet, eller brug indbyggede navne.",
     "aiProgress": "Navngiver {done} af {total}...",
     "stop": "Stop",
     "aiNothing": "Ingen navne at foreslå.",
@@ -1015,7 +1015,8 @@
     "save": "Gem",
     "privacy": "Anonymitet",
     "aiConsent": "Tillad Spørg",
-    "aiConsentHint": "Sender dit spørgsmål og diagramresultater til den modeludbyder, du vælger. Nøglen bliver på denne enhed.",
+    "aiConsentHint": "Spørg og AI-produktnavne sender dine spørgsmål og de RevenueCat-data, der skal bruges til at besvare dem, herunder enkeltsalg, til den AI-udbyder, du tilslutter. Din nøgle bliver på denne enhed.",
+    "aiConsentHintProvider": "Spørg og AI-produktnavne sender dine spørgsmål og de RevenueCat-data, der skal bruges til at besvare dem, herunder enkeltsalg, til {provider}. Din nøgle bliver på denne enhed.",
     "shareUsage": "Del anonym brug",
     "shareUsageHint": "Nedbrudsrapporter og hvilke skærme der bruges. Aldrig din konto, dine apps eller din omsætning.",
     "help": "Hjælp",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Brug Spørg med dine tal?",
-      "body": "Spørg sender dit spørgsmål og diagramresultaterne til den modeludbyder, du vælger. Nøglen bliver på denne enhed. Transaktioner, Omsætning og Diagrammer virker altid uden.",
+      "body": "Spørg sender dine spørgsmål og de RevenueCat-data, der skal bruges til at besvare dem, til den AI-udbyder, du tilslutter: OpenRouter, OpenAI, Anthropic, DeepSeek eller en server, du indtaster. Det kan omfatte app- og produktnavne, totaler, diagrammer og enkeltsalg med en kundes købshistorik (land, platform, beløb, datoer og transaktions-ID'er). Kunde-ID'er forkortes; navne og e-mailadresser sendes aldrig. Intet sendes, før du tilslutter en udbyder og bekræfter det. Nøglen bliver på denne enhed. Transaktioner, Omsætning og Diagrammer virker altid uden Spørg.",
       "continue": "Fortsæt med Spørg",
       "notNow": "Ikke nu"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "Spørg er slået fra for nu",
-      "body": "Spørg sender dit spørgsmål og diagramresultaterne til den modeludbyder, du vælger. Nøglen bliver på denne enhed. Slå det til for at starte en samtale. Transaktioner, Omsætning og Diagrammer er uændrede.",
+      "body": "Spørg sender dine spørgsmål og de RevenueCat-data, der skal bruges til at besvare dem, til den AI-udbyder, du tilslutter: OpenRouter, OpenAI, Anthropic, DeepSeek eller en server, du indtaster. Det kan omfatte app- og produktnavne, totaler, diagrammer og enkeltsalg med en kundes købshistorik (land, platform, beløb, datoer og transaktions-ID'er). Kunde-ID'er forkortes; navne og e-mailadresser sendes aldrig. Slå det til for at konfigurere en udbyder. Transaktioner, Omsætning og Diagrammer er uændrede.",
+      "titleProvider": "Del data med {provider}?",
+      "bodyProvider": "Spørg vil sende dine spørgsmål og de RevenueCat-data, der skal bruges til at besvare dem, til {provider}, som behandler dem efter sin egen privatlivspolitik. Det kan omfatte app- og produktnavne, totaler, diagrammer og enkeltsalg med en kundes købshistorik (land, platform, beløb, datoer og transaktions-ID'er). Kunde-ID'er forkortes; navne og e-mailadresser sendes aldrig. Intet sendes, før du tillader det, og du kan slå det fra under Indstillinger, Anonymitet.",
       "allow": "Tillad Spørg"
     }
   },

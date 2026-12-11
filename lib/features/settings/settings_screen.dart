@@ -41,6 +41,8 @@ import 'package:openrc/widgets/grouped_list.dart';
 import 'package:openrc/widgets/shell_header.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:openrc/core/theme/store_brand_icon_colors.dart';
+import 'package:openrc/services/agent/ai_consent.dart';
+import 'package:openrc/services/agent/agent_settings_store.dart';
 
 /// Example amount for the display-currency preview.
 const double _kCurrencyExample = 1234.56;
@@ -465,31 +467,7 @@ class SettingsScreen extends ConsumerWidget {
               clipBehavior: Clip.antiAlias,
               child: Column(
                 children: [
-                  if (isAppleAiConsentPlatform)
-                    SettingsRow(
-                      icon: Icons.auto_awesome_outlined,
-                      title: 'settings.aiConsent'.tr(),
-                      subtitle: 'settings.aiConsentHint'.tr(),
-                      trailing: Switch(
-                        value: ref.watch(onboardingPrefsProvider).aiConsentGranted,
-                        onChanged: (v) {
-                          UtilitiesService.hapticSelection();
-                          ref
-                              .read(onboardingPrefsProvider.notifier)
-                              .setAiConsentGranted(v);
-                        },
-                      ),
-                      showChevron: false,
-                      onTap: () {
-                        UtilitiesService.hapticSelection();
-                        final next = !ref
-                            .read(onboardingPrefsProvider)
-                            .aiConsentGranted;
-                        ref
-                            .read(onboardingPrefsProvider.notifier)
-                            .setAiConsentGranted(next);
-                      },
-                    ),
+                  if (isAppleAiConsentPlatform) const _AiConsentRow(),
                   if (isAppleAiConsentPlatform && Telemetry.isAvailable)
                     const Divider(indent: kSettingsDividerIndent),
                   if (Telemetry.isAvailable)
@@ -644,4 +622,39 @@ class SettingsAppBarAction extends StatelessWidget {
 void _openLink(String url) {
   UtilitiesService.hapticSelection();
   unawaited(launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication));
+}
+
+/// Apple's AI consent switch. Names the connected provider and what it
+/// receives; turning it on covers that provider only (see [aiConsentCovers]).
+class _AiConsentRow extends ConsumerWidget {
+  const _AiConsentRow();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final settings = ref.watch(agentSettingsProvider).value;
+    final granted = aiConsentCovers(
+      ref.watch(onboardingPrefsProvider),
+      settings,
+    );
+    final provider = aiRecipientLabel(settings);
+    void set(bool value) {
+      UtilitiesService.hapticSelection();
+      ref
+          .read(onboardingPrefsProvider.notifier)
+          .setAiConsentGranted(value, recipient: aiRecipientId(settings));
+    }
+
+    return SettingsRow(
+      icon: Icons.auto_awesome_outlined,
+      title: 'settings.aiConsent'.tr(),
+      subtitle: provider == null
+          ? 'settings.aiConsentHint'.tr()
+          : 'settings.aiConsentHintProvider'.tr(
+              namedArgs: {'provider': provider},
+            ),
+      trailing: Switch(value: granted, onChanged: set),
+      showChevron: false,
+      onTap: () => set(!granted),
+    );
+  }
 }

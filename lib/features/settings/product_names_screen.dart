@@ -4,11 +4,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:openrc/core/extensions/context_extensions.dart';
 import 'package:openrc/core/utils/product_label_suggest.dart';
-import 'package:openrc/features/onboarding/onboarding_steps.dart';
 import 'package:openrc/features/settings/product_inventory.dart';
 import 'package:openrc/features/settings/widgets/agent_settings_section.dart';
 import 'package:openrc/features/transactions/widgets/transaction_leading_avatar.dart';
 import 'package:openrc/models/product_labels.dart';
+import 'package:openrc/services/agent/ai_consent.dart';
 import 'package:openrc/services/agent/agent_llm_client.dart';
 import 'package:openrc/services/agent/agent_settings_store.dart';
 import 'package:openrc/services/agent/product_label_suggester.dart';
@@ -345,9 +345,10 @@ class _ProductNamesScreenState extends ConsumerState<ProductNamesScreen> {
   Future<void> _openSuggestions(ProductInventory inventory) async {
     final settings = await ref.read(agentSettingsProvider.future);
     if (!mounted) return;
-    final consentOk =
-        !isAppleAiConsentPlatform ||
-        ref.read(onboardingPrefsProvider).aiConsentGranted;
+    final consentOk = aiConsentCovers(
+      ref.read(onboardingPrefsProvider),
+      settings,
+    );
     final hasKey = settings.hasKey;
     final labels = ref.read(productLabelsProvider);
     final count = inventory.products

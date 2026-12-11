@@ -575,7 +575,7 @@
     "aiPrivacyBody": "Wysyłane są tylko ID produktów i okres rozliczeniowy, który z nich wynika. Żadnych danych o przychodach ani klientach.",
     "parserNote": "Oznacza okres na podstawie ID produktu.",
     "aiNoKeyBody": "Połącz model, aby proponować nazwy z AI, albo użyj wbudowanych nazw.",
-    "aiConsentBody": "AI jest wyłączone dla tej aplikacji. Zezwól na użycie danych przez AI w Ustawieniach, Prywatność, albo użyj wbudowanych nazw.",
+    "aiConsentBody": "AI potrzebuje twojej zgody dla połączonego dostawcy. Zezwól na to w Ustawieniach, Prywatność, albo użyj wbudowanych nazw.",
     "aiProgress": "Nazwano {done} z {total}...",
     "stop": "Zatrzymaj",
     "aiNothing": "Brak nazw do zaproponowania.",
@@ -1093,7 +1093,8 @@
     "save": "Zapisz",
     "privacy": "Prywatność",
     "aiConsent": "Zezwól na Zapytaj",
-    "aiConsentHint": "Wysyła twoje pytanie i wyniki wykresów do wybranego dostawcy modelu. Klucz zostaje na tym urządzeniu.",
+    "aiConsentHint": "Zapytaj i nazwy produktów z AI wysyłają twoje pytania i dane z RevenueCat potrzebne do odpowiedzi, w tym pojedyncze sprzedaże, do dostawcy AI, którego połączysz. Twój klucz zostaje na tym urządzeniu.",
+    "aiConsentHintProvider": "Zapytaj i nazwy produktów z AI wysyłają twoje pytania i dane z RevenueCat potrzebne do odpowiedzi, w tym pojedyncze sprzedaże, do usługi {provider}. Twój klucz zostaje na tym urządzeniu.",
     "shareUsage": "Udostępniaj anonimowe dane o użyciu",
     "shareUsageHint": "Raporty o awariach i informacje, z których ekranów korzystasz. Nigdy twoje konto, aplikacje ani przychody.",
     "help": "Pomoc",
@@ -1297,7 +1298,7 @@
     },
     "aiConsent": {
       "title": "Używać Zapytaj z twoimi liczbami?",
-      "body": "Zapytaj wysyła twoje pytanie i wyniki wykresów do wybranego dostawcy modelu. Klucz zostaje na tym urządzeniu. Transakcje, Przychody i Wykresy zawsze działają bez tego.",
+      "body": "Zapytaj wysyła twoje pytania i dane z RevenueCat potrzebne do odpowiedzi do dostawcy AI, którego połączysz: OpenRouter, OpenAI, Anthropic, DeepSeek lub do wpisanego przez ciebie serwera. Mogą to być nazwy aplikacji i produktów, sumy, wykresy oraz pojedyncze sprzedaże z historią zakupów klienta (kraj, platforma, kwoty, daty i identyfikatory transakcji). Identyfikatory klientów są skracane; imiona, nazwiska i adresy e-mail nigdy nie są wysyłane. Nic nie jest wysyłane, dopóki nie połączysz dostawcy i tego nie potwierdzisz. Klucz zostaje na tym urządzeniu. Transakcje, Przychody i Wykresy zawsze działają bez Zapytaj.",
       "continue": "Kontynuuj z Zapytaj",
       "notNow": "Nie teraz"
     },
@@ -1314,7 +1315,9 @@
     },
     "askGate": {
       "title": "Zapytaj jest na razie wyłączone",
-      "body": "Zapytaj wysyła twoje pytanie i wyniki wykresów do wybranego dostawcy modelu. Klucz zostaje na tym urządzeniu. Włącz to, aby zacząć rozmowę. Transakcje, Przychody i Wykresy pozostają bez zmian.",
+      "body": "Zapytaj wysyła twoje pytania i dane z RevenueCat potrzebne do odpowiedzi do dostawcy AI, którego połączysz: OpenRouter, OpenAI, Anthropic, DeepSeek lub do wpisanego przez ciebie serwera. Mogą to być nazwy aplikacji i produktów, sumy, wykresy oraz pojedyncze sprzedaże z historią zakupów klienta (kraj, platforma, kwoty, daty i identyfikatory transakcji). Identyfikatory klientów są skracane; imiona, nazwiska i adresy e-mail nigdy nie są wysyłane. Włącz to, aby skonfigurować dostawcę. Transakcje, Przychody i Wykresy pozostają bez zmian.",
+      "titleProvider": "Udostępnić dane usłudze {provider}?",
+      "bodyProvider": "Zapytaj wyśle twoje pytania i dane z RevenueCat potrzebne do odpowiedzi do usługi {provider}, która przetwarza je zgodnie z własną polityką prywatności. Mogą to być nazwy aplikacji i produktów, sumy, wykresy oraz pojedyncze sprzedaże z historią zakupów klienta (kraj, platforma, kwoty, daty i identyfikatory transakcji). Identyfikatory klientów są skracane; imiona, nazwiska i adresy e-mail nigdy nie są wysyłane. Nic nie jest wysyłane, dopóki na to nie pozwolisz, a możesz to wyłączyć w Ustawieniach, Prywatność.",
       "allow": "Zezwól na Zapytaj"
     }
   },

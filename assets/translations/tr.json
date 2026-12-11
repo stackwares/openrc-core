@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Yalnızca ürün kimlikleri ve adlarında geçen faturalama dönemi gönderilir. Gelir veya müşteri verisi gönderilmez.",
     "parserNote": "Dönemi ürün kimliğinden çıkarır.",
     "aiNoKeyBody": "Yapay zekâyla ad önermek için bir model bağlayın ya da yerleşik adları kullanın.",
-    "aiConsentBody": "Bu uygulama için yapay zekâ kapalı. Ayarlar > Gizlilik bölümünden yapay zekâ veri kullanımına izin verin veya yerleşik adları kullanın.",
+    "aiConsentBody": "Yapay zekâ, bağlı sağlayıcı için izninizi gerektirir. Ayarlar > Gizlilik bölümünden izin verin veya yerleşik adları kullanın.",
     "aiProgress": "{total} üründen {done} tanesi adlandırılıyor...",
     "stop": "Durdur",
     "aiNothing": "Önerilecek ad yok.",
@@ -1015,7 +1015,8 @@
     "save": "Kaydet",
     "privacy": "Gizlilik",
     "aiConsent": "Sor'a izin ver",
-    "aiConsentHint": "Sorunuzu ve grafik sonuçlarını seçtiğiniz model sağlayıcısına gönderir. Anahtar bu cihazda kalır.",
+    "aiConsentHint": "Sor ve yapay zekâ ürün adları, sorularınızı ve bunları yanıtlamak için gereken RevenueCat verilerini, tek tek satışlar dahil, bağladığınız yapay zekâ sağlayıcısına gönderir. Anahtarınız bu cihazda kalır.",
+    "aiConsentHintProvider": "Sor ve yapay zekâ ürün adları, sorularınızı ve bunları yanıtlamak için gereken RevenueCat verilerini, tek tek satışlar dahil, {provider} sağlayıcısına gönderir. Anahtarınız bu cihazda kalır.",
     "shareUsage": "Anonim kullanımı paylaş",
     "shareUsageHint": "Çökme raporları ve hangi ekranların kullanıldığı. Hesabınız, uygulamalarınız veya geliriniz asla gönderilmez.",
     "help": "Yardım",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Sor'u rakamlarınızla kullanalım mı?",
-      "body": "Sor, sorunuzu ve grafik sonuçlarını seçtiğiniz model sağlayıcısına gönderir. Anahtar bu cihazda kalır. İşlemler, Gelir ve Grafikler her zaman onsuz da çalışır.",
+      "body": "Sor, sorularınızı ve bunları yanıtlamak için gereken RevenueCat verilerini bağladığınız yapay zekâ sağlayıcısına gönderir: OpenRouter, OpenAI, Anthropic, DeepSeek veya girdiğiniz bir sunucu. Bunlar uygulama ve ürün adlarını, toplamları, grafikleri ve bir müşterinin satın alma geçmişiyle birlikte tek tek satışları (ülke, platform, tutarlar, tarihler ve işlem kimlikleri) içerebilir. Müşteri kimlikleri kısaltılır; adlar ve e-postalar asla gönderilmez. Bir sağlayıcı bağlayıp onaylamadığınız sürece hiçbir şey gönderilmez. Anahtar bu cihazda kalır. İşlemler, Gelir ve Grafikler Sor olmadan da her zaman çalışır.",
       "continue": "Sor ile devam et",
       "notNow": "Şimdi değil"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "Sor şimdilik kapalı",
-      "body": "Sor, sorunuzu ve grafik sonuçlarını seçtiğiniz model sağlayıcısına gönderir. Anahtar bu cihazda kalır. Sohbete başlamak için bunu açın. İşlemler, Gelir ve Grafikler değişmez.",
+      "body": "Sor, sorularınızı ve bunları yanıtlamak için gereken RevenueCat verilerini bağladığınız yapay zekâ sağlayıcısına gönderir: OpenRouter, OpenAI, Anthropic, DeepSeek veya girdiğiniz bir sunucu. Bunlar uygulama ve ürün adlarını, toplamları, grafikleri ve bir müşterinin satın alma geçmişiyle birlikte tek tek satışları (ülke, platform, tutarlar, tarihler ve işlem kimlikleri) içerebilir. Müşteri kimlikleri kısaltılır; adlar ve e-postalar asla gönderilmez. Bir sağlayıcı kurmak için bunu açın. İşlemler, Gelir ve Grafikler değişmez.",
+      "titleProvider": "Veriler {provider} ile paylaşılsın mı?",
+      "bodyProvider": "Sor, sorularınızı ve bunları yanıtlamak için gereken RevenueCat verilerini {provider} sağlayıcısına gönderecek; sağlayıcı bunları kendi gizlilik politikasına göre işler. Bunlar uygulama ve ürün adlarını, toplamları, grafikleri ve bir müşterinin satın alma geçmişiyle birlikte tek tek satışları (ülke, platform, tutarlar, tarihler ve işlem kimlikleri) içerebilir. Müşteri kimlikleri kısaltılır; adlar ve e-postalar asla gönderilmez. İzin vermediğiniz sürece hiçbir şey gönderilmez ve bunu Ayarlar > Gizlilik bölümünden kapatabilirsiniz.",
       "allow": "Sor'a izin ver"
     }
   },

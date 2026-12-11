@@ -564,7 +564,7 @@
     "aiPrivacyBody": "Se trimit doar ID-urile produselor și perioada de facturare pe care o indică. Niciun venit sau date despre clienți.",
     "parserNote": "Etichetează perioada pe baza ID-ului produsului.",
     "aiNoKeyBody": "Conectează un model pentru a sugera nume cu AI sau folosește numele încorporate.",
-    "aiConsentBody": "AI este dezactivat pentru această aplicație. Permite folosirea datelor de către AI în Setări, Confidențialitate, sau folosește numele încorporate.",
+    "aiConsentBody": "AI are nevoie de permisiunea ta pentru furnizorul conectat. Permite-o în Setări, Confidențialitate, sau folosește numele încorporate.",
     "aiProgress": "Se denumește {done} din {total}...",
     "stop": "Oprește",
     "aiNothing": "Nu există nume de sugerat.",
@@ -1054,7 +1054,8 @@
     "save": "Salvează",
     "privacy": "Confidențialitate",
     "aiConsent": "Permite Întreabă",
-    "aiConsentHint": "Trimite întrebarea și rezultatele graficelor către furnizorul de model ales de tine. Cheia rămâne pe acest dispozitiv.",
+    "aiConsentHint": "Întreabă și numele de produse cu AI trimit întrebările tale și datele RevenueCat necesare pentru a răspunde la ele, inclusiv vânzările individuale, către furnizorul de AI pe care îl conectezi. Cheia ta rămâne pe acest dispozitiv.",
+    "aiConsentHintProvider": "Întreabă și numele de produse cu AI trimit întrebările tale și datele RevenueCat necesare pentru a răspunde la ele, inclusiv vânzările individuale, către {provider}. Cheia ta rămâne pe acest dispozitiv.",
     "shareUsage": "Partajează statistici anonime de utilizare",
     "shareUsageHint": "Rapoarte de erori și ecranele folosite. Niciodată contul, aplicațiile sau veniturile tale.",
     "help": "Ajutor",
@@ -1257,7 +1258,7 @@
     },
     "aiConsent": {
       "title": "Folosești Întreabă cu cifrele tale?",
-      "body": "Întreabă trimite întrebarea și rezultatele graficelor către furnizorul de model ales de tine. Cheia rămâne pe acest dispozitiv. Tranzacțiile, Veniturile și Graficele funcționează oricând și fără el.",
+      "body": "Întreabă trimite întrebările tale și datele RevenueCat necesare pentru a răspunde la ele către furnizorul de AI pe care îl conectezi: OpenRouter, OpenAI, Anthropic, DeepSeek sau un server pe care îl introduci. Acestea pot include nume de aplicații și de produse, totaluri, grafice și vânzări individuale cu istoricul de achiziții al unui client (țară, platformă, sume, date și ID-uri de tranzacție). ID-urile clienților sunt scurtate; numele și adresele de e-mail nu sunt trimise niciodată. Nu se trimite nimic până nu conectezi un furnizor și nu confirmi. Cheia rămâne pe acest dispozitiv. Tranzacțiile, Veniturile și Graficele funcționează oricând și fără Întreabă.",
       "continue": "Continuă cu Întreabă",
       "notNow": "Nu acum"
     },
@@ -1274,7 +1275,9 @@
     },
     "askGate": {
       "title": "Întreabă este dezactivat deocamdată",
-      "body": "Întreabă trimite întrebarea și rezultatele graficelor către furnizorul de model ales de tine. Cheia rămâne pe acest dispozitiv. Activează-l pentru a începe o conversație. Tranzacțiile, Veniturile și Graficele rămân neschimbate.",
+      "body": "Întreabă trimite întrebările tale și datele RevenueCat necesare pentru a răspunde la ele către furnizorul de AI pe care îl conectezi: OpenRouter, OpenAI, Anthropic, DeepSeek sau un server pe care îl introduci. Acestea pot include nume de aplicații și de produse, totaluri, grafice și vânzări individuale cu istoricul de achiziții al unui client (țară, platformă, sume, date și ID-uri de tranzacție). ID-urile clienților sunt scurtate; numele și adresele de e-mail nu sunt trimise niciodată. Activează-l pentru a configura un furnizor. Tranzacțiile, Veniturile și Graficele rămân neschimbate.",
+      "titleProvider": "Partajezi date cu {provider}?",
+      "bodyProvider": "Întreabă va trimite întrebările tale și datele RevenueCat necesare pentru a răspunde la ele către {provider}, care le prelucrează conform propriei politici de confidențialitate. Acestea pot include nume de aplicații și de produse, totaluri, grafice și vânzări individuale cu istoricul de achiziții al unui client (țară, platformă, sume, date și ID-uri de tranzacție). ID-urile clienților sunt scurtate; numele și adresele de e-mail nu sunt trimise niciodată. Nu se trimite nimic până nu permiți, iar poți dezactiva asta în Setări, Confidențialitate.",
       "allow": "Permite Întreabă"
     }
   },

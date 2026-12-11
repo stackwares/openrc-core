@@ -553,7 +553,7 @@
     "aiPrivacyBody": "Bara produkt-ID:n och faktureringsperioden de anger skickas. Inga intäkts- eller kunduppgifter.",
     "parserNote": "Anger perioden utifrån produkt-ID:t.",
     "aiNoKeyBody": "Anslut en modell för att få namnförslag med AI, eller använd inbyggda namn.",
-    "aiConsentBody": "AI är avstängt för den här appen. Tillåt AI-dataanvändning under Inställningar, Integritet, eller använd inbyggda namn.",
+    "aiConsentBody": "AI behöver ditt tillstånd för den anslutna leverantören. Tillåt det under Inställningar, Integritet, eller använd inbyggda namn.",
     "aiProgress": "Namnger {done} av {total}...",
     "stop": "Stoppa",
     "aiNothing": "Inga namn att föreslå.",
@@ -1015,7 +1015,8 @@
     "save": "Spara",
     "privacy": "Integritet",
     "aiConsent": "Tillåt Fråga",
-    "aiConsentHint": "Skickar din fråga och diagramresultat till den modellleverantör du väljer. Nyckeln stannar på den här enheten.",
+    "aiConsentHint": "Fråga och AI-produktnamn skickar dina frågor och de RevenueCat-data som behövs för att svara på dem, inklusive enskilda försäljningar, till den AI-leverantör du ansluter. Din nyckel stannar på den här enheten.",
+    "aiConsentHintProvider": "Fråga och AI-produktnamn skickar dina frågor och de RevenueCat-data som behövs för att svara på dem, inklusive enskilda försäljningar, till {provider}. Din nyckel stannar på den här enheten.",
     "shareUsage": "Dela anonym användning",
     "shareUsageHint": "Kraschrapporter och vilka skärmar som används. Aldrig ditt konto, dina appar eller dina intäkter.",
     "help": "Hjälp",
@@ -1217,7 +1218,7 @@
     },
     "aiConsent": {
       "title": "Använda Fråga med dina siffror?",
-      "body": "Fråga skickar din fråga och diagramresultaten till den modellleverantör du väljer. Nyckeln stannar på den här enheten. Transaktioner, Intäkter och Diagram fungerar alltid utan den.",
+      "body": "Fråga skickar dina frågor och de RevenueCat-data som behövs för att svara på dem till den AI-leverantör du ansluter: OpenRouter, OpenAI, Anthropic, DeepSeek eller en server du anger. Det kan omfatta app- och produktnamn, summor, diagram och enskilda försäljningar med en kunds köphistorik (land, plattform, belopp, datum och transaktions-ID:n). Kund-ID:n förkortas; namn och e-postadresser skickas aldrig. Ingenting skickas förrän du ansluter en leverantör och bekräftar det. Nyckeln stannar på den här enheten. Transaktioner, Intäkter och Diagram fungerar alltid utan Fråga.",
       "continue": "Fortsätt med Fråga",
       "notNow": "Inte nu"
     },
@@ -1234,7 +1235,9 @@
     },
     "askGate": {
       "title": "Fråga är avstängt just nu",
-      "body": "Fråga skickar din fråga och diagramresultaten till den modellleverantör du väljer. Nyckeln stannar på den här enheten. Slå på detta för att starta en konversation. Transaktioner, Intäkter och Diagram påverkas inte.",
+      "body": "Fråga skickar dina frågor och de RevenueCat-data som behövs för att svara på dem till den AI-leverantör du ansluter: OpenRouter, OpenAI, Anthropic, DeepSeek eller en server du anger. Det kan omfatta app- och produktnamn, summor, diagram och enskilda försäljningar med en kunds köphistorik (land, plattform, belopp, datum och transaktions-ID:n). Kund-ID:n förkortas; namn och e-postadresser skickas aldrig. Slå på detta för att ställa in en leverantör. Transaktioner, Intäkter och Diagram påverkas inte.",
+      "titleProvider": "Dela data med {provider}?",
+      "bodyProvider": "Fråga kommer att skicka dina frågor och de RevenueCat-data som behövs för att svara på dem till {provider}, som hanterar dem enligt sin egen integritetspolicy. Det kan omfatta app- och produktnamn, summor, diagram och enskilda försäljningar med en kunds köphistorik (land, plattform, belopp, datum och transaktions-ID:n). Kund-ID:n förkortas; namn och e-postadresser skickas aldrig. Ingenting skickas förrän du tillåter det, och du kan stänga av det under Inställningar, Integritet.",
       "allow": "Tillåt Fråga"
     }
   },

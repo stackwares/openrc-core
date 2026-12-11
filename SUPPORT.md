@@ -78,6 +78,10 @@
   DeepSeek, or `Custom` (own base URL; native apps only, not on the web).
 - On iPhone, iPad and Mac, Ask also needs the `Allow Ask` switch (`Settings → Privacy → Allow Ask`,
   or `Allow Ask` on the Ask tab / during first-run setup). Android and web don't show this switch.
+  The permission covers the connected provider only: the Ask tab names it ("Share data with
+  OpenRouter?") and switching provider asks again. What is sent: app and product names, totals,
+  charts, and individual sales with a customer's purchase history (country, platform, amounts, dates,
+  transaction IDs); customer IDs are shortened, names and emails are never sent.
 - Any usage cost is billed by the user's AI provider, not by OpenRC.
 
 ### Product names
@@ -310,6 +314,8 @@ Bottom of Settings: `Version x.y.z (build)`.
 ## Recent changes
 The CHANGELOG has a single `[Unreleased]` section and no dated version entries; versions below come
 from commit messages.
+- 1.0.5+18 (App Store and Mac App Store submission): on iPhone, iPad and Mac the Ask permission names the
+  AI provider, lists what is sent, and asks again after a provider switch.
 - 1.0.5+17 (App Store and Mac App Store submission): on iPhone, iPad and Mac, Google sales use a
   plain storefront icon instead of the Android robot; a store with no sales in view gets no row in
   Next payouts or the store breakdown; `Settings → Help` has `Get support` and `Privacy policy`; the

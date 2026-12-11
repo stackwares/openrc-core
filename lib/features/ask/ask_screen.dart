@@ -13,10 +13,10 @@ import 'package:openrc/features/ask/ask_notifier.dart';
 import 'package:openrc/features/ask/ask_providers.dart';
 import 'package:openrc/features/ask/widgets/ask_composer.dart';
 import 'package:openrc/features/ask/widgets/ask_turn_view.dart';
-import 'package:openrc/features/onboarding/onboarding_steps.dart';
 import 'package:openrc/features/settings/settings_screen.dart';
 import 'package:openrc/features/settings/widgets/agent_settings_section.dart';
 import 'package:openrc/models/agent_block.dart';
+import 'package:openrc/services/agent/ai_consent.dart';
 import 'package:openrc/services/agent/agent_relay_capability.dart';
 import 'package:openrc/services/agent/agent_settings_store.dart';
 import 'package:openrc/services/onboarding_prefs_store.dart';
@@ -241,8 +241,10 @@ class _AskScreenState extends ConsumerState<AskScreen> {
     final settings = settingsAsync.value;
     final turns = ref.watch(askNotifierProvider);
     final connected = settings?.hasKey ?? false;
-    final aiConsentGranted = ref.watch(onboardingPrefsProvider).aiConsentGranted;
-    final askBlocked = isAppleAiConsentPlatform && !aiConsentGranted;
+    final askBlocked = !aiConsentCovers(
+      ref.watch(onboardingPrefsProvider),
+      settings,
+    );
 
     // The shell leaves the keyboard to this tab on phones: the floating tab
     // bar stays under it and the composer rides on top.
@@ -253,7 +255,7 @@ class _AskScreenState extends ConsumerState<AskScreen> {
 
     final Widget body;
     if (askBlocked) {
-      body = const _AskConsentGate();
+      body = _AskConsentGate(settings: settings);
     } else if (settings == null) {
       body = settingsAsync.hasError
           ? AppStateMessage.error(
@@ -774,12 +776,27 @@ class _Notice extends StatelessWidget {
 /// Apple-only: Ask stays closed until the user opts in. The other tabs
 /// are unchanged.
 class _AskConsentGate extends ConsumerWidget {
-  const _AskConsentGate();
+  const _AskConsentGate({required this.settings});
+
+  /// The connected provider, if any; the gate names it.
+  final AgentSettings? settings;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final scheme = context.colorScheme;
-    final granted = ref.watch(onboardingPrefsProvider).aiConsentGranted;
+    final granted = aiConsentCovers(
+      ref.watch(onboardingPrefsProvider),
+      settings,
+    );
+    final provider = aiRecipientLabel(settings);
+    final recipient = aiRecipientId(settings);
+    void setGranted(bool value) {
+      UtilitiesService.hapticSelection();
+      ref
+          .read(onboardingPrefsProvider.notifier)
+          .setAiConsentGranted(value, recipient: recipient);
+    }
+
     return LayoutBuilder(
       builder: (context, constraints) {
         final side =
@@ -795,7 +812,11 @@ class _AskConsentGate extends ConsumerWidget {
             ),
             const SizedBox(height: AppSpace.lg),
             Text(
-              'onboarding.askGate.title'.tr(),
+              provider == null
+                  ? 'onboarding.askGate.title'.tr()
+                  : 'onboarding.askGate.titleProvider'.tr(
+                      namedArgs: {'provider': provider},
+                    ),
               style: context.textTheme.titleMedium?.copyWith(
                 fontWeight: FontWeight.w700,
                 letterSpacing: -0.2,
@@ -803,7 +824,11 @@ class _AskConsentGate extends ConsumerWidget {
             ),
             const SizedBox(height: AppSpace.xs),
             Text(
-              'onboarding.askGate.body'.tr(),
+              provider == null
+                  ? 'onboarding.askGate.body'.tr()
+                  : 'onboarding.askGate.bodyProvider'.tr(
+                      namedArgs: {'provider': provider},
+                    ),
               style: context.textTheme.bodyMedium?.copyWith(
                 color: scheme.onSurfaceVariant,
                 height: 1.4,
@@ -811,12 +836,7 @@ class _AskConsentGate extends ConsumerWidget {
             ),
             const SizedBox(height: AppSpace.xl),
             AppCard(
-              onTap: () {
-                UtilitiesService.hapticSelection();
-                ref
-                    .read(onboardingPrefsProvider.notifier)
-                    .setAiConsentGranted(!granted);
-              },
+              onTap: () => setGranted(!granted),
               child: Row(
                 children: [
                   Expanded(
@@ -829,12 +849,7 @@ class _AskConsentGate extends ConsumerWidget {
                   ),
                   Switch(
                     value: granted,
-                    onChanged: (value) {
-                      UtilitiesService.hapticSelection();
-                      ref
-                          .read(onboardingPrefsProvider.notifier)
-                          .setAiConsentGranted(value);
-                    },
+                    onChanged: setGranted,
                   ),
                 ],
               ),
