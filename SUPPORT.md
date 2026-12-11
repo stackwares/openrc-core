@@ -303,7 +303,8 @@ Bottom of Settings: `Version x.y.z (build)`.
 The CHANGELOG has a single `[Unreleased]` section and no dated version entries; versions below come
 from commit messages.
 - 1.0.5+14 (Google Play production and web 2026-12-11; App Store and Mac App Store submission pending):
-  25 more languages (36 in all).
+  25 more languages (36 in all). The App Store and Mac App Store listings are not offered in mainland
+  China (the Ask AI feature would need a local license there).
 - 1.0.4+13 (Google Play production 2026-12-11): date ranges on Home (presets and a custom range calendar);
   search by transaction/customer/product ID with customer lookup;
   `Coming up` / `Upcoming` projections and look-ahead days on Home; auto-refresh after five minutes
