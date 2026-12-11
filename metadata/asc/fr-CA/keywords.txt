@@ -1,1 +1,1 @@
-revenus,abonnements,mrr,arr,achats intégrés,ventes,tableau de bord,versements,essais,indé
+revenus,abonnements,arr,achats intégrés,tableau de bord,versements,essais,indé

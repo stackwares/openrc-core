@@ -1,1 +1,1 @@
-revenue,subscriptions,mrr,arr,in-app purchase,sales,dashboard,payouts,churn,trials,indie,developer
+subscriptions,arr,in-app purchase,dashboard,payouts,churn,trials,indie,developer

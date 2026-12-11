@@ -1,1 +1,1 @@
-doanh thu,đăng ký,mrr,arr,mua trong ứng dụng,doanh số,thanh toán,rời bỏ,dùng thử,lập trình viên
+doanh thu,đăng ký,arr,mua trong ứng dụng,thanh toán,rời bỏ,dùng thử,lập trình viên

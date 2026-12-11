@@ -1,1 +1,1 @@
-intäkter,prenumerationer,mrr,arr,köp i appen,försäljning,utbetalningar,avhopp,provperiod,utvecklare
+prenumerationer,arr,köp i appen,försäljning,utbetalningar,avhopp,provperiod,utvecklare

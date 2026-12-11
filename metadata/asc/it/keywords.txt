@@ -1,1 +1,1 @@
-ricavi,abbonamenti,mrr,arr,acquisti in-app,vendite,dashboard,accrediti,abbandono,prove,sviluppatore
+ricavi,abbonamenti,arr,acquisti in-app,dashboard,accrediti,abbandono,prove,sviluppatore

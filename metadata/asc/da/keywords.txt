@@ -1,1 +1,1 @@
-omsætning,abonnementer,mrr,arr,køb i appen,salg,dashboard,udbetalinger,frafald,prøveperiode,udvikler
+omsætning,abonnementer,arr,køb i appen,dashboard,udbetalinger,frafald,prøveperiode,udvikler

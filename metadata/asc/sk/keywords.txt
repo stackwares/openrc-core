@@ -1,1 +1,1 @@
-tržby,predplatné,mrr,arr,nákupy v aplikácii,predaje,dashboard,výplaty,odchody,skúšobné,vývojár,indie
+predplatné,arr,nákupy v aplikácii,predaje,dashboard,výplaty,odchody,skúšobné,vývojár,indie

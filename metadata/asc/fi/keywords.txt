@@ -1,1 +1,1 @@
-liikevaihto,tilaukset,mrr,arr,sovelluksensisäinen osto,myynti,maksut,poistuma,kokeilu,kehittäjä
+liikevaihto,tilaukset,arr,sovelluksensisäinen osto,maksut,poistuma,kokeilu,kehittäjä

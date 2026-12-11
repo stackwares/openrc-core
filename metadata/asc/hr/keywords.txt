@@ -1,1 +1,1 @@
-prihod,pretplate,mrr,arr,kupnja u aplikaciji,prodaja,nadzorna ploča,isplate,odljev,probno,developer
+prihod,pretplate,arr,kupnja u aplikaciji,nadzorna ploča,isplate,odljev,probno,developer

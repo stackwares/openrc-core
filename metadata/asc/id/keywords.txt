@@ -1,1 +1,1 @@
-pendapatan,langganan,mrr,arr,pembelian dalam aplikasi,penjualan,dasbor,pembayaran,churn,uji coba
+pendapatan,langganan,arr,pembelian dalam aplikasi,dasbor,pembayaran,churn,uji coba

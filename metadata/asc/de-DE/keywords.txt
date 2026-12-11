@@ -1,1 +1,1 @@
-Umsatz,Abos,MRR,ARR,In-App-Kauf,Verkäufe,Dashboard,Auszahlungen,Kündigungen,Testphase,Entwickler
+Abos,ARR,In-App-Kauf,Verkäufe,Dashboard,Auszahlungen,Kündigungen,Testphase,Entwickler

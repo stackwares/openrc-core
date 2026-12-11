@@ -1,1 +1,1 @@
-gelir,abonelik,mrr,arr,uygulama içi satın alma,satış,pano,ödeme,kayıp,deneme,bağımsız,geliştirici
+gelir,abonelik,arr,uygulama içi satın alma,pano,ödeme,kayıp,deneme,bağımsız,geliştirici

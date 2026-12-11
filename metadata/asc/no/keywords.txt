@@ -1,1 +1,1 @@
-inntekt,abonnementer,mrr,arr,kjøp i appen,salg,dashbord,utbetalinger,frafall,prøveperiode,utvikler
+inntekt,abonnementer,arr,kjøp i appen,dashbord,utbetalinger,frafall,prøveperiode,utvikler
