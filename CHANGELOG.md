@@ -6,6 +6,13 @@ All notable changes to OpenRC are listed here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- 25 more languages: Catalan, Croatian, Czech, Danish, Dutch, Finnish, French
+  (Canada), Greek, Hebrew, Hungarian, Italian, Korean, Malay, Norwegian Bokmål,
+  Polish, Portuguese (Portugal), Romanian, Slovak, Spanish (Mexico), Swedish,
+  Thai, Traditional Chinese, Turkish, Ukrainian and Vietnamese.
+
 ### Changed
 
 - Turning notifications on for a project no longer fails when that project

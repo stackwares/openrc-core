@@ -1,0 +1,29 @@
+OpenRC je neoficiálny open-source dashboard pre RevenueCat, vytvorený pre vývojárov aplikácií, ktorí chcú mať čísla o predplatnom a nákupoch v aplikácii v telefóne, a nielen pri stole.
+
+Prihláste sa účtom RevenueCat. OpenRC načíta vaše údaje priamo v zariadení a odpovie na otázku, ktorú si kladiete celý deň: ako sa darí predajom?
+
+PREDAJE NAŽIVO
+• Dnešné transakcie s ikonami aplikácií, produktmi, krajinami a obchodmi
+• Priebežný súčet oproti včerajšku a prehľad posledných 7 dní
+• Ľubovoľné obdobie až do 92 dní s predvoľbami, napríklad posledných 7 dní, tento mesiac alebo minulý mesiac
+• Filtrovanie nového predplatného, obnovení, skúšobných verzií, prevodov, vrátených platieb a zrušení
+
+TRŽBY A VÝPLATY
+• Tržby a výnosy, voliteľne po poplatkoch App Store a Google Play
+• Vlastné sadzby poplatkov a viac ako 100 zobrazovaných mien
+• Termíny nadchádzajúcich výplat podľa fiškálneho kalendára Applu a harmonogramu Google Play
+
+GRAFY
+• MRR, ARR, tržby, predplatné, skúšobné verzie, aktívni používatelia a odchody
+• Vyberte ľubovoľné obdobie a porovnajte obchody, aplikácie a krajiny
+• Najlepšie aplikácie a krajiny za deň alebo od začiatku mesiaca
+
+WIDGETY A SÚKROMIE
+• Widgety na ploche pre predaje na prvý pohľad
+• Vaše heslo ide priamo do RevenueCat; OpenRC ho nikdy neukladá
+• Vaše údaje z RevenueCat idú z aplikácie priamo do RevenueCat, nie cez server OpenRC
+• Voliteľná anonymná analytika pádov a používania, ktorú môžete vypnúť v Nastaveniach
+
+OpenRC je zadarmo a open source (MIT): https://github.com/stackwares/openrc-core
+
+OpenRC je nezávislá aplikácia od Stackwares. Nie je nijako spojená so spoločnosťou RevenueCat, Inc., ani ňou nie je sponzorovaná či schvaľovaná. „RevenueCat“ je ochranná známka spoločnosti RevenueCat, Inc.

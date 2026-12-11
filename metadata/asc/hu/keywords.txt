@@ -1,0 +1,1 @@
+bevétel,előfizetés,mrr,arr,alkalmazáson belüli vásárlás,eladás,irányítópult,kifizetés,fejlesztő

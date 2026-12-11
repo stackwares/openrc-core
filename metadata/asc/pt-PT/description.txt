@@ -1,0 +1,29 @@
+A OpenRC é um painel não oficial e de código aberto para a RevenueCat, criado para programadores de apps que querem os números das subscrições e das compras na app no telemóvel, e não apenas à secretária.
+
+Inicie sessão com a sua conta da RevenueCat. A OpenRC carrega os seus dados no seu dispositivo e responde à pergunta que faz o dia todo: como vão as vendas?
+
+VENDAS EM DIRETO
+• Transações de hoje com ícones das apps, produtos, países e lojas
+• Um total corrente face a ontem e uma faixa com os últimos 7 dias
+• Qualquer intervalo de datas até 92 dias, com predefinições como últimos 7 dias, este mês ou mês passado
+• Filtre novas subscrições, renovações, testes, conversões, reembolsos e cancelamentos
+
+RECEITA E PAGAMENTOS
+• Receita e rendimento líquido, opcionalmente após as comissões da App Store e da Google Play
+• As suas próprias taxas de comissão e mais de 100 moedas de apresentação
+• Datas dos próximos pagamentos no calendário fiscal da Apple e no calendário da Google Play
+
+GRÁFICOS
+• MRR, ARR, receita, subscrições, testes, utilizadores ativos e cancelamentos
+• Escolha qualquer intervalo de datas e compare lojas, apps e países
+• Principais apps e países do dia ou do mês até à data
+
+WIDGETS E PRIVACIDADE
+• Widgets no ecrã principal para ver as vendas num relance
+• A sua palavra-passe vai diretamente para a RevenueCat; a OpenRC nunca a guarda
+• Os seus dados da RevenueCat vão da app diretamente para a RevenueCat, sem passar por um servidor da OpenRC
+• Análises anónimas de falhas e de utilização, opcionais, que pode desativar nas Definições
+
+A OpenRC é gratuita e de código aberto (MIT): https://github.com/stackwares/openrc-core
+
+A OpenRC é uma app independente criada pela Stackwares. Não é afiliada, patrocinada nem aprovada pela RevenueCat, Inc. “RevenueCat” é uma marca registada da RevenueCat, Inc.

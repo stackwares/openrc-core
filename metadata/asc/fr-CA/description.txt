@@ -1,0 +1,29 @@
+OpenRC est un tableau de bord libre et non officiel pour RevenueCat, conçu pour les développeurs d’applications qui veulent consulter leurs chiffres d’abonnements et d’achats intégrés sur leur téléphone, et pas seulement à leur bureau.
+
+Connectez-vous avec votre compte RevenueCat. OpenRC charge vos données sur votre appareil et répond à la question que vous vous posez toute la journée : comment vont les ventes?
+
+VENTES EN DIRECT
+• Les transactions du jour avec les icônes d’applications, les produits, les pays et les boutiques
+• Un total cumulatif comparé à hier et une bande des 7 derniers jours
+• Toute période allant jusqu’à 92 jours, avec des préréglages comme 7 derniers jours, ce mois-ci ou le mois dernier
+• Filtrez les nouveaux abonnements, renouvellements, essais, conversions, remboursements et annulations
+
+REVENUS ET VERSEMENTS
+• Les revenus et les montants perçus, avec ou sans les frais de l’App Store et de Google Play
+• Vos propres taux de frais et plus de 100 devises d’affichage
+• Les prochaines dates de versement selon le calendrier fiscal d’Apple et celui de Google Play
+
+GRAPHIQUES
+• MRR, ARR, revenus, abonnements, essais, utilisateurs actifs et désabonnements
+• Choisissez n’importe quelle période et comparez les boutiques, les applications et les pays
+• Les meilleures applications et les meilleurs pays du jour ou du mois en cours
+
+WIDGETS ET CONFIDENTIALITÉ
+• Des widgets d’écran d’accueil pour voir les ventes d’un coup d’œil
+• Votre mot de passe va directement à RevenueCat; OpenRC ne le conserve jamais
+• Vos données RevenueCat vont de l’application directement à RevenueCat, sans passer par un serveur OpenRC
+• Analyses anonymes de plantages et d’utilisation, facultatives, que vous pouvez désactiver dans les Réglages
+
+OpenRC est gratuit et libre (MIT) : https://github.com/stackwares/openrc-core
+
+OpenRC est une application indépendante créée par Stackwares. Elle n’est ni affiliée à RevenueCat, Inc., ni parrainée ou approuvée par celle-ci. « RevenueCat » est une marque de commerce de RevenueCat, Inc.

@@ -1,0 +1,1 @@
+inntekt,abonnementer,mrr,arr,kjøp i appen,salg,dashbord,utbetalinger,frafall,prøveperiode,utvikler

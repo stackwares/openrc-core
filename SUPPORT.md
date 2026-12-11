@@ -15,8 +15,11 @@
   "coming soon", while a Google Play listing text exists in the repo.
 - **Identifiers:** bundle ID and Android package `com.openrc.app` (iOS widgets
   `com.openrc.app.widgets`); analytics slug `openrc`.
-- **Languages:** English, Arabic, German, Spanish (Spain), French, Hindi, Indonesian, Japanese,
-  Portuguese (Brazil), Russian, Simplified Chinese. Changed in `Settings → Appearance → Language`
+- **Languages:** English, Arabic, Catalan, Chinese (Simplified and Traditional), Croatian, Czech,
+  Danish, Dutch, Finnish, French (France and Canada), German, Greek, Hebrew, Hindi, Hungarian,
+  Indonesian, Italian, Japanese, Korean, Malay, Norwegian Bokmål, Polish, Portuguese (Brazil and
+  Portugal), Romanian, Russian, Slovak, Spanish (Spain and Mexico), Swedish, Thai, Turkish,
+  Ukrainian, Vietnamese. Changed in `Settings → Appearance → Language`
   (`System` follows the device).
 - **Requires:** an existing RevenueCat account that signs in with **email and password** (two-factor
   codes supported), and an internet connection. Notifications permission only if the user turns on
@@ -299,7 +302,8 @@ Bottom of Settings: `Version x.y.z (build)`.
 ## Recent changes
 The CHANGELOG has a single `[Unreleased]` section and no dated version entries; versions below come
 from commit messages.
-- Unreleased (after 1.0.4): date ranges on Home (presets and a custom range calendar);
+- 1.0.5 (unreleased): 25 more languages (36 in all); first App Store and Mac App Store submission.
+- 1.0.4+13 (Google Play production 2026-12-11): date ranges on Home (presets and a custom range calendar);
   search by transaction/customer/product ID with customer lookup;
   `Coming up` / `Upcoming` projections and look-ahead days on Home; auto-refresh after five minutes
   away and after a push; notifications in another currency also show the US dollar amount; fix for

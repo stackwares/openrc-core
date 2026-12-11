@@ -1,0 +1,29 @@
+OpenRC ialah papan pemuka tidak rasmi dan sumber terbuka untuk RevenueCat, dibina untuk pembangun apl yang mahu angka langganan dan pembelian dalam apl mereka pada telefon, bukan hanya di meja.
+
+Log masuk dengan akaun RevenueCat anda. OpenRC memuatkan data anda pada peranti anda dan menjawab soalan yang anda tanya sepanjang hari: bagaimana jualan?
+
+JUALAN LANGSUNG
+• Transaksi hari ini dengan ikon apl, produk, negara dan kedai
+• Jumlah berjalan berbanding semalam dan jalur untuk 7 hari lepas
+• Mana-mana julat tarikh sehingga 92 hari, dengan pratetap seperti 7 hari lepas, bulan ini atau bulan lepas
+• Tapis langganan baharu, pembaharuan, percubaan, pertukaran, bayaran balik dan pembatalan
+
+HASIL DAN PEMBAYARAN
+• Hasil dan terimaan, dengan pilihan selepas yuran App Store dan Google Play
+• Kadar yuran anda sendiri dan lebih 100 mata wang paparan
+• Tarikh pembayaran akan datang pada kalendar fiskal Apple dan jadual Google Play
+
+CARTA
+• MRR, ARR, hasil, langganan, percubaan, pengguna aktif dan churn
+• Pilih mana-mana julat tarikh dan bandingkan kedai, apl dan negara
+• Apl dan negara teratas untuk hari ini atau bulan semasa
+
+WIDGET DAN PRIVASI
+• Widget skrin utama untuk melihat jualan sekilas pandang
+• Kata laluan anda terus ke RevenueCat; OpenRC tidak pernah menyimpannya
+• Data RevenueCat anda pergi terus dari apl ke RevenueCat, bukan melalui pelayan OpenRC
+• Analitik ranap dan penggunaan tanpa nama yang pilihan, yang boleh anda matikan dalam Tetapan
+
+OpenRC percuma dan sumber terbuka (MIT): https://github.com/stackwares/openrc-core
+
+OpenRC ialah apl bebas yang dibuat oleh Stackwares. Ia tidak bergabung dengan, ditaja oleh atau disokong oleh RevenueCat, Inc. "RevenueCat" ialah tanda dagangan RevenueCat, Inc.

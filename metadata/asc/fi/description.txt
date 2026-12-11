@@ -1,0 +1,29 @@
+OpenRC on epävirallinen, avoimen lähdekoodin hallintapaneeli RevenueCatille. Se on tehty sovelluskehittäjille, jotka haluavat tilaus- ja sovelluksensisäisten ostojen lukunsa puhelimeensa, eivät vain työpöydälle.
+
+Kirjaudu sisään RevenueCat-tililläsi. OpenRC lataa tietosi laitteellesi ja vastaa kysymykseen, jota kysyt koko päivän: miten myynti sujuu?
+
+REAALIAIKAINEN MYYNTI
+• Päivän tapahtumat sovelluskuvakkeineen, tuotteineen, maineen ja kauppoineen
+• Juokseva kokonaissumma eiliseen verrattuna ja palkki viimeisiltä 7 päiviltä
+• Mikä tahansa enintään 92 päivän aikaväli, valmiilla valinnoilla kuten viimeiset 7 päivää, tämä kuukausi tai viime kuukausi
+• Suodata uusia tilauksia, uusintoja, kokeiluja, muuntumisia, hyvityksiä ja peruutuksia
+
+LIIKEVAIHTO JA MAKSUT
+• Liikevaihto ja nettotulot, halutessasi App Storen ja Google Playn maksujen jälkeen
+• Omat maksuprosenttisi ja yli 100 näyttövaluuttaa
+• Tulevat maksupäivät Applen tilikalenterin ja Google Playn aikataulun mukaan
+
+KAAVIOT
+• MRR, ARR, liikevaihto, tilaukset, kokeilut, aktiiviset käyttäjät ja poistuma
+• Valitse mikä tahansa aikaväli ja vertaa kauppoja, sovelluksia ja maita
+• Parhaat sovellukset ja maat päivältä tai kuukauden alusta tähän asti
+
+WIDGETIT JA TIETOSUOJA
+• Kotinäytön widgetit myynnin nopeaan seurantaan
+• Salasanasi menee suoraan RevenueCatille; OpenRC ei koskaan tallenna sitä
+• RevenueCat-tietosi kulkevat sovelluksesta suoraan RevenueCatille, eivät OpenRC-palvelimen kautta
+• Valinnainen anonyymi kaatumis- ja käyttöanalytiikka, jonka voit poistaa käytöstä Asetuksissa
+
+OpenRC on ilmainen ja avoimen lähdekoodin (MIT): https://github.com/stackwares/openrc-core
+
+OpenRC on Stackwaresin tekemä riippumaton sovellus. Se ei ole sidoksissa RevenueCat, Inc.:iin, eikä RevenueCat, Inc. ole sponsoroinut tai hyväksynyt sitä. ”RevenueCat” on RevenueCat, Inc.:n tavaramerkki.

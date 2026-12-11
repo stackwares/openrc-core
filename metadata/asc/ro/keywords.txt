@@ -1,0 +1,1 @@
+venituri,abonamente,mrr,arr,vânzări,panou,plăți,churn,perioade de probă,dezvoltator,aplicații

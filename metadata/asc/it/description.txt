@@ -1,0 +1,29 @@
+OpenRC è una dashboard open source non ufficiale per RevenueCat, pensata per gli sviluppatori di app che vogliono i numeri di abbonamenti e acquisti in-app sul telefono, non solo alla scrivania.
+
+Accedi con il tuo account RevenueCat. OpenRC carica i dati sul tuo dispositivo e risponde alla domanda che ti fai tutto il giorno: come stanno andando le vendite?
+
+VENDITE IN TEMPO REALE
+• Le transazioni di oggi con icone delle app, prodotti, paesi e store
+• Un totale progressivo rispetto a ieri e una striscia degli ultimi 7 giorni
+• Qualsiasi periodo fino a 92 giorni, con preset come ultimi 7 giorni, questo mese o mese scorso
+• Filtra nuovi abbonamenti, rinnovi, prove, conversioni, rimborsi e annullamenti
+
+RICAVI E ACCREDITI
+• Ricavi e incassi, anche al netto delle commissioni di App Store e Google Play
+• Le tue aliquote di commissione e oltre 100 valute di visualizzazione
+• Le prossime date di accredito secondo il calendario fiscale di Apple e quello di Google Play
+
+GRAFICI
+• MRR, ARR, ricavi, abbonamenti, prove, utenti attivi e abbandono
+• Scegli qualsiasi periodo e confronta store, app e paesi
+• Le app e i paesi principali del giorno o del mese in corso
+
+WIDGET E PRIVACY
+• Widget per la schermata Home per le vendite a colpo d’occhio
+• La tua password va direttamente a RevenueCat; OpenRC non la salva mai
+• I tuoi dati RevenueCat vanno dall’app direttamente a RevenueCat, senza passare da un server OpenRC
+• Analisi anonime facoltative di arresti anomali e utilizzo, che puoi disattivare in Impostazioni
+
+OpenRC è gratuita e open source (MIT): https://github.com/stackwares/openrc-core
+
+OpenRC è un’app indipendente creata da Stackwares. Non è affiliata a RevenueCat, Inc., né sponsorizzata o approvata da essa. “RevenueCat” è un marchio di RevenueCat, Inc.

@@ -1,0 +1,1 @@
+omzet,abonnementen,mrr,arr,in-app,verkopen,dashboard,uitbetalingen,churn,trial,indie,developer
