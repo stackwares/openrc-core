@@ -21,7 +21,6 @@ OpenRC 是非官方的開源 RevenueCat 儀表板，專為想在 Mac 上隨時�
 隱私
 • 你的密碼會直接傳送至 RevenueCat，OpenRC 絕不儲存
 • 你的 RevenueCat 資料會從 App 直接傳送至 RevenueCat，不經過 OpenRC 伺服器
-• 可選用匿名當機與使用情況分析，並可隨時在「設定」中關閉
 
 OpenRC 免費且開源（MIT）：https://github.com/stackwares/openrc-core
 

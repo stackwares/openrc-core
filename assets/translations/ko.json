@@ -597,6 +597,7 @@
     "noCategoryTransactions": "불러온 기간에 이 분류의 거래가 없습니다.",
     "nextPayouts": "다음 정산",
     "estimatedAfterFees": "Apple 수수료 {apple}, Google 수수료 {google}를 뺀 예상 금액",
+    "estimatedAfterFee": "{store} 수수료 {pct}를 뺀 예상 금액",
     "pays": "{date} 지급",
     "paysAbout": "{date}경 지급",
     "scheduleUnavailable": "일정을 확인할 수 없음",
@@ -645,6 +646,7 @@
     "payouts": {
       "title": "정산 내역",
       "lastPaid": "마지막 지급: Apple {apple}, Google {google}",
+      "lastPaidOne": "마지막 지급: {store} {date}",
       "paidInLast12Months": "최근 12개월 지급액",
       "countSince": {
         "other": "{month} 이후 정산 {}건"
@@ -979,6 +981,8 @@
     "shareUsageHint": "충돌 보고서와 사용한 화면 정보입니다. 계정, 앱, 매출은 절대 보내지 않습니다.",
     "help": "도움말",
     "watchIntroduction": "소개 영상 보기",
+    "getSupport": "지원 받기",
+    "privacyPolicy": "개인정보 처리방침",
     "account": "계정",
     "distinctId": "고유 ID",
     "notAvailable": "사용할 수 없음",

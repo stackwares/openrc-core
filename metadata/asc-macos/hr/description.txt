@@ -21,7 +21,6 @@ GRAFIKONI
 PRIVATNOST
 • Vaša lozinka ide izravno RevenueCatu; OpenRC je nikad ne sprema
 • Vaši RevenueCat podaci idu iz aplikacije izravno RevenueCatu, ne preko OpenRC poslužitelja
-• Neobvezna anonimna analitika rušenja i korištenja, koju možete isključiti u Postavkama
 
 OpenRC je besplatan i otvorenog koda (MIT): https://github.com/stackwares/openrc-core
 

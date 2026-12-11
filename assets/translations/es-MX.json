@@ -604,6 +604,7 @@
     "noCategoryTransactions": "No hay transacciones en esta categoría en el periodo cargado.",
     "nextPayouts": "Próximos pagos",
     "estimatedAfterFees": "Estimado tras las comisiones de {apple} (Apple) y {google} (Google)",
+    "estimatedAfterFee": "Estimado tras una comisión de {pct} ({store})",
     "pays": "Se paga el {date}",
     "paysAbout": "Se paga aproximadamente el {date}",
     "scheduleUnavailable": "Calendario no disponible",
@@ -648,6 +649,7 @@
     "payouts": {
       "title": "Historial de pagos",
       "lastPaid": "Último pago: Apple el {apple}, Google el {google}",
+      "lastPaidOne": "Último pago: {store} el {date}",
       "paidInLast12Months": "Pagado en los últimos 12 meses",
       "countSince": {
         "one": "{} pago desde {month}",
@@ -843,6 +845,8 @@
     "shareUsage": "Compartir uso anónimo",
     "shareUsageHint": "Informes de errores y pantallas que usas. Nunca tu cuenta, tus apps ni tus ingresos.",
     "watchIntroduction": "Ver la introducción",
+    "getSupport": "Obtener soporte",
+    "privacyPolicy": "Política de privacidad",
     "account": "Cuenta",
     "distinctId": "ID único",
     "notAvailable": "No disponible",

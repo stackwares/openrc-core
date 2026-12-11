@@ -21,7 +21,6 @@ DIAGRAMME
 DATENSCHUTZ
 • Dein Passwort geht direkt an RevenueCat; OpenRC speichert es nie
 • Deine RevenueCat-Daten gehen direkt von der App an RevenueCat, nicht über einen OpenRC-Server
-• Optionale anonyme Absturz- und Nutzungsanalyse, die du in den Einstellungen ausschalten kannst
 
 OpenRC ist kostenlos und Open Source (MIT): https://github.com/stackwares/openrc-core
 

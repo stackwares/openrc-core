@@ -604,6 +604,7 @@
     "noCategoryTransactions": "In dieser Kategorie gibt es im geladenen Zeitraum keine Transaktionen.",
     "nextPayouts": "Nächste Auszahlungen",
     "estimatedAfterFees": "Geschätzt nach Store-Gebühren von {apple} (Apple) und {google} (Google)",
+    "estimatedAfterFee": "Geschätzt nach einer Store-Gebühr von {pct} ({store})",
     "pays": "Auszahlung am {date}",
     "paysAbout": "Auszahlung etwa am {date}",
     "scheduleUnavailable": "Zeitplan nicht verfügbar",
@@ -648,6 +649,7 @@
     "payouts": {
       "title": "Auszahlungsverlauf",
       "lastPaid": "Zuletzt ausgezahlt: Apple am {apple}, Google am {google}",
+      "lastPaidOne": "Zuletzt ausgezahlt: {store} am {date}",
       "paidInLast12Months": "In den letzten 12 Monaten ausgezahlt",
       "countSince": {
         "one": "{} Auszahlung seit {month}",
@@ -843,6 +845,8 @@
     "shareUsage": "Anonyme Nutzungsdaten teilen",
     "shareUsageHint": "Absturzberichte und genutzte Bildschirme. Niemals dein Konto, deine Apps oder dein Umsatz.",
     "watchIntroduction": "Einführung ansehen",
+    "getSupport": "Support erhalten",
+    "privacyPolicy": "Datenschutzerklärung",
     "account": "Konto",
     "distinctId": "Distinct-ID",
     "notAvailable": "Nicht verfügbar",

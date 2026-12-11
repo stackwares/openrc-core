@@ -609,6 +609,7 @@
     "noCategoryTransactions": "Δεν υπάρχουν συναλλαγές σε αυτή την κατηγορία για το φορτωμένο διάστημα.",
     "nextPayouts": "Επόμενες πληρωμές",
     "estimatedAfterFees": "Εκτίμηση μετά τις προμήθειες καταστήματος {apple} (Apple) και {google} (Google)",
+    "estimatedAfterFee": "Εκτίμηση μετά την προμήθεια καταστήματος {pct} ({store})",
     "pays": "Πληρωμή {date}",
     "paysAbout": "Πληρωμή περίπου {date}",
     "scheduleUnavailable": "Το πρόγραμμα δεν είναι διαθέσιμο",
@@ -661,6 +662,7 @@
     "payouts": {
       "title": "Ιστορικό πληρωμών",
       "lastPaid": "Τελευταία πληρωμή: Apple {apple}, Google {google}",
+      "lastPaidOne": "Τελευταία πληρωμή: {store} {date}",
       "paidInLast12Months": "Πληρωμές των τελευταίων 12 μηνών",
       "countSince": {
         "one": "{} πληρωμή από {month}",
@@ -1018,6 +1020,8 @@
     "shareUsageHint": "Αναφορές σφαλμάτων και ποιες οθόνες χρησιμοποιούνται. Ποτέ ο λογαριασμός, οι εφαρμογές ή τα έσοδά σας.",
     "help": "Βοήθεια",
     "watchIntroduction": "Δείτε την εισαγωγή",
+    "getSupport": "Λήψη υποστήριξης",
+    "privacyPolicy": "Πολιτική απορρήτου",
     "account": "Λογαριασμός",
     "distinctId": "Μοναδικό αναγνωριστικό",
     "notAvailable": "Μη διαθέσιμο",

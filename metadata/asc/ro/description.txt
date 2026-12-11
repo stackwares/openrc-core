@@ -22,7 +22,6 @@ WIDGETURI ȘI CONFIDENȚIALITATE
 • Widgeturi pentru ecranul de pornire, pentru vânzări dintr-o privire
 • Parola ta merge direct la RevenueCat; OpenRC nu o stochează niciodată
 • Datele tale RevenueCat merg din aplicație direct la RevenueCat, nu printr-un server OpenRC
-• Statistici anonime opționale despre erori și utilizare, pe care le poți dezactiva din Setări
 
 OpenRC este gratuit și open-source (MIT): https://github.com/stackwares/openrc-core
 

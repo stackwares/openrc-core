@@ -15,6 +15,7 @@ import 'package:openrc/models/rc_transaction.dart';
 import 'package:openrc/services/auto_app_icons_store.dart';
 import 'package:openrc/services/rc_account_projects_provider.dart';
 import 'package:openrc/theme/app_tokens.dart';
+import 'package:openrc/core/theme/store_brand_icon_colors.dart';
 
 const double _chipHeight = 36;
 const double _chipPadding = 12;
@@ -40,7 +41,7 @@ String _platformName(TransactionPlatformFilter p) =>
 
 IconData _platformIcon(TransactionPlatformFilter p) => switch (p) {
   TransactionPlatformFilter.apple => Icons.apple,
-  TransactionPlatformFilter.google => Icons.android,
+  TransactionPlatformFilter.google => googleStoreIcon,
   TransactionPlatformFilter.web => Icons.language_rounded,
 };
 

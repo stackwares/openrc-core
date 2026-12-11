@@ -22,6 +22,7 @@ import 'package:openrc/widgets/section_header.dart';
 import 'package:openrc/widgets/split_bar.dart';
 import 'package:openrc/services/telemetry.dart';
 import 'package:skeletonizer/skeletonizer.dart';
+import 'package:openrc/core/theme/store_brand_icon_colors.dart';
 
 enum _StoreFilter { all, apple, google }
 
@@ -263,7 +264,7 @@ Color _storeColor(BuildContext context, PayoutStore store) => switch (store) {
 
 IconData _storeIcon(PayoutStore store) => switch (store) {
   PayoutStore.apple => Icons.apple,
-  PayoutStore.google => Icons.android,
+  PayoutStore.google => googleStoreIcon,
 };
 
 /// The year's total, how many payouts made it, and each store's part.

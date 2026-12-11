@@ -609,6 +609,7 @@
     "noCategoryTransactions": "No hi ha transaccions en aquesta categoria a la finestra carregada.",
     "nextPayouts": "Propers pagaments",
     "estimatedAfterFees": "Estimat després de les comissions de la botiga d’{apple} (Apple) i {google} (Google)",
+    "estimatedAfterFee": "Estimat després d’una comissió de la botiga del {pct} ({store})",
     "pays": "Es paga el {date}",
     "paysAbout": "Es paga cap al {date}",
     "scheduleUnavailable": "Calendari no disponible",
@@ -661,6 +662,7 @@
     "payouts": {
       "title": "Historial de pagaments",
       "lastPaid": "Últim pagament: Apple {apple}, Google {google}",
+      "lastPaidOne": "Últim pagament: {store} {date}",
       "paidInLast12Months": "Pagat en els últims 12 mesos",
       "countSince": {
         "one": "{} pagament des de {month}",
@@ -1018,6 +1020,8 @@
     "shareUsageHint": "Informes d’errors i quines pantalles es fan servir. Mai el teu compte, apps ni ingressos.",
     "help": "Ajuda",
     "watchIntroduction": "Mira la presentació",
+    "getSupport": "Obtén assistència",
+    "privacyPolicy": "Política de privadesa",
     "account": "Compte",
     "distinctId": "ID distintiu",
     "notAvailable": "No disponible",

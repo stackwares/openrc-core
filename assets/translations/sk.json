@@ -281,6 +281,7 @@
     "noCategoryTransactions": "V načítanom období nie sú v tejto kategórii žiadne transakcie.",
     "nextPayouts": "Ďalšie výplaty",
     "estimatedAfterFees": "Odhad po poplatkoch obchodov {apple} (Apple) a {google} (Google)",
+    "estimatedAfterFee": "Odhad po poplatku obchodu vo výške {pct} ({store})",
     "pays": "Výplata {date}",
     "paysAbout": "Výplata približne {date}",
     "scheduleUnavailable": "Harmonogram nie je k dispozícii",
@@ -341,6 +342,7 @@
     "payouts": {
       "title": "História výplat",
       "lastPaid": "Naposledy vyplatené: Apple {apple}, Google {google}",
+      "lastPaidOne": "Naposledy vyplatené: {store} {date}",
       "paidInLast12Months": "Vyplatené za posledných 12 mesiacov",
       "countSince": {
         "one": "{} výplata od {month}",
@@ -744,6 +746,8 @@
     "shareUsageHint": "Správy o pádoch a informácie o používaných obrazovkách. Nikdy váš účet, aplikácie ani tržby.",
     "help": "Pomocník",
     "watchIntroduction": "Prehrať úvod",
+    "getSupport": "Získať podporu",
+    "privacyPolicy": "Zásady ochrany osobných údajov",
     "account": "Účet",
     "distinctId": "Jedinečné ID",
     "notAvailable": "Nie je k dispozícii",

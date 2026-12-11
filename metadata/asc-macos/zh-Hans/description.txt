@@ -21,7 +21,6 @@ OpenRC 是一款非官方的开源 RevenueCat 仪表盘，专为应用开发者�
 隐私
 • 你的密码直接发送给 RevenueCat，OpenRC 绝不存储
 • 你的 RevenueCat 数据从应用直接发送到 RevenueCat，不经过 OpenRC 服务器
-• 可选的匿名崩溃和使用情况分析，可在“设置”中关闭
 
 OpenRC 免费且开源（MIT）：https://github.com/stackwares/openrc-core
 

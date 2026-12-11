@@ -21,7 +21,6 @@ GRÀFICS
 PRIVADESA
 • La contrasenya va directament a RevenueCat; OpenRC no la desa mai
 • Les teves dades de RevenueCat van de l’app directament a RevenueCat, sense passar per cap servidor d’OpenRC
-• Analítiques anònimes opcionals d’errors i d’ús, que pots desactivar a Configuració
 
 OpenRC és gratuïta i de codi obert (MIT): https://github.com/stackwares/openrc-core
 

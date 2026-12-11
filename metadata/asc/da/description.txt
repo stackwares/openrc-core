@@ -22,7 +22,6 @@ WIDGETS OG ANONYMITET
 • Hjemmeskærmswidgets, så du kan se salget på et øjeblik
 • Din adgangskode går direkte til RevenueCat, og OpenRC gemmer den aldrig
 • Dine RevenueCat-data går fra appen direkte til RevenueCat, ikke gennem en OpenRC-server
-• Valgfri anonym analyse af nedbrud og brug, som du kan slå fra i Indstillinger
 
 OpenRC er gratis og open source (MIT): https://github.com/stackwares/openrc-core
 

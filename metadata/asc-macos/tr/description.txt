@@ -21,7 +21,6 @@ GRAFİKLER
 GİZLİLİK
 • Parolanız doğrudan RevenueCat'e gider; OpenRC onu asla saklamaz
 • RevenueCat verileriniz uygulamadan doğrudan RevenueCat'e gider, bir OpenRC sunucusundan geçmez
-• İsteğe bağlı anonim çökme ve kullanım analitiği; Ayarlar'dan kapatabilirsiniz
 
 OpenRC ücretsiz ve açık kaynaklıdır (MIT): https://github.com/stackwares/openrc-core
 

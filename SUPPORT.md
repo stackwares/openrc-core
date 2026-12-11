@@ -1,7 +1,7 @@
 # OpenRC — Support knowledge
 
 > Reference for customer support agents. Answer from this file first; read the code only if it
-> doesn't cover the question. Last verified: version 1.0.5+14, commit 886a87d, 2026-12-11.
+> doesn't cover the question. Last verified: version 1.0.5+17, commit PENDING, 2026-12-11.
 
 ## At a glance
 - **What it is:** a free, open-source (MIT) dashboard for a developer's own
@@ -10,7 +10,7 @@
   **not affiliated with RevenueCat, Inc.** (and not the Linux init system of the same name).
 - **Platforms:** iPhone, iPad, Android, Mac, and the web at
   [openrc-app.pages.dev](https://openrc-app.pages.dev). Source:
-  [github.com/stackwares/openrc-flutter](https://github.com/stackwares/openrc-flutter).
+  [github.com/stackwares/openrc-core](https://github.com/stackwares/openrc-core).
   Store availability is UNVERIFIED: the README lists the App Store, Google Play and Mac App Store as
   "coming soon", while a Google Play listing text exists in the repo.
 - **Identifiers:** bundle ID and Android package `com.openrc.app` (iOS widgets
@@ -181,7 +181,12 @@ devices, turn on `Allow Ask` first. Change or remove the key in `Settings → As
 (`Remove key`).
 
 ### Turn off anonymous usage stats
-`Settings → Privacy → Share anonymous usage` (shown only in builds that include analytics).
+Web app only: `Settings → Privacy → Share anonymous usage`. The iPhone, iPad, Mac and Android apps
+send no analytics, so they have no such switch.
+
+### Open the privacy policy or get support
+`Settings → Help → Privacy policy` (opens PRIVACY.md) and `Settings → Help → Get support` (opens
+GitHub issues).
 
 ### Find the app version
 Bottom of Settings: `Version x.y.z (build)`.
@@ -241,19 +246,19 @@ Bottom of Settings: `Version x.y.z (build)`.
   user can also delete them in RevenueCat.
 
 ### Privacy and analytics
-- **Usage stats (official builds):** anonymous crash reports, screen names and app events go to
-  PostHog. **On by default**; turn off at `Settings → Privacy → Share anonymous usage`. No email,
-  RevenueCat account, app names, product names, prices or revenue are sent, and users are never
-  identified. Builds from source send nothing unless the builder adds their own PostHog key.
-- **Session replay:** on in the native apps (not web), with every piece of text, every image and all
-  charts masked before recording, so replays show layout and navigation only. It follows the same
-  `Share anonymous usage` switch.
+- **iPhone, iPad, Mac and Android:** no analytics, crash reports or session replays. The shared
+  analytics package never starts PostHog on these platforms (since 1.0.5+17 Settings no longer shows
+  a sharing switch there).
+- **Web app (official builds):** anonymous crash and error reports only go to PostHog. On by default;
+  turn off at `Settings → Privacy → Share anonymous usage`. No email, RevenueCat account, app names,
+  product names, prices or revenue are sent, and users are never identified. Builds from source send
+  nothing unless the builder adds their own PostHog key.
 - **Ask:** the question and the RevenueCat data it needs (subscriber IDs redacted) go to the chosen
   AI provider, never the RevenueCat session. On web it passes through the same stateless relay.
 - **Other network requests (code-confirmed):** exchange rates come from a free public currency
   data source; app icons are looked up from the public App Store / Google Play listings by bundle ID
   (on web via the relay).
-- Privacy policy: [PRIVACY.md](https://github.com/stackwares/openrc-flutter/blob/main/PRIVACY.md);
+- Privacy policy: [PRIVACY.md](https://github.com/stackwares/openrc-core/blob/main/PRIVACY.md);
   privacy contact dev@stackwares.com.
 
 ## Troubleshooting
@@ -305,6 +310,11 @@ Bottom of Settings: `Version x.y.z (build)`.
 ## Recent changes
 The CHANGELOG has a single `[Unreleased]` section and no dated version entries; versions below come
 from commit messages.
+- 1.0.5+17 (App Store and Mac App Store submission): on iPhone, iPad and Mac, Google sales use a
+  plain storefront icon instead of the Android robot; a store with no sales in view gets no row in
+  Next payouts or the store breakdown; `Settings → Help` has `Get support` and `Privacy policy`; the
+  Mac Help menu links now open the right GitHub repository; no `Share anonymous usage` switch on
+  iPhone, iPad, Mac or Android (nothing is sent there).
 - 1.0.5+14 (Google Play production and web 2026-12-11; App Store and Mac App Store submission pending):
   25 more languages (36 in all); `Show sandbox data` switch in Settings. The App Store and Mac App Store listings are not offered in mainland
   China (the Ask AI feature would need a local license there).
@@ -320,7 +330,7 @@ from commit messages.
   project webhooks; first-run setup before sign-in.
 
 ## Policies and escalation
-- Privacy policy: [PRIVACY.md](https://github.com/stackwares/openrc-flutter/blob/main/PRIVACY.md).
+- Privacy policy: [PRIVACY.md](https://github.com/stackwares/openrc-core/blob/main/PRIVACY.md).
   No terms of service document exists in the repo (UNVERIFIED whether one is published elsewhere).
 - Bugs and feature requests: GitHub issues on the repository (Mac: `Help → Report an Issue`).
 - Security vulnerabilities: report privately via GitHub's Security → Report a vulnerability, never

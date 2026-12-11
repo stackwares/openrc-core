@@ -597,6 +597,7 @@
     "noCategoryTransactions": "ไม่มีธุรกรรมในหมวดนี้ในช่วงที่โหลดไว้",
     "nextPayouts": "การจ่ายเงินครั้งถัดไป",
     "estimatedAfterFees": "ประมาณการหลังหักค่าธรรมเนียมสโตร์ {apple} (Apple) และ {google} (Google)",
+    "estimatedAfterFee": "ประมาณการหลังหักค่าธรรมเนียมสโตร์ {pct} ({store})",
     "pays": "จ่าย {date}",
     "paysAbout": "จ่ายประมาณ {date}",
     "scheduleUnavailable": "ไม่มีกำหนดการ",
@@ -645,6 +646,7 @@
     "payouts": {
       "title": "ประวัติการจ่ายเงิน",
       "lastPaid": "จ่ายล่าสุด: Apple {apple}, Google {google}",
+      "lastPaidOne": "จ่ายล่าสุด: {store} {date}",
       "paidInLast12Months": "จ่ายแล้วใน 12 เดือนที่ผ่านมา",
       "countSince": {
         "other": "จ่ายแล้ว {} ครั้งตั้งแต่ {month}"
@@ -979,6 +981,8 @@
     "shareUsageHint": "รายงานข้อขัดข้องและหน้าจอที่ใช้ ไม่รวมบัญชี แอป หรือรายได้ของคุณเด็ดขาด",
     "help": "ความช่วยเหลือ",
     "watchIntroduction": "ดูวิดีโอแนะนำ",
+    "getSupport": "รับการสนับสนุน",
+    "privacyPolicy": "นโยบายความเป็นส่วนตัว",
     "account": "บัญชี",
     "distinctId": "Distinct ID",
     "notAvailable": "ไม่มีข้อมูล",

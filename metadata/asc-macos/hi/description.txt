@@ -21,7 +21,6 @@ OpenRC, RevenueCat के लिए एक अनौपचारिक, ओप�
 गोपनीयता
 • आपका पासवर्ड सीधे RevenueCat को जाता है; OpenRC उसे कभी सहेजता नहीं
 • आपका RevenueCat डेटा ऐप से सीधे RevenueCat को जाता है, किसी OpenRC सर्वर से होकर नहीं
-• वैकल्पिक गुमनाम क्रैश और उपयोग विश्लेषण, जिसे आप सेटिंग्स में बंद कर सकते हैं
 
 OpenRC मुफ़्त और ओपन सोर्स (MIT) है: https://github.com/stackwares/openrc-core
 

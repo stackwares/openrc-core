@@ -18,6 +18,7 @@ import 'package:openrc/widgets/grouped_list.dart';
 import 'package:openrc/widgets/pressable_scale.dart';
 import 'package:openrc/widgets/search_field_decoration.dart';
 import 'package:openrc/widgets/section_header.dart';
+import 'package:openrc/core/theme/store_brand_icon_colors.dart';
 
 typedef TransactionsFilterSheetOnApply =
     void Function(
@@ -384,7 +385,7 @@ class _TransactionsAppFilterModalState
       (
         filter: TransactionPlatformFilter.google,
         label: transactionPlatformFilterLabel(TransactionPlatformFilter.google),
-        icon: Icons.android,
+        icon: googleStoreIcon,
         color: colors.google,
       ),
       (

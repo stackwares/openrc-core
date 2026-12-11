@@ -621,6 +621,7 @@
     "noCategoryTransactions": "Nema transakcija u ovoj kategoriji za učitano razdoblje.",
     "nextPayouts": "Sljedeće isplate",
     "estimatedAfterFees": "Procjena nakon naknada trgovina od {apple} (Apple) i {google} (Google)",
+    "estimatedAfterFee": "Procjena nakon naknade trgovine od {pct} ({store})",
     "pays": "Isplata {date}",
     "paysAbout": "Isplata oko {date}",
     "scheduleUnavailable": "Raspored nije dostupan",
@@ -677,6 +678,7 @@
     "payouts": {
       "title": "Povijest isplata",
       "lastPaid": "Zadnja isplata: Apple {apple}, Google {google}",
+      "lastPaidOne": "Zadnja isplata: {store} {date}",
       "paidInLast12Months": "Isplaćeno u zadnjih 12 mjeseci",
       "countSince": {
         "one": "{} isplata od {month}",
@@ -1057,6 +1059,8 @@
     "shareUsageHint": "Izvješća o rušenju i koji se zasloni koriste. Nikad vaš račun, aplikacije ni prihod.",
     "help": "Pomoć",
     "watchIntroduction": "Pogledaj uvod",
+    "getSupport": "Zatraži podršku",
+    "privacyPolicy": "Pravila privatnosti",
     "account": "Račun",
     "distinctId": "Jedinstveni ID",
     "notAvailable": "Nije dostupno",

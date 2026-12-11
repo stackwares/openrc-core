@@ -21,7 +21,6 @@ OpenRC היא לוח בקרה לא רשמי ופתוח-קוד עבור RevenueCa
 פרטיות
 • הסיסמה שלכם עוברת ישירות ל-RevenueCat; OpenRC לא שומרת אותה אף פעם
 • הנתונים שלכם מ-RevenueCat עוברים מהאפליקציה ישירות ל-RevenueCat, לא דרך שרת של OpenRC
-• ניתוח אנונימי אופציונלי של קריסות ושימוש, שאפשר לכבות בהגדרות
 
 OpenRC חינמית ופתוחת קוד (MIT): https://github.com/stackwares/openrc-core
 

@@ -11,12 +11,25 @@ All notable changes to OpenRC are listed here. The format follows
 - Settings: a "Show sandbox data" switch (off by default) that shows test
   purchases from RevenueCat's sandbox and Test Store instead of live sales.
 
+- Settings → Help: "Get support" (GitHub issues) and "Privacy policy" links.
+
 - 25 more languages: Catalan, Croatian, Czech, Danish, Dutch, Finnish, French
   (Canada), Greek, Hebrew, Hungarian, Italian, Korean, Malay, Norwegian Bokmål,
   Polish, Portuguese (Portugal), Romanian, Slovak, Spanish (Mexico), Swedish,
   Thai, Traditional Chinese, Turkish, Ukrainian and Vietnamese.
 
 ### Changed
+
+- iPhone, iPad and Mac show Google sales with a plain storefront icon instead
+  of the Android robot.
+
+- Next payouts and the store breakdowns leave out a store with no sales in
+  view, so an App Store-only account no longer sees an empty Google row.
+
+- No "Share anonymous usage" switch on iPhone, iPad, Mac or Android: those
+  apps send no analytics, and the privacy policy now says so.
+
+- The Mac Help menu's GitHub links open the right repository.
 
 - Turning notifications on for a project no longer fails when that project
   has many named products. As many product names as fit are kept, and the

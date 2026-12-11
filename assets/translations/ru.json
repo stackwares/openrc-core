@@ -622,6 +622,7 @@
     "noCategoryTransactions": "В загруженном периоде нет транзакций в этой категории.",
     "nextPayouts": "Ближайшие выплаты",
     "estimatedAfterFees": "Оценка с учётом комиссий: {apple} (Apple) и {google} (Google)",
+    "estimatedAfterFee": "Оценка с учётом комиссии {pct} ({store})",
     "pays": "Выплата {date}",
     "paysAbout": "Выплата примерно {date}",
     "scheduleUnavailable": "Расписание недоступно",
@@ -672,6 +673,7 @@
     "payouts": {
       "title": "История выплат",
       "lastPaid": "Последние выплаты: Apple {apple}, Google {google}",
+      "lastPaidOne": "Последняя выплата: {store} {date}",
       "paidInLast12Months": "Выплачено за последние 12 месяцев",
       "countSince": {
         "one": "{} выплата за период: {month} — сегодня",
@@ -899,6 +901,8 @@
     "shareUsage": "Отправлять анонимную статистику",
     "shareUsageHint": "Отчёты о сбоях и используемые экраны. Ваш аккаунт, приложения и выручка никогда не передаются.",
     "watchIntroduction": "Посмотреть введение",
+    "getSupport": "Получить поддержку",
+    "privacyPolicy": "Политика конфиденциальности",
     "account": "Аккаунт",
     "distinctId": "Уникальный ID",
     "notAvailable": "Недоступно",

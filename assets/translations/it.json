@@ -609,6 +609,7 @@
     "noCategoryTransactions": "Nessuna transazione in questa categoria nel periodo caricato.",
     "nextPayouts": "Prossimi accrediti",
     "estimatedAfterFees": "Stima dopo le commissioni degli store di {apple} (Apple) e {google} (Google)",
+    "estimatedAfterFee": "Stima dopo una commissione dello store del {pct} ({store})",
     "pays": "Accredito il {date}",
     "paysAbout": "Accredito intorno al {date}",
     "scheduleUnavailable": "Calendario non disponibile",
@@ -661,6 +662,7 @@
     "payouts": {
       "title": "Cronologia accrediti",
       "lastPaid": "Ultimo accredito: Apple {apple}, Google {google}",
+      "lastPaidOne": "Ultimo accredito: {store} {date}",
       "paidInLast12Months": "Accreditato negli ultimi 12 mesi",
       "countSince": {
         "one": "{} accredito da {month}",
@@ -1018,6 +1020,8 @@
     "shareUsageHint": "Segnalazioni di arresti anomali e schermate usate. Mai il tuo account, le app o i ricavi.",
     "help": "Aiuto",
     "watchIntroduction": "Guarda l’introduzione",
+    "getSupport": "Ottieni supporto",
+    "privacyPolicy": "Informativa sulla privacy",
     "account": "Account",
     "distinctId": "ID distinto",
     "notAvailable": "Non disponibile",

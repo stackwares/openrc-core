@@ -22,7 +22,6 @@ WIDGETS I PRIVADESA
 • Widgets a la pantalla d’inici per veure les vendes d’un cop d’ull
 • La contrasenya va directament a RevenueCat; OpenRC no la desa mai
 • Les teves dades de RevenueCat van de l’app directament a RevenueCat, sense passar per cap servidor d’OpenRC
-• Analítiques anònimes opcionals d’errors i d’ús, que pots desactivar a Configuració
 
 OpenRC és gratuïta i de codi obert (MIT): https://github.com/stackwares/openrc-core
 

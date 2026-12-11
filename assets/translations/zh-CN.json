@@ -603,6 +603,7 @@
     "noCategoryTransactions": "已加载的时间范围内，此类别没有交易。",
     "nextPayouts": "下次到账",
     "estimatedAfterFees": "预计扣除 Apple（{apple}）和 Google（{google}）的手续费后",
+    "estimatedAfterFee": "预计扣除 {store} {pct} 的手续费后",
     "pays": "{date}到账",
     "paysAbout": "约 {date}到账",
     "scheduleUnavailable": "无法获取到账计划",
@@ -644,6 +645,7 @@
     "payouts": {
       "title": "到账记录",
       "lastPaid": "上次到账：Apple {apple}，Google {google}",
+      "lastPaidOne": "上次到账：{store} {date}",
       "paidInLast12Months": "近 12 个月到账",
       "countSince": {
         "other": "自 {month}以来共 {} 笔到账"
@@ -831,6 +833,8 @@
     "shareUsage": "分享匿名使用数据",
     "shareUsageHint": "崩溃报告以及使用过的页面。绝不包括你的账户、应用或收入。",
     "watchIntroduction": "查看介绍",
+    "getSupport": "获取支持",
+    "privacyPolicy": "隐私政策",
     "account": "账户",
     "distinctId": "Distinct ID",
     "notAvailable": "不可用",

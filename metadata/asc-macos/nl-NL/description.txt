@@ -21,7 +21,6 @@ GRAFIEKEN
 PRIVACY
 • Je wachtwoord gaat rechtstreeks naar RevenueCat; OpenRC bewaart het nooit
 • Je RevenueCat-gegevens gaan van de app rechtstreeks naar RevenueCat, niet via een OpenRC-server
-• Optionele anonieme crash- en gebruiksanalyses, die je kunt uitzetten in Instellingen
 
 OpenRC is gratis en open source (MIT): https://github.com/stackwares/openrc-core
 

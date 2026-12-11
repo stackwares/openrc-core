@@ -1,5 +1,13 @@
 import 'dart:math';
 
+import 'package:flutter/foundation.dart';
+
+/// True on iOS and macOS, where the demo leaves Google Play out.
+bool get _appleOnly =>
+    !kIsWeb &&
+    (defaultTargetPlatform == TargetPlatform.iOS ||
+        defaultTargetPlatform == TargetPlatform.macOS);
+
 /// Made-up RevenueCat data for demo builds (`--dart-define=OPENRC_DEMO=true`).
 ///
 /// A fictional studio with four apps and a healthy, growing business. It is
@@ -99,7 +107,12 @@ class DemoData {
     final price = _pick(rng, [for (final p in _prices) (p, p.weight)]);
     final country = _pick(rng, [for (final c in _countries) (c.$1, c.$2)]);
     final storeRoll = rng.nextDouble();
-    final store = storeRoll < 0.62
+    // On iPhone, iPad and Mac the demo studio sells through the App Store and
+    // the web only: store screenshots for Apple must not show another
+    // platform's store (App Review guideline 2.3.10).
+    final store = _appleOnly
+        ? (storeRoll < 0.94 ? 'App Store' : 'Stripe')
+        : storeRoll < 0.62
         ? 'App Store'
         : storeRoll < 0.96
         ? 'Play Store'

@@ -609,6 +609,7 @@
     "noCategoryTransactions": "Geen transacties in deze categorie voor het geladen venster.",
     "nextPayouts": "Volgende uitbetalingen",
     "estimatedAfterFees": "Geschat na winkelkosten van {apple} (Apple) en {google} (Google)",
+    "estimatedAfterFee": "Geschat na winkelkosten van {pct} ({store})",
     "pays": "Betaalt op {date}",
     "paysAbout": "Betaalt rond {date}",
     "scheduleUnavailable": "Schema niet beschikbaar",
@@ -661,6 +662,7 @@
     "payouts": {
       "title": "Uitbetalingsgeschiedenis",
       "lastPaid": "Laatst betaald: Apple {apple}, Google {google}",
+      "lastPaidOne": "Laatst betaald: {store} {date}",
       "paidInLast12Months": "Betaald in de afgelopen 12 maanden",
       "countSince": {
         "one": "{} uitbetaling sinds {month}",
@@ -1018,6 +1020,8 @@
     "shareUsageHint": "Crashrapporten en welke schermen worden gebruikt. Nooit je account, apps of omzet.",
     "help": "Help",
     "watchIntroduction": "Bekijk de introductie",
+    "getSupport": "Ondersteuning krijgen",
+    "privacyPolicy": "Privacybeleid",
     "account": "Account",
     "distinctId": "Distinct ID",
     "notAvailable": "Niet beschikbaar",

@@ -22,7 +22,6 @@ WIDGETIT JA TIETOSUOJA
 • Kotinäytön widgetit myynnin nopeaan seurantaan
 • Salasanasi menee suoraan RevenueCatille; OpenRC ei koskaan tallenna sitä
 • RevenueCat-tietosi kulkevat sovelluksesta suoraan RevenueCatille, eivät OpenRC-palvelimen kautta
-• Valinnainen anonyymi kaatumis- ja käyttöanalytiikka, jonka voit poistaa käytöstä Asetuksissa
 
 OpenRC on ilmainen ja avoimen lähdekoodin (MIT): https://github.com/stackwares/openrc-core
 

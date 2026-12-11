@@ -3,8 +3,10 @@ import 'package:flutter/foundation.dart';
 abstract class AppConstants {
   static const String appName = 'OpenRC';
 
-  static const String repoUrl = 'https://github.com/stackwares/openrc';
+  static const String repoUrl = 'https://github.com/stackwares/openrc-core';
   static const String newIssueUrl = '$repoUrl/issues/new/choose';
+  static const String supportUrl = '$repoUrl/issues';
+  static const String privacyPolicyUrl = '$repoUrl/blob/main/PRIVACY.md';
 
   /// The OpenRC relay (`relay/`). RevenueCat's API answers browsers only
   /// from its own dashboard, so the web app reaches it through this. Point

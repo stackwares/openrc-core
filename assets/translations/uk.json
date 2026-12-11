@@ -633,6 +633,7 @@
     "noCategoryTransactions": "У завантаженому періоді немає транзакцій цієї категорії.",
     "nextPayouts": "Найближчі виплати",
     "estimatedAfterFees": "Орієнтовно після комісій магазинів: {apple} (Apple) і {google} (Google)",
+    "estimatedAfterFee": "Орієнтовно після комісії магазину {pct} ({store})",
     "pays": "Виплата {date}",
     "paysAbout": "Виплата близько {date}",
     "scheduleUnavailable": "Графік недоступний",
@@ -693,6 +694,7 @@
     "payouts": {
       "title": "Історія виплат",
       "lastPaid": "Остання виплата: Apple {apple}, Google {google}",
+      "lastPaidOne": "Остання виплата: {store} {date}",
       "paidInLast12Months": "Виплачено за останні 12 місяців",
       "countSince": {
         "one": "{} виплата від {month}",
@@ -1096,6 +1098,8 @@
     "shareUsageHint": "Звіти про збої та інформація про використані екрани. Ніколи не ваш обліковий запис, застосунки чи дохід.",
     "help": "Довідка",
     "watchIntroduction": "Переглянути вступ",
+    "getSupport": "Отримати підтримку",
+    "privacyPolicy": "Політика конфіденційності",
     "account": "Обліковий запис",
     "distinctId": "Унікальний ID",
     "notAvailable": "Недоступно",

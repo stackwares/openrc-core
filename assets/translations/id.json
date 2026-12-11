@@ -603,6 +603,7 @@
     "noCategoryTransactions": "Tidak ada transaksi dalam kategori ini untuk rentang yang dimuat.",
     "nextPayouts": "Pencairan berikutnya",
     "estimatedAfterFees": "Perkiraan setelah biaya toko {apple} (Apple) dan {google} (Google)",
+    "estimatedAfterFee": "Perkiraan setelah biaya toko {pct} ({store})",
     "pays": "Dibayar {date}",
     "paysAbout": "Dibayar sekitar {date}",
     "scheduleUnavailable": "Jadwal tidak tersedia",
@@ -644,6 +645,7 @@
     "payouts": {
       "title": "Riwayat pencairan",
       "lastPaid": "Terakhir dibayar: Apple {apple}, Google {google}",
+      "lastPaidOne": "Terakhir dibayar: {store} {date}",
       "paidInLast12Months": "Dibayarkan dalam 12 bulan terakhir",
       "countSince": {
         "other": "{} pencairan sejak {month}"
@@ -831,6 +833,8 @@
     "shareUsage": "Bagikan penggunaan anonim",
     "shareUsageHint": "Laporan crash dan layar yang dipakai. Tidak pernah akun, aplikasi, atau pendapatan Anda.",
     "watchIntroduction": "Tonton pengantar",
+    "getSupport": "Dapatkan dukungan",
+    "privacyPolicy": "Kebijakan privasi",
     "account": "Akun",
     "distinctId": "ID unik",
     "notAvailable": "Tidak tersedia",

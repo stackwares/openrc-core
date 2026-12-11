@@ -21,7 +21,6 @@ CHARTS
 PRIVACY
 • Your password goes straight to RevenueCat; OpenRC never stores it
 • Your RevenueCat data goes from the app straight to RevenueCat, not through an OpenRC server
-• Optional anonymous crash and usage analytics, which you can turn off in Settings
 
 OpenRC is free and open source (MIT): https://github.com/stackwares/openrc-core
 

@@ -621,6 +621,7 @@
     "noCategoryTransactions": "אין עסקאות בקטגוריה הזו בחלון שנטען.",
     "nextPayouts": "התשלומים הבאים",
     "estimatedAfterFees": "משוער אחרי עמלות החנות של {apple} (Apple) ושל {google} (Google)",
+    "estimatedAfterFee": "משוער אחרי עמלת החנות של {pct} ({store})",
     "pays": "תשלום ב-{date}",
     "paysAbout": "תשלום בערך ב-{date}",
     "scheduleUnavailable": "לוח הזמנים אינו זמין",
@@ -677,6 +678,7 @@
     "payouts": {
       "title": "היסטוריית תשלומים",
       "lastPaid": "שולם לאחרונה: Apple {apple}, Google {google}",
+      "lastPaidOne": "שולם לאחרונה: {store} {date}",
       "paidInLast12Months": "שולם ב-12 החודשים האחרונים",
       "countSince": {
         "one": "תשלום אחד מאז {month}",
@@ -1057,6 +1059,8 @@
     "shareUsageHint": "דוחות קריסה ובאילו מסכים משתמשים. לעולם לא החשבון, האפליקציות או ההכנסות שלכם.",
     "help": "עזרה",
     "watchIntroduction": "צפו בהקדמה",
+    "getSupport": "קבלת תמיכה",
+    "privacyPolicy": "מדיניות פרטיות",
     "account": "חשבון",
     "distinctId": "מזהה ייחודי",
     "notAvailable": "לא זמין",

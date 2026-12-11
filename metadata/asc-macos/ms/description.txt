@@ -21,7 +21,6 @@ CARTA
 PRIVASI
 • Kata laluan anda terus ke RevenueCat; OpenRC tidak pernah menyimpannya
 • Data RevenueCat anda pergi terus dari apl ke RevenueCat, bukan melalui pelayan OpenRC
-• Analitik ranap dan penggunaan tanpa nama yang pilihan, yang boleh anda matikan dalam Tetapan
 
 OpenRC percuma dan sumber terbuka (MIT): https://github.com/stackwares/openrc-core
 

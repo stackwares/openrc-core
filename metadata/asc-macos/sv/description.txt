@@ -21,7 +21,6 @@ DIAGRAM
 INTEGRITET
 • Ditt lösenord går direkt till RevenueCat; OpenRC sparar det aldrig
 • Dina RevenueCat-data går från appen direkt till RevenueCat, inte via en OpenRC-server
-• Valfri anonym analys av krascher och användning, som du kan stänga av under Inställningar
 
 OpenRC är gratis och har öppen källkod (MIT): https://github.com/stackwares/openrc-core
 

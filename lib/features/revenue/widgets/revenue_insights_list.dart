@@ -15,6 +15,7 @@ import 'package:openrc/widgets/app_card.dart';
 import 'package:openrc/widgets/dual_currency_text.dart';
 import 'package:openrc/widgets/share_row.dart';
 import 'package:openrc/widgets/split_bar.dart';
+import 'package:openrc/core/theme/store_brand_icon_colors.dart';
 
 Future<void> _showRevenueInsightsSheet({
   required BuildContext context,
@@ -166,27 +167,36 @@ class RealtimeRevenueInsightsList extends ConsumerWidget {
       _InsightsSection(
         title: 'revenue.stores'.tr(),
         rows: [
-          enter(
-            ShareRow(
-              label: 'storeNames.appStore'.tr(),
-              pct: data.applePct,
-              amount: amount(data.appleRevenue),
-              barColor: colors.apple,
-              leading: _LeadingIconTile(icon: Icons.apple, color: colors.apple),
-            ),
-          ),
-          enter(
-            ShareRow(
-              label: 'storeNames.googlePlay'.tr(),
-              pct: data.googlePct,
-              amount: amount(data.googleRevenue),
-              barColor: colors.google,
-              leading: _LeadingIconTile(
-                icon: Icons.android,
-                color: colors.google,
+          if (data.appleRevenue.abs() > 1e-9 ||
+              data.googleRevenue.abs() <= 1e-9)
+            enter(
+              ShareRow(
+                label: 'storeNames.appStore'.tr(),
+                pct: data.applePct,
+                amount: amount(data.appleRevenue),
+                barColor: colors.apple,
+                leading: _LeadingIconTile(
+                  icon: Icons.apple,
+                  color: colors.apple,
+                ),
               ),
             ),
-          ),
+          // A store with no sales in this period gets no row, unless
+          // neither store has any.
+          if (data.googleRevenue.abs() > 1e-9 ||
+              data.appleRevenue.abs() <= 1e-9)
+            enter(
+              ShareRow(
+                label: 'storeNames.googlePlay'.tr(),
+                pct: data.googlePct,
+                amount: amount(data.googleRevenue),
+                barColor: colors.google,
+                leading: _LeadingIconTile(
+                  icon: googleStoreIcon,
+                  color: colors.google,
+                ),
+              ),
+            ),
           if (data.otherStoresRevenue.abs() > 1e-9)
             enter(
               ShareRow(
@@ -324,21 +334,23 @@ class RealtimeRevenueInsightsList extends ConsumerWidget {
       _InsightsSection(
         title: 'revenue.stores'.tr(),
         rows: [
-          row(
-            label: 'storeNames.appStore'.tr(),
-            count: data.apple,
-            barColor: colors.apple,
-            leading: _LeadingIconTile(icon: Icons.apple, color: colors.apple),
-          ),
-          row(
-            label: 'storeNames.googlePlay'.tr(),
-            count: data.google,
-            barColor: colors.google,
-            leading: _LeadingIconTile(
-              icon: Icons.android,
-              color: colors.google,
+          if (data.apple > 0 || data.google == 0)
+            row(
+              label: 'storeNames.appStore'.tr(),
+              count: data.apple,
+              barColor: colors.apple,
+              leading: _LeadingIconTile(icon: Icons.apple, color: colors.apple),
             ),
-          ),
+          if (data.google > 0 || data.apple == 0)
+            row(
+              label: 'storeNames.googlePlay'.tr(),
+              count: data.google,
+              barColor: colors.google,
+              leading: _LeadingIconTile(
+                icon: googleStoreIcon,
+                color: colors.google,
+              ),
+            ),
           if (data.otherStores > 0)
             row(
               label: 'revenue.webAndOtherStores'.tr(),
@@ -482,6 +494,10 @@ class _CollapsedBreakdownCard extends StatelessWidget {
     final apps = data.topApps.take(_previewCount).toList();
     final countries = data.topCountries.take(_previewCount).toList();
 
+    // No Google label when Google sold nothing here and Apple did.
+    final showGoogleShare =
+        data.googlePct.abs() >= 0.05 || data.applePct.abs() < 0.05;
+
     return AppCard(
       margin: margin,
       onTap: onTap,
@@ -552,23 +568,27 @@ class _CollapsedBreakdownCard extends StatelessWidget {
                     value: '${data.otherStoresPct.toStringAsFixed(1)}%',
                     labelStyle: labelStyle,
                     valueStyle: valueStyle,
-                    alignment: MainAxisAlignment.center,
+                    alignment: showGoogleShare
+                        ? MainAxisAlignment.center
+                        : MainAxisAlignment.end,
                   ),
                 ),
               ],
-              const SizedBox(width: 8),
-              Expanded(
-                child: _StoreShareLabel(
-                  icon: Icons.android,
-                  color: colors.google,
-                  name: 'storeNames.googlePlay'.tr(),
-                  value: '${data.googlePct.toStringAsFixed(1)}%',
-                  labelStyle: labelStyle,
-                  valueStyle: valueStyle,
-                  alignment: MainAxisAlignment.end,
-                  iconAfter: true,
+              if (showGoogleShare) ...[
+                const SizedBox(width: 8),
+                Expanded(
+                  child: _StoreShareLabel(
+                    icon: googleStoreIcon,
+                    color: colors.google,
+                    name: 'storeNames.googlePlay'.tr(),
+                    value: '${data.googlePct.toStringAsFixed(1)}%',
+                    labelStyle: labelStyle,
+                    valueStyle: valueStyle,
+                    alignment: MainAxisAlignment.end,
+                    iconAfter: true,
+                  ),
                 ),
-              ),
+              ],
             ],
           ),
           if (apps.isNotEmpty) ...[
@@ -740,7 +760,7 @@ class _CollapsedTrialsCard extends StatelessWidget {
                 ),
               if (data.google > 0)
                 store(
-                  Icons.android,
+                  googleStoreIcon,
                   colors.google,
                   'storeNames.googlePlay'.tr(),
                   data.google,

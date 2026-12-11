@@ -604,6 +604,7 @@
     "noCategoryTransactions": "Aucune transaction dans cette catégorie pour la période chargée.",
     "nextPayouts": "Prochains versements",
     "estimatedAfterFees": "Estimation après les frais : {apple} (Apple) et {google} (Google)",
+    "estimatedAfterFee": "Estimation après des frais de {pct} ({store})",
     "pays": "Versement le {date}",
     "paysAbout": "Versement vers le {date}",
     "scheduleUnavailable": "Calendrier indisponible",
@@ -648,6 +649,7 @@
     "payouts": {
       "title": "Historique des versements",
       "lastPaid": "Dernier versement : Apple le {apple}, Google le {google}",
+      "lastPaidOne": "Dernier versement : {store} le {date}",
       "paidInLast12Months": "Versé au cours des 12 derniers mois",
       "countSince": {
         "one": "{} versement depuis {month}",
@@ -843,6 +845,8 @@
     "shareUsage": "Partager l’utilisation anonyme",
     "shareUsageHint": "Rapports de plantage et écrans utilisés. Jamais votre compte, vos applications ni vos revenus.",
     "watchIntroduction": "Voir l’introduction",
+    "getSupport": "Obtenir de l’aide",
+    "privacyPolicy": "Politique de confidentialité",
     "account": "Compte",
     "distinctId": "ID distinct",
     "notAvailable": "Non disponible",

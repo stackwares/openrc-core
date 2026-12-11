@@ -633,6 +633,7 @@
     "noCategoryTransactions": "Brak transakcji w tej kategorii w wczytanym oknie.",
     "nextPayouts": "Następne wypłaty",
     "estimatedAfterFees": "Szacunek po opłatach sklepów: {apple} (Apple) i {google} (Google)",
+    "estimatedAfterFee": "Szacunek po opłacie sklepu w wysokości {pct} ({store})",
     "pays": "Wypłata {date}",
     "paysAbout": "Wypłata około {date}",
     "scheduleUnavailable": "Harmonogram niedostępny",
@@ -693,6 +694,7 @@
     "payouts": {
       "title": "Historia wypłat",
       "lastPaid": "Ostatnio wypłacono: Apple {apple}, Google {google}",
+      "lastPaidOne": "Ostatnio wypłacono: {store} {date}",
       "paidInLast12Months": "Wypłacono w ciągu ostatnich 12 miesięcy",
       "countSince": {
         "one": "{} wypłata od {month}",
@@ -1096,6 +1098,8 @@
     "shareUsageHint": "Raporty o awariach i informacje, z których ekranów korzystasz. Nigdy twoje konto, aplikacje ani przychody.",
     "help": "Pomoc",
     "watchIntroduction": "Obejrzyj wprowadzenie",
+    "getSupport": "Uzyskaj pomoc",
+    "privacyPolicy": "Polityka prywatności",
     "account": "Konto",
     "distinctId": "Distinct ID",
     "notAvailable": "Niedostępne",

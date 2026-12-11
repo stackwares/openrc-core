@@ -2,19 +2,20 @@ PURPOSE
 OpenRC is a free, open-source (MIT) dashboard for app developers who sell subscriptions through RevenueCat. It shows the developer's own sales, revenue, payouts and charts in a native app so they can check business numbers quickly. It is an independent app by Stackwares, not affiliated with RevenueCat, Inc.
 
 HOW TO REVIEW
-1. Launch the app and sign in on the first screen with the demo RevenueCat account in the Sign-In Information fields (email + password, no 2FA). Credentials go directly to RevenueCat's API; OpenRC has no account system of its own, so there is nothing to register or delete in-app (Settings > Sign out removes all local data).
+1. Launch the app. A short introduction (tap Skip, or Continue through it, ending with "Sign in with RevenueCat") leads to the sign-in screen. Sign in with the demo RevenueCat account in the Sign-In Information fields (email + password, no 2FA). Credentials go directly to RevenueCat's API; OpenRC has no account system of its own, so there is nothing to register or delete in-app (Settings > Log out removes all local data).
 2. IMPORTANT: this demo account contains RevenueCat Test Store (sandbox) purchases only, so first open Settings (gear icon) and switch on "Show sandbox data" (it is off by default and applies to every user the same way; live sales are shown when it is off). Home then lists the demo transactions with revenue.
 3. Home: the demo project's transactions. Tap the title to pick a day or a date range (Range tab: presets such as Last 7 days, This month, or any dates on the calendar). On iPhone the quick picks and arrows sit in the second header row.
 4. Revenue: revenue, store fees and upcoming payouts. Charts: MRR, ARR, trials, churn for any range (RevenueCat computes charts from live data, so they stay mostly empty for this sandbox-only account).
 5. Ask (optional AI assistant): off by default. It needs the user's own API key from an AI provider they choose (OpenRouter, OpenAI, Anthropic, DeepSeek and others) and an explicit consent toggle ("Allow Ask" in the Ask tab and Settings > Privacy) that explains what is sent and to which provider before any request is made. Product naming in Settings uses the same consent.
 6. Notifications (optional): Settings lets the developer receive push notifications for their own RevenueCat events; permission is only requested when they turn it on.
+7. Settings > Help has Get support and Privacy policy links (the policy is also linked from the App Store listing).
 There are no in-app purchases, no ads, no hidden or remotely enabled features.
 
 EXTERNAL SERVICES
 - RevenueCat API (sign-in and all displayed data; the developer's own account).
 - Firebase Cloud Messaging and a stateless OpenRC notifier (only if notifications are turned on).
 - The AI provider the user picks for Ask (only with their own key and consent).
-- No analytics or tracking SDKs run in the iOS or Mac app.
+- No analytics, crash reporting or tracking runs in the iOS or Mac app. The PostHog Flutter plugin is linked (it serves the separate web build, whose privacy manifest it brings along) but is never started on iOS, iPadOS or macOS, so nothing is sent; the App Privacy answers reflect that.
 
 REGIONAL DIFFERENCES
 The app works the same in every available region. It is not offered in mainland China.

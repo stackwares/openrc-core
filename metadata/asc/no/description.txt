@@ -22,7 +22,6 @@ WIDGETER OG PERSONVERN
 • Hjem-skjermwidgeter som viser salget med et blikk
 • Passordet ditt går rett til RevenueCat, og OpenRC lagrer det aldri
 • RevenueCat-dataene dine går fra appen rett til RevenueCat, ikke gjennom en OpenRC-server
-• Valgfri anonym analyse av krasj og bruk, som du kan slå av i Innstillinger
 
 OpenRC er gratis og åpen kildekode (MIT): https://github.com/stackwares/openrc-core
 

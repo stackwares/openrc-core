@@ -22,7 +22,6 @@ WIDGETY A SÚKROMIE
 • Widgety na ploche pre predaje na prvý pohľad
 • Vaše heslo ide priamo do RevenueCat; OpenRC ho nikdy neukladá
 • Vaše údaje z RevenueCat idú z aplikácie priamo do RevenueCat, nie cez server OpenRC
-• Voliteľná anonymná analytika pádov a používania, ktorú môžete vypnúť v Nastaveniach
 
 OpenRC je zadarmo a open source (MIT): https://github.com/stackwares/openrc-core
 

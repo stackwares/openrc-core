@@ -609,6 +609,7 @@
     "noCategoryTransactions": "Yüklenen aralıkta bu kategoride işlem yok.",
     "nextPayouts": "Sonraki ödemeler",
     "estimatedAfterFees": "Apple ({apple}) ve Google ({google}) mağaza ücretleri sonrası tahmini tutar",
+    "estimatedAfterFee": "{store} mağaza ücreti ({pct}) sonrası tahmini tutar",
     "pays": "Ödeme: {date}",
     "paysAbout": "Yaklaşık ödeme: {date}",
     "scheduleUnavailable": "Takvim kullanılamıyor",
@@ -661,6 +662,7 @@
     "payouts": {
       "title": "Ödeme geçmişi",
       "lastPaid": "Son ödeme: Apple {apple}, Google {google}",
+      "lastPaidOne": "Son ödeme: {store} {date}",
       "paidInLast12Months": "Son 12 ayda ödenen",
       "countSince": {
         "one": "{month} ayından beri {} ödeme",
@@ -1018,6 +1020,8 @@
     "shareUsageHint": "Çökme raporları ve hangi ekranların kullanıldığı. Hesabınız, uygulamalarınız veya geliriniz asla gönderilmez.",
     "help": "Yardım",
     "watchIntroduction": "Tanıtımı izle",
+    "getSupport": "Destek al",
+    "privacyPolicy": "Gizlilik politikası",
     "account": "Hesap",
     "distinctId": "Ayırt edici kimlik",
     "notAvailable": "Kullanılamıyor",

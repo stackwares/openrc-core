@@ -640,6 +640,7 @@
     "noCategoryTransactions": "لا توجد معاملات في هذه الفئة للفترة المحمّلة.",
     "nextPayouts": "الدفعات القادمة",
     "estimatedAfterFees": "تقديرية بعد رسوم المتجر: {apple} لـ Apple و{google} لـ Google",
+    "estimatedAfterFee": "تقديرية بعد رسوم المتجر البالغة {pct} ({store})",
     "pays": "تُدفع في {date}",
     "paysAbout": "تُدفع تقريبًا في {date}",
     "scheduleUnavailable": "الجدول غير متوفر",
@@ -696,6 +697,7 @@
     "payouts": {
       "title": "سجل الدفعات",
       "lastPaid": "آخر دفعة: Apple في {apple}، وGoogle في {google}",
+      "lastPaidOne": "آخر دفعة: {store} في {date}",
       "paidInLast12Months": "المدفوع خلال آخر 12 شهرًا",
       "countSince": {
         "zero": "{} دفعة منذ {month}",
@@ -955,6 +957,8 @@
     "shareUsage": "مشاركة الاستخدام المجهول",
     "shareUsageHint": "تقارير الأعطال والشاشات المستخدمة. لا نشارك أبدًا حسابك أو تطبيقاتك أو إيراداتك.",
     "watchIntroduction": "مشاهدة المقدمة",
+    "getSupport": "الحصول على الدعم",
+    "privacyPolicy": "سياسة الخصوصية",
     "account": "الحساب",
     "distinctId": "المعرّف المميز",
     "notAvailable": "غير متوفر",

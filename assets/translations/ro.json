@@ -621,6 +621,7 @@
     "noCategoryTransactions": "Nu există tranzacții în această categorie pentru fereastra încărcată.",
     "nextPayouts": "Următoarele plăți",
     "estimatedAfterFees": "Estimat după comisioanele magazinelor de {apple} (Apple) și {google} (Google)",
+    "estimatedAfterFee": "Estimat după un comision al magazinului de {pct} ({store})",
     "pays": "Se plătește {date}",
     "paysAbout": "Se plătește în jur de {date}",
     "scheduleUnavailable": "Programul nu este disponibil",
@@ -677,6 +678,7 @@
     "payouts": {
       "title": "Istoricul plăților",
       "lastPaid": "Ultima plată: Apple {apple}, Google {google}",
+      "lastPaidOne": "Ultima plată: {store} {date}",
       "paidInLast12Months": "Plătit în ultimele 12 luni",
       "countSince": {
         "one": "{} plată din {month}",
@@ -1057,6 +1059,8 @@
     "shareUsageHint": "Rapoarte de erori și ecranele folosite. Niciodată contul, aplicațiile sau veniturile tale.",
     "help": "Ajutor",
     "watchIntroduction": "Vezi introducerea",
+    "getSupport": "Obține asistență",
+    "privacyPolicy": "Politica de confidențialitate",
     "account": "Cont",
     "distinctId": "ID distinct",
     "notAvailable": "Indisponibil",

@@ -604,6 +604,7 @@
     "noCategoryTransactions": "Nenhuma transação nesta categoria no período carregado.",
     "nextPayouts": "Próximos repasses",
     "estimatedAfterFees": "Estimado após as taxas da loja de {apple} (Apple) e {google} (Google)",
+    "estimatedAfterFee": "Estimado após a taxa da loja de {pct} ({store})",
     "pays": "Repasse em {date}",
     "paysAbout": "Repasse previsto para {date}",
     "scheduleUnavailable": "Cronograma indisponível",
@@ -648,6 +649,7 @@
     "payouts": {
       "title": "Histórico de repasses",
       "lastPaid": "Último repasse: Apple em {apple}, Google em {google}",
+      "lastPaidOne": "Último repasse: {store} em {date}",
       "paidInLast12Months": "Repassado nos últimos 12 meses",
       "countSince": {
         "one": "{} repasse desde {month}",
@@ -843,6 +845,8 @@
     "shareUsage": "Compartilhar uso anônimo",
     "shareUsageHint": "Relatórios de falhas e quais telas são usadas. Nunca sua conta, seus apps ou sua receita.",
     "watchIntroduction": "Ver a introdução",
+    "getSupport": "Obter suporte",
+    "privacyPolicy": "Política de privacidade",
     "account": "Conta",
     "distinctId": "ID distinto",
     "notAvailable": "Indisponível",

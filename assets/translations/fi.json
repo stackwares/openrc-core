@@ -609,6 +609,7 @@
     "noCategoryTransactions": "Ei tapahtumia tässä luokassa ladatussa ikkunassa.",
     "nextPayouts": "Seuraavat maksut",
     "estimatedAfterFees": "Arvio kauppamaksujen jälkeen: {apple} (Apple) ja {google} (Google)",
+    "estimatedAfterFee": "Arvio kauppamaksun jälkeen: {pct} ({store})",
     "pays": "Maksetaan {date}",
     "paysAbout": "Maksetaan noin {date}",
     "scheduleUnavailable": "Aikataulu ei ole saatavilla",
@@ -661,6 +662,7 @@
     "payouts": {
       "title": "Maksuhistoria",
       "lastPaid": "Viimeksi maksettu: Apple {apple}, Google {google}",
+      "lastPaidOne": "Viimeksi maksettu: {store} {date}",
       "paidInLast12Months": "Maksettu viimeisen 12 kuukauden aikana",
       "countSince": {
         "one": "{} maksu kuukaudesta {month} alkaen",
@@ -1018,6 +1020,8 @@
     "shareUsageHint": "Kaatumisraportit ja käytetyt näkymät. Ei koskaan tiliäsi, sovelluksiasi tai liikevaihtoasi.",
     "help": "Ohje",
     "watchIntroduction": "Katso esittely",
+    "getSupport": "Hanki tukea",
+    "privacyPolicy": "Tietosuojakäytäntö",
     "account": "Tili",
     "distinctId": "Yksilöllinen tunnus",
     "notAvailable": "Ei saatavilla",

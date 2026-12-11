@@ -604,6 +604,7 @@
     "noCategoryTransactions": "लोड की गई अवधि में इस श्रेणी का कोई लेनदेन नहीं है।",
     "nextPayouts": "अगले भुगतान",
     "estimatedAfterFees": "{apple} (Apple) और {google} (Google) के स्टोर शुल्क के बाद का अनुमान",
+    "estimatedAfterFee": "{store} के {pct} स्टोर शुल्क के बाद का अनुमान",
     "pays": "{date} को भुगतान",
     "paysAbout": "लगभग {date} को भुगतान",
     "scheduleUnavailable": "शेड्यूल उपलब्ध नहीं",
@@ -648,6 +649,7 @@
     "payouts": {
       "title": "भुगतान इतिहास",
       "lastPaid": "पिछला भुगतान: Apple {apple} को, Google {google} को",
+      "lastPaidOne": "पिछला भुगतान: {store} {date} को",
       "paidInLast12Months": "पिछले 12 महीनों में भुगतान",
       "countSince": {
         "one": "{month} से {} भुगतान",
@@ -843,6 +845,8 @@
     "shareUsage": "गुमनाम उपयोग साझा करें",
     "shareUsageHint": "क्रैश रिपोर्ट और कौन-सी स्क्रीन इस्तेमाल होती हैं। आपका खाता, ऐप या राजस्व कभी नहीं।",
     "watchIntroduction": "परिचय देखें",
+    "getSupport": "सहायता प्राप्त करें",
+    "privacyPolicy": "गोपनीयता नीति",
     "account": "खाता",
     "distinctId": "Distinct ID",
     "notAvailable": "उपलब्ध नहीं",

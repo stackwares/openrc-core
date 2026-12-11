@@ -21,7 +21,6 @@ GRAPHIQUES
 CONFIDENTIALITÉ
 • Votre mot de passe va directement à RevenueCat; OpenRC ne le conserve jamais
 • Vos données RevenueCat vont de l’application directement à RevenueCat, sans passer par un serveur OpenRC
-• Analyses anonymes de plantages et d’utilisation, facultatives, que vous pouvez désactiver dans les Réglages
 
 OpenRC est gratuit et libre (MIT) : https://github.com/stackwares/openrc-core
 

@@ -609,6 +609,7 @@
     "noCategoryTransactions": "No transactions in this category for the loaded window.",
     "nextPayouts": "Next payouts",
     "estimatedAfterFees": "Estimated after store fees of {apple} (Apple) and {google} (Google)",
+    "estimatedAfterFee": "Estimated after a store fee of {pct} ({store})",
     "pays": "Pays {date}",
     "paysAbout": "Pays about {date}",
     "scheduleUnavailable": "Schedule unavailable",
@@ -661,6 +662,7 @@
     "payouts": {
       "title": "Payout history",
       "lastPaid": "Last paid: Apple {apple}, Google {google}",
+      "lastPaidOne": "Last paid: {store} {date}",
       "paidInLast12Months": "Paid in the last 12 months",
       "countSince": {
         "one": "{} payout since {month}",
@@ -1018,6 +1020,8 @@
     "shareUsageHint": "Crash reports and which screens are used. Never your account, apps or revenue.",
     "help": "Help",
     "watchIntroduction": "Watch the introduction",
+    "getSupport": "Get support",
+    "privacyPolicy": "Privacy policy",
     "account": "Account",
     "distinctId": "Distinct ID",
     "notAvailable": "Not available",

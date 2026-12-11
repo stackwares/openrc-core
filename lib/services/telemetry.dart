@@ -19,8 +19,17 @@ final telemetryEnabledProvider = StateProvider<bool>(
 /// silent by default. Events never carry RevenueCat account details, app
 /// names, product names or amounts, and no person profiles are created.
 abstract final class Telemetry {
-  /// True when this build has a PostHog project token.
-  static bool get isAvailable => AppAnalytics.isConfigured;
+  /// True when this build has a PostHog project token and runs on a
+  /// platform where PostHog starts. The shared analytics package never starts
+  /// PostHog on iOS, Android or macOS, so those builds send nothing and
+  /// Settings shows no sharing switch there (a switch would contradict the
+  /// store privacy labels and PRIVACY.md).
+  static bool get isAvailable =>
+      AppAnalytics.isConfigured &&
+      (kIsWeb ||
+          (defaultTargetPlatform != TargetPlatform.iOS &&
+              defaultTargetPlatform != TargetPlatform.android &&
+              defaultTargetPlatform != TargetPlatform.macOS));
 
   /// The user's choice; true until they turn it off.
   static bool get enabled => AppAnalytics.enabled;

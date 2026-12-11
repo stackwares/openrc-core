@@ -609,6 +609,7 @@
     "noCategoryTransactions": "Ebben a kategóriában nincs tranzakció a betöltött időszakban.",
     "nextPayouts": "Következő kifizetések",
     "estimatedAfterFees": "Becsült összeg az áruházi díjak után: {apple} (Apple) és {google} (Google)",
+    "estimatedAfterFee": "Becsült összeg a(z) {pct} áruházi díj után ({store})",
     "pays": "Kifizetés: {date}",
     "paysAbout": "Kifizetés kb.: {date}",
     "scheduleUnavailable": "Az ütemezés nem érhető el",
@@ -661,6 +662,7 @@
     "payouts": {
       "title": "Kifizetési előzmények",
       "lastPaid": "Utolsó kifizetés: Apple {apple}, Google {google}",
+      "lastPaidOne": "Utolsó kifizetés: {store} {date}",
       "paidInLast12Months": "Kifizetve az elmúlt 12 hónapban",
       "countSince": {
         "one": "{} kifizetés {month} óta",
@@ -1018,6 +1020,8 @@
     "shareUsageHint": "Összeomlási jelentések és a használt képernyők. Soha nem a fiókja, az alkalmazásai vagy a bevétele.",
     "help": "Súgó",
     "watchIntroduction": "Bevezető megtekintése",
+    "getSupport": "Támogatás kérése",
+    "privacyPolicy": "Adatvédelmi irányelvek",
     "account": "Fiók",
     "distinctId": "Egyedi azonosító",
     "notAvailable": "Nem érhető el",

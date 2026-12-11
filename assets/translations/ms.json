@@ -597,6 +597,7 @@
     "noCategoryTransactions": "Tiada transaksi dalam kategori ini bagi tempoh yang dimuatkan.",
     "nextPayouts": "Pembayaran seterusnya",
     "estimatedAfterFees": "Anggaran selepas yuran kedai {apple} (Apple) dan {google} (Google)",
+    "estimatedAfterFee": "Anggaran selepas yuran kedai sebanyak {pct} ({store})",
     "pays": "Dibayar {date}",
     "paysAbout": "Dibayar sekitar {date}",
     "scheduleUnavailable": "Jadual tidak tersedia",
@@ -645,6 +646,7 @@
     "payouts": {
       "title": "Sejarah pembayaran",
       "lastPaid": "Dibayar terakhir: Apple {apple}, Google {google}",
+      "lastPaidOne": "Dibayar terakhir: {store} {date}",
       "paidInLast12Months": "Dibayar dalam 12 bulan lepas",
       "countSince": {
         "other": "{} pembayaran sejak {month}"
@@ -979,6 +981,8 @@
     "shareUsageHint": "Laporan ranap dan skrin yang digunakan. Tidak sekali-kali akaun, apl atau hasil anda.",
     "help": "Bantuan",
     "watchIntroduction": "Tonton pengenalan",
+    "getSupport": "Dapatkan sokongan",
+    "privacyPolicy": "Dasar privasi",
     "account": "Akaun",
     "distinctId": "ID unik",
     "notAvailable": "Tidak tersedia",

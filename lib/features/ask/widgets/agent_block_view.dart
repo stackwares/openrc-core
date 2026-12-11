@@ -23,6 +23,7 @@ import 'package:openrc/theme/app_tokens.dart';
 import 'package:openrc/widgets/app_card.dart';
 import 'package:openrc/widgets/dual_currency_text.dart';
 import 'package:openrc/widgets/side_panel.dart';
+import 'package:openrc/core/theme/store_brand_icon_colors.dart';
 
 /// Most rows a list or table in an answer shows.
 const _maxRows = 12;
@@ -384,7 +385,7 @@ class _PayoutRow extends StatelessWidget {
                   : store == PayoutStore.google.displayLabel ||
                         store == PayoutStore.google.name ||
                         store == 'Google Play'
-                  ? Icons.android
+                  ? googleStoreIcon
                   : Icons.account_balance_outlined,
               size: 18,
               color: accent,

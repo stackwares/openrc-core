@@ -22,7 +22,6 @@ WIDGET DAN PRIVASI
 • Widget layar utama untuk melihat penjualan sekilas
 • Kata sandi Anda langsung dikirim ke RevenueCat; OpenRC tidak pernah menyimpannya
 • Data RevenueCat Anda langsung dari aplikasi ke RevenueCat, tidak melalui server OpenRC
-• Analitik crash dan penggunaan anonim yang opsional, dapat dimatikan di Pengaturan
 
 OpenRC gratis dan open source (MIT): https://github.com/stackwares/openrc-core
 

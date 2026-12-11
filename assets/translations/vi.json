@@ -597,6 +597,7 @@
     "noCategoryTransactions": "Không có giao dịch nào thuộc nhóm này trong khoảng đã tải.",
     "nextPayouts": "Các khoản thanh toán sắp tới",
     "estimatedAfterFees": "Ước tính sau phí cửa hàng {apple} (Apple) và {google} (Google)",
+    "estimatedAfterFee": "Ước tính sau phí cửa hàng {pct} ({store})",
     "pays": "Thanh toán {date}",
     "paysAbout": "Thanh toán khoảng {date}",
     "scheduleUnavailable": "Không có lịch",
@@ -645,6 +646,7 @@
     "payouts": {
       "title": "Lịch sử thanh toán",
       "lastPaid": "Lần thanh toán gần nhất: Apple {apple}, Google {google}",
+      "lastPaidOne": "Lần thanh toán gần nhất: {store} {date}",
       "paidInLast12Months": "Đã thanh toán trong 12 tháng qua",
       "countSince": {
         "other": "{} khoản thanh toán từ {month}"
@@ -979,6 +981,8 @@
     "shareUsageHint": "Báo cáo sự cố và các màn hình được dùng. Không bao giờ gửi tài khoản, ứng dụng hay doanh thu của bạn.",
     "help": "Trợ giúp",
     "watchIntroduction": "Xem video giới thiệu",
+    "getSupport": "Nhận hỗ trợ",
+    "privacyPolicy": "Chính sách quyền riêng tư",
     "account": "Tài khoản",
     "distinctId": "ID riêng biệt",
     "notAvailable": "Không có",

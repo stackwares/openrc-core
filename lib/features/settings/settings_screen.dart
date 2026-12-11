@@ -39,6 +39,8 @@ import 'package:openrc/widgets/app_logo.dart';
 import 'package:openrc/widgets/dialog_navigator.dart';
 import 'package:openrc/widgets/grouped_list.dart';
 import 'package:openrc/widgets/shell_header.dart';
+import 'package:url_launcher/url_launcher.dart';
+import 'package:openrc/core/theme/store_brand_icon_colors.dart';
 
 /// Example amount for the display-currency preview.
 const double _kCurrencyExample = 1234.56;
@@ -144,7 +146,7 @@ class SettingsScreen extends ConsumerWidget {
       company: isApple
           ? 'storeNames.appleCompany'.tr()
           : 'storeNames.googleCompany'.tr(),
-      icon: isApple ? Icons.apple : Icons.android,
+      icon: isApple ? Icons.apple : googleStoreIcon,
       current: isApple
           ? current.appleCommissionPercent
           : current.googleCommissionPercent,
@@ -395,7 +397,7 @@ class SettingsScreen extends ConsumerWidget {
                       ),
                       const Divider(indent: kSettingsDividerIndent),
                       SettingsRow(
-                        icon: Icons.android,
+                        icon: googleStoreIcon,
                         title: 'settings.googlePlayFee'.tr(),
                         subtitle: storeFeeExample(
                           commission.googleCommissionPercent,
@@ -542,13 +544,26 @@ class SettingsScreen extends ConsumerWidget {
           ).appCardEntrance(delay: const Duration(milliseconds: 120)),
 
           SettingsGroupLabel('settings.help'.tr()),
-          Card(
-            clipBehavior: Clip.antiAlias,
-            child: SettingsRow(
-              icon: Icons.auto_stories_outlined,
-              title: 'settings.watchIntroduction'.tr(),
-              onTap: () => OnboardingScreen.openPreview(context),
-            ),
+          GroupedCard(
+            margin: EdgeInsets.zero,
+            dividerIndent: kSettingsDividerIndent,
+            children: [
+              SettingsRow(
+                icon: Icons.auto_stories_outlined,
+                title: 'settings.watchIntroduction'.tr(),
+                onTap: () => OnboardingScreen.openPreview(context),
+              ),
+              SettingsRow(
+                icon: Icons.support_agent_rounded,
+                title: 'settings.getSupport'.tr(),
+                onTap: () => _openLink(AppConstants.supportUrl),
+              ),
+              SettingsRow(
+                icon: Icons.privacy_tip_outlined,
+                title: 'settings.privacyPolicy'.tr(),
+                onTap: () => _openLink(AppConstants.privacyPolicyUrl),
+              ),
+            ],
           ).appCardEntrance(delay: const Duration(milliseconds: 140)),
 
           const SizedBox(height: 28),
@@ -623,4 +638,10 @@ class SettingsAppBarAction extends StatelessWidget {
       onPressed: () => SettingsScreen.open(context),
     );
   }
+}
+
+/// Opens a support or policy page in the browser.
+void _openLink(String url) {
+  UtilitiesService.hapticSelection();
+  unawaited(launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication));
 }

@@ -22,7 +22,6 @@ WIDGETEK ÉS ADATVÉDELEM
 • Kezdőképernyős widgetek az eladások gyors áttekintéséhez
 • A jelszava közvetlenül a RevenueCatnek megy; az OpenRC soha nem tárolja
 • A RevenueCat-adatai az alkalmazásból közvetlenül a RevenueCatnek mennek, nem OpenRC-kiszolgálón keresztül
-• Opcionális, névtelen összeomlási és használati analitika, amely a Beállításokban kikapcsolható
 
 Az OpenRC ingyenes és nyílt forráskódú (MIT): https://github.com/stackwares/openrc-core
 

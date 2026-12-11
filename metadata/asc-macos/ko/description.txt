@@ -21,7 +21,6 @@ RevenueCat 계정으로 로그인하세요. OpenRC는 데이터를 기기에서 
 개인정보
 • 비밀번호는 RevenueCat으로 바로 전달되며 OpenRC는 저장하지 않습니다
 • RevenueCat 데이터는 앱에서 RevenueCat으로 바로 오가며 OpenRC 서버를 거치지 않습니다
-• 설정에서 끌 수 있는 선택형 익명 충돌 및 사용 분석
 
 OpenRC는 무료 오픈소스(MIT)입니다: https://github.com/stackwares/openrc-core
 

@@ -22,7 +22,6 @@ WIDGETS ET CONFIDENTIALITÉ
 • Widgets pour l’écran d’accueil : les ventes d’un coup d’œil
 • Votre mot de passe va directement à RevenueCat ; OpenRC ne le stocke jamais
 • Vos données RevenueCat vont de l’app directement à RevenueCat, sans passer par un serveur OpenRC
-• Statistiques anonymes de plantages et d’usage, facultatives, que vous pouvez désactiver dans Réglages
 
 OpenRC est gratuite et open source (MIT) : https://github.com/stackwares/openrc-core
 

@@ -18,6 +18,7 @@ import 'package:openrc/widgets/dual_currency_text.dart';
 import 'package:openrc/widgets/share_row.dart';
 import 'package:openrc/widgets/side_panel.dart';
 import 'package:openrc/widgets/status_label.dart';
+import 'package:openrc/core/theme/store_brand_icon_colors.dart';
 
 class RealtimeNextPaydayProceedsCard extends ConsumerWidget {
   final List<RcTransaction> allLoadedTransactions;
@@ -51,6 +52,12 @@ class RealtimeNextPaydayProceedsCard extends ConsumerWidget {
         totalNonZero ? (part / total * 100).clamp(0.0, 100.0) : 0.0;
     final applePct = share(est.appleNetUsd);
     final googlePct = share(est.googleNetUsd);
+    // A store with nothing owed gets no row (an App Store-only developer has
+    // no Google payout to wait for); with nothing owed anywhere, both show.
+    final appleOwed = est.appleNetUsd.abs() > 1e-9;
+    final googleOwed = est.googleNetUsd.abs() > 1e-9;
+    final showApple = appleOwed || !googleOwed;
+    final showGoogle = googleOwed || !appleOwed;
 
     final appleAccrual = est.applePayday != null
         ? _accrualRangeShort(
@@ -101,12 +108,25 @@ class RealtimeNextPaydayProceedsCard extends ConsumerWidget {
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 0, 16, 4),
             child: Text(
-              'revenue.estimatedAfterFees'.tr(
-                namedArgs: {
-                  'apple': _pct(commission.appleCommissionPercent),
-                  'google': _pct(commission.googleCommissionPercent),
-                },
-              ),
+              showApple && showGoogle
+                  ? 'revenue.estimatedAfterFees'.tr(
+                      namedArgs: {
+                        'apple': _pct(commission.appleCommissionPercent),
+                        'google': _pct(commission.googleCommissionPercent),
+                      },
+                    )
+                  : 'revenue.estimatedAfterFee'.tr(
+                      namedArgs: {
+                        'pct': _pct(
+                          showApple
+                              ? commission.appleCommissionPercent
+                              : commission.googleCommissionPercent,
+                        ),
+                        'store': showApple
+                            ? 'storeNames.appStore'.tr()
+                            : 'storeNames.googlePlay'.tr(),
+                      },
+                    ),
               style: muted,
             ),
           ),
@@ -116,35 +136,34 @@ class RealtimeNextPaydayProceedsCard extends ConsumerWidget {
               alignment: Alignment.centerLeft,
               child: AskContextChip(
                 label: 'agent.askAboutPayout'.tr(),
-                onPressed: () => openAskTab(
-                  ref,
-                  context: AskPrefills.payout(),
-                ),
+                onPressed: () => openAskTab(ref, context: AskPrefills.payout()),
               ),
             ),
           ),
-          _NextPayoutPlatformRow(
-            icon: Icons.apple,
-            iconColor: colors.apple,
-            storeLabel: 'storeNames.appStore'.tr(),
-            paymentDate: est.applePayday?.paymentDate,
-            projected: est.applePayday?.isProjected ?? false,
-            accrualLine: appleAccrual,
-            netUsd: est.appleNetUsd,
-            pct: applePct,
-            now: now,
-          ).appListItemEntrance(0),
-          const Divider(indent: 64),
-          _NextPayoutPlatformRow(
-            icon: Icons.android,
-            iconColor: colors.google,
-            storeLabel: 'storeNames.googlePlay'.tr(),
-            paymentDate: est.googlePayday?.paymentDate,
-            accrualLine: googleAccrual,
-            netUsd: est.googleNetUsd,
-            pct: googlePct,
-            now: now,
-          ).appListItemEntrance(1),
+          if (showApple)
+            _NextPayoutPlatformRow(
+              icon: Icons.apple,
+              iconColor: colors.apple,
+              storeLabel: 'storeNames.appStore'.tr(),
+              paymentDate: est.applePayday?.paymentDate,
+              projected: est.applePayday?.isProjected ?? false,
+              accrualLine: appleAccrual,
+              netUsd: est.appleNetUsd,
+              pct: applePct,
+              now: now,
+            ).appListItemEntrance(0),
+          if (showApple && showGoogle) const Divider(indent: 64),
+          if (showGoogle)
+            _NextPayoutPlatformRow(
+              icon: googleStoreIcon,
+              iconColor: colors.google,
+              storeLabel: 'storeNames.googlePlay'.tr(),
+              paymentDate: est.googlePayday?.paymentDate,
+              accrualLine: googleAccrual,
+              netUsd: est.googleNetUsd,
+              pct: googlePct,
+              now: now,
+            ).appListItemEntrance(1),
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 14),
             child: Text(
@@ -153,7 +172,11 @@ class RealtimeNextPaydayProceedsCard extends ConsumerWidget {
             ),
           ),
           const Divider(height: 1),
-          _PayoutHistoryLink(now: now).appListItemEntrance(2),
+          _PayoutHistoryLink(
+            now: now,
+            showApple: showApple,
+            showGoogle: showGoogle,
+          ).appListItemEntrance(2),
         ],
       ),
     );
@@ -171,9 +194,17 @@ String _accrualRangeShort(DateTime start, DateTime end) =>
 
 /// Opens the payouts each store has already made.
 class _PayoutHistoryLink extends StatelessWidget {
-  const _PayoutHistoryLink({required this.now});
+  const _PayoutHistoryLink({
+    required this.now,
+    required this.showApple,
+    required this.showGoogle,
+  });
 
   final DateTime now;
+
+  /// Which stores the Next payouts card lists; the line names only those.
+  final bool showApple;
+  final bool showGoogle;
 
   @override
   Widget build(BuildContext context) {
@@ -221,12 +252,25 @@ class _PayoutHistoryLink extends StatelessWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      'revenue.payouts.lastPaid'.tr(
-                        namedArgs: {
-                          'apple': lastPaid(PayoutStore.apple),
-                          'google': lastPaid(PayoutStore.google),
-                        },
-                      ),
+                      showApple && showGoogle
+                          ? 'revenue.payouts.lastPaid'.tr(
+                              namedArgs: {
+                                'apple': lastPaid(PayoutStore.apple),
+                                'google': lastPaid(PayoutStore.google),
+                              },
+                            )
+                          : 'revenue.payouts.lastPaidOne'.tr(
+                              namedArgs: {
+                                'store': showApple
+                                    ? 'storeNames.appStore'.tr()
+                                    : 'storeNames.googlePlay'.tr(),
+                                'date': lastPaid(
+                                  showApple
+                                      ? PayoutStore.apple
+                                      : PayoutStore.google,
+                                ),
+                              },
+                            ),
                       style: context.textTheme.bodySmall?.copyWith(
                         color: scheme.onSurfaceVariant,
                         height: 1.3,

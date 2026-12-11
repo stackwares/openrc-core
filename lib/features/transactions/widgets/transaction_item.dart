@@ -26,7 +26,7 @@ IconData? transactionStoreIcon(String? store) {
     case 'App Store':
       return Icons.apple;
     case 'Play Store':
-      return Icons.android;
+      return googleStoreIcon;
     case 'Stripe':
       return Icons.credit_card;
     default:

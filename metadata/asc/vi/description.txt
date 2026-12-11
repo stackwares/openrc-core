@@ -22,7 +22,6 @@ WIDGET VÀ QUYỀN RIÊNG TƯ
 • Widget màn hình chính để xem nhanh doanh số
 • Mật khẩu của bạn được gửi thẳng đến RevenueCat; OpenRC không bao giờ lưu
 • Dữ liệu RevenueCat đi từ ứng dụng thẳng đến RevenueCat, không qua máy chủ OpenRC
-• Phân tích sự cố và mức sử dụng ẩn danh là tùy chọn, bạn có thể tắt trong Cài đặt
 
 OpenRC miễn phí và mã nguồn mở (MIT): https://github.com/stackwares/openrc-core
 

@@ -22,7 +22,6 @@ WIDŻETY I PRYWATNOŚĆ
 • Widżety ekranu głównego z podglądem sprzedaży w mgnieniu oka
 • Twoje hasło trafia prosto do RevenueCat; OpenRC nigdy go nie zapisuje
 • Twoje dane RevenueCat trafiają z aplikacji prosto do RevenueCat, a nie przez serwer OpenRC
-• Opcjonalna anonimowa analityka awarii i użycia, którą możesz wyłączyć w Ustawieniach
 
 OpenRC jest darmowe i open source (MIT): https://github.com/stackwares/openrc-core
 

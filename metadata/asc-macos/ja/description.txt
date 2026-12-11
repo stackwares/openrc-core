@@ -21,7 +21,6 @@ RevenueCatアカウントでサインインします。OpenRCはデータをお�
 プライバシー
 • パスワードはRevenueCatに直接送られ、OpenRCが保存することはありません
 • RevenueCatのデータはアプリからRevenueCatへ直接送られ、OpenRCのサーバーは経由しません
-• 匿名のクラッシュ・利用状況分析は任意で、設定からオフにできます
 
 OpenRCは無料のオープンソース(MIT)です: https://github.com/stackwares/openrc-core
 

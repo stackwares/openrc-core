@@ -603,6 +603,7 @@
     "noCategoryTransactions": "読み込まれた期間では、このカテゴリの取引はありません。",
     "nextPayouts": "次の入金",
     "estimatedAfterFees": "ストア手数料を差し引いた推定額（Apple {apple}、Google {google}）",
+    "estimatedAfterFee": "ストア手数料 {pct} を差し引いた推定額（{store}）",
     "pays": "{date} 入金",
     "paysAbout": "{date} 頃に入金",
     "scheduleUnavailable": "入金予定を表示できません",
@@ -644,6 +645,7 @@
     "payouts": {
       "title": "入金履歴",
       "lastPaid": "前回の入金：Apple {apple}、Google {google}",
+      "lastPaidOne": "前回の入金：{store} {date}",
       "paidInLast12Months": "過去12か月の入金額",
       "countSince": {
         "other": "{month}以降 {} 件の入金"
@@ -831,6 +833,8 @@
     "shareUsage": "匿名の利用状況を共有",
     "shareUsageHint": "クラッシュレポートと、利用された画面の情報を共有します。アカウント、アプリ、売上の情報は含まれません。",
     "watchIntroduction": "はじめにを見る",
+    "getSupport": "サポート",
+    "privacyPolicy": "プライバシーポリシー",
     "account": "アカウント",
     "distinctId": "Distinct ID",
     "notAvailable": "利用できません",

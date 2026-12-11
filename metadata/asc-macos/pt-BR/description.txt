@@ -21,7 +21,6 @@ GRÁFICOS
 PRIVACIDADE
 • Sua senha vai direto para o RevenueCat; o OpenRC nunca a armazena
 • Seus dados do RevenueCat vão do app direto para o RevenueCat, sem passar por um servidor do OpenRC
-• Análises anônimas de falhas e de uso, opcionais, que você pode desativar em Ajustes
 
 OpenRC é gratuito e de código aberto (MIT): https://github.com/stackwares/openrc-core
 

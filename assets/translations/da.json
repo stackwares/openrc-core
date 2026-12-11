@@ -609,6 +609,7 @@
     "noCategoryTransactions": "Ingen transaktioner i denne kategori i det indlæste vindue.",
     "nextPayouts": "Næste udbetalinger",
     "estimatedAfterFees": "Anslået efter butiksgebyrer på {apple} (Apple) og {google} (Google)",
+    "estimatedAfterFee": "Anslået efter et butiksgebyr på {pct} ({store})",
     "pays": "Udbetales {date}",
     "paysAbout": "Udbetales omkring {date}",
     "scheduleUnavailable": "Tidsplan ikke tilgængelig",
@@ -661,6 +662,7 @@
     "payouts": {
       "title": "Udbetalingshistorik",
       "lastPaid": "Sidst udbetalt: Apple {apple}, Google {google}",
+      "lastPaidOne": "Sidst udbetalt: {store} {date}",
       "paidInLast12Months": "Udbetalt de seneste 12 måneder",
       "countSince": {
         "one": "{} udbetaling siden {month}",
@@ -1018,6 +1020,8 @@
     "shareUsageHint": "Nedbrudsrapporter og hvilke skærme der bruges. Aldrig din konto, dine apps eller din omsætning.",
     "help": "Hjælp",
     "watchIntroduction": "Se introduktionen",
+    "getSupport": "Få support",
+    "privacyPolicy": "Privatlivspolitik",
     "account": "Konto",
     "distinctId": "Distinct ID",
     "notAvailable": "Ikke tilgængelig",

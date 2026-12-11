@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: October 24, 2026**
+**Last updated: December 11, 2026**
 
 ## 1. Introduction
 
@@ -19,8 +19,10 @@ apply to their service.
 - **Sales, revenue, and payout data** are fetched from RevenueCat for **your**
   account and shown on your device. OpenRC does not operate a backend that
   stores this data on native apps.
-- **Optional analytics** (official builds only): anonymous crash reports and
-  screen names via [PostHog](https://posthog.com). No RevenueCat account
+- The **iPhone, iPad, Mac and Android apps send no analytics**, crash reports
+  or session replays.
+- **Optional error reports** (official web app only): anonymous crash and
+  error reports via [PostHog](https://posthog.com). No RevenueCat account
   details, app names, product names, or revenue amounts are sent. You can turn
   this off in **Settings**.
 - Builds from source without a PostHog token send **no** analytics.
@@ -62,7 +64,7 @@ the same stateless relay (`/llm/{provider}/…`). The relay does not store or
 log bodies, tokens, or headers. Custom unknown hosts work only in the native
 apps.
 
-Telemetry is unchanged: Ask reports the screen name `"Ask"` only.
+Ask adds nothing to analytics.
 
 ## 5. Optional push notifications
 
@@ -99,25 +101,19 @@ the notifier.
 
 ## 6. Optional analytics and diagnostics
 
-When enabled (and when the build includes a PostHog project token), the app may
-send to PostHog:
+The **iPhone, iPad, Mac and Android apps send no analytics, crash reports or
+session replays**: the PostHog library they contain is never started on those
+platforms.
 
-- Screen or route names (for example Transactions, Revenue, Settings), and a
-  page view per screen in the web app
-- Anonymous product analytics events defined by the app, including which
-  build channel they came from (`production`, `internal`, `development`) and
-  which version of the app
-- Crash and error reports (Flutter, platform, and native exception metadata)
-- Application lifecycle events
-- Masked session replays on iPhone, iPad, Mac and Android: the app masks every
-  piece of text and every image before a frame is recorded, and masks chart
-  and other custom-drawn areas entirely, so a replay shows how screens and
-  navigation look, never a project name, a product name or an amount. The web
-  app sends no replays.
+In the **web app**, when enabled (and when the build includes a PostHog
+project token), the app sends PostHog crash and error reports only
+(exception metadata, the app version and the build channel: `production`,
+`internal` or `development`). It sends no screen views, product events or
+session replays.
 
 We configure PostHog **not** to create person profiles and we do **not** call
 `identify` with your email or RevenueCat account. You can disable sharing in
-**Settings → Share anonymous usage**.
+**Settings → Share anonymous usage** in the web app.
 
 PostHog's policy: [posthog.com/privacy](https://posthog.com/privacy).
 
@@ -134,7 +130,7 @@ We do not send to PostHog (or other analytics in this app):
 | Service | Purpose | Privacy policy |
 |--------|---------|----------------|
 | **RevenueCat** | Authentication and dashboard API | [revenuecat.com/privacy](https://www.revenuecat.com/privacy) |
-| **PostHog** (optional) | Anonymous usage and crash reporting | [posthog.com/privacy](https://posthog.com/privacy) |
+| **PostHog** (optional, web app only) | Anonymous error reports | [posthog.com/privacy](https://posthog.com/privacy) |
 | **Cloudflare** (web relay, notifier, hosting) | Stateless relay (RevenueCat + optional LLM pass-through) and notifier, static web hosting | [cloudflare.com/privacypolicy](https://www.cloudflare.com/privacypolicy/) |
 | **Your chosen LLM provider** (optional Ask) | Answers questions you type in Ask, using tool results you asked about | That provider's privacy policy (OpenRouter, OpenAI, Anthropic, DeepSeek, or a host you enter) |
 | **Google Firebase Cloud Messaging** (optional) | Delivering notifications you turn on | [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy) |
@@ -145,8 +141,8 @@ We do not send to PostHog (or other analytics in this app):
 
 - **Local app data** — Removed when you uninstall the app or use **Log out**
   (session cleared from secure storage).
-- **PostHog** — Retained according to PostHog's policies; opt out in Settings
-  stops new collection from that install.
+- **PostHog** (web app only) — Retained according to PostHog's
+  policies; opt out in Settings stops new collection from that install.
 - **Notifications** — The notifier keeps nothing. Turning notifications off
   or logging out removes the device's webhooks from RevenueCat, and log out
   removes its notification key.
