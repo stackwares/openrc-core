@@ -1,0 +1,28 @@
+OpenRC je neslužbena nadzorna ploča otvorenog koda za RevenueCat, napravljena za developere aplikacija koji žele brojke o pretplatama i kupnjama u aplikaciji na svom Macu, uvijek na jedan klik.
+
+Prijavite se svojim RevenueCat računom. OpenRC učitava vaše podatke na vašem uređaju i odgovara na pitanje koje postavljate cijeli dan: kako ide prodaja?
+
+PRODAJA UŽIVO
+• Današnje transakcije s ikonama aplikacija, proizvodima, državama i trgovinama
+• Tekući zbroj u odnosu na jučer i traka za zadnjih 7 dana
+• Bilo koji raspon datuma do 92 dana, s unaprijed postavljenim opcijama poput zadnjih 7 dana, ovog ili prošlog mjeseca
+• Filtriranje novih pretplata, obnova, probnih razdoblja, prelazaka, povrata novca i otkazivanja
+
+PRIHOD I ISPLATE
+• Prihod i neto prihod, po želji nakon naknada trgovina
+• Vaše vlastite stope naknada i više od 100 valuta prikaza
+• Nadolazeći datumi isplata prema rasporedu isplata svake trgovine
+
+GRAFIKONI
+• MRR, ARR, prihod, pretplate, probna razdoblja, aktivni korisnici i odljev
+• Odaberite bilo koji raspon datuma i usporedite trgovine, aplikacije i države
+• Najbolje aplikacije i najbolje države za dan ili mjesec do danas
+
+PRIVATNOST
+• Vaša lozinka ide izravno RevenueCatu; OpenRC je nikad ne sprema
+• Vaši RevenueCat podaci idu iz aplikacije izravno RevenueCatu, ne preko OpenRC poslužitelja
+• Neobvezna anonimna analitika rušenja i korištenja, koju možete isključiti u Postavkama
+
+OpenRC je besplatan i otvorenog koda (MIT): https://github.com/stackwares/openrc-core
+
+OpenRC je neovisna aplikacija tvrtke Stackwares. Nije povezana s tvrtkom RevenueCat, Inc., niti ju ona sponzorira ili podržava. „RevenueCat” je zaštitni znak tvrtke RevenueCat, Inc.

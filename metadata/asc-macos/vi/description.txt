@@ -1,0 +1,28 @@
+OpenRC là bảng điều khiển không chính thức, mã nguồn mở cho RevenueCat, dành cho nhà phát triển ứng dụng muốn xem số liệu gói đăng ký và giao dịch mua trong ứng dụng ngay trên Mac, luôn chỉ cách một cú nhấp.
+
+Đăng nhập bằng tài khoản RevenueCat của bạn. OpenRC tải dữ liệu ngay trên thiết bị và trả lời câu hỏi bạn hỏi cả ngày: doanh số đang thế nào?
+
+DOANH SỐ TRỰC TIẾP
+• Giao dịch hôm nay kèm biểu tượng ứng dụng, sản phẩm, quốc gia và cửa hàng
+• Tổng lũy kế so với hôm qua và dải 7 ngày gần nhất
+• Chọn khoảng ngày bất kỳ đến 92 ngày, với các mốc có sẵn như 7 ngày qua, tháng này hoặc tháng trước
+• Lọc gói đăng ký mới, gia hạn, dùng thử, chuyển đổi, hoàn tiền và hủy
+
+DOANH THU VÀ THANH TOÁN
+• Doanh thu và khoản thực nhận, có thể tính sau phí của cửa hàng ứng dụng
+• Mức phí do bạn tự đặt và hơn 100 loại tiền tệ hiển thị
+• Ngày thanh toán sắp tới theo lịch thanh toán của từng cửa hàng
+
+BIỂU ĐỒ
+• MRR, ARR, doanh thu, gói đăng ký, dùng thử, người dùng hoạt động và tỷ lệ rời bỏ
+• Chọn khoảng ngày bất kỳ và so sánh cửa hàng, ứng dụng và quốc gia
+• Ứng dụng và quốc gia hàng đầu trong ngày hoặc từ đầu tháng đến nay
+
+QUYỀN RIÊNG TƯ
+• Mật khẩu của bạn được gửi thẳng đến RevenueCat; OpenRC không bao giờ lưu
+• Dữ liệu RevenueCat đi từ ứng dụng thẳng đến RevenueCat, không qua máy chủ OpenRC
+• Phân tích sự cố và mức sử dụng ẩn danh là tùy chọn, bạn có thể tắt trong Cài đặt
+
+OpenRC miễn phí và mã nguồn mở (MIT): https://github.com/stackwares/openrc-core
+
+OpenRC là ứng dụng độc lập do Stackwares tạo ra. Ứng dụng không liên kết với, không được tài trợ hay xác nhận bởi RevenueCat, Inc. "RevenueCat" là nhãn hiệu của RevenueCat, Inc.

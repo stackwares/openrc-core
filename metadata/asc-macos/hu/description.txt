@@ -1,0 +1,28 @@
+Az OpenRC egy nem hivatalos, nyílt forráskódú irányítópult a RevenueCathez, olyan alkalmazásfejlesztőknek, akik az előfizetési és alkalmazáson belüli vásárlási számaikat a Macjükön szeretnék látni, mindig egy kattintásnyira.
+
+Jelentkezzen be a RevenueCat-fiókjával. Az OpenRC az Ön eszközén tölti be az adatait, és megválaszolja a kérdést, amelyet egész nap felteszünk: hogy mennek az eladások?
+
+ÉLŐ ELADÁSOK
+• A mai tranzakciók alkalmazásikonokkal, termékekkel, országokkal és áruházakkal
+• Futó összesítő a tegnapihoz képest és egy sáv az elmúlt 7 napról
+• Bármilyen dátumtartomány legfeljebb 92 napig, előbeállításokkal, mint az elmúlt 7 nap, ez a hónap vagy az előző hónap
+• Új előfizetések, megújítások, próbaidőszakok, átváltások, visszatérítések és lemondások szűrése
+
+BEVÉTEL ÉS KIFIZETÉSEK
+• Bevétel és nettó bevétel, igény szerint az áruházak díjai után
+• Saját díjarányok és több mint 100 megjelenítési pénznem
+• Közelgő kifizetési időpontok az egyes áruházak kifizetési ütemezése szerint
+
+DIAGRAMOK
+• MRR, ARR, bevétel, előfizetések, próbaidőszakok, aktív felhasználók és lemorzsolódás
+• Válasszon bármilyen dátumtartományt, és hasonlítsa össze az áruházakat, alkalmazásokat és országokat
+• Legjobb alkalmazások és országok a napra vagy a hónap eleje óta
+
+ADATVÉDELEM
+• A jelszava közvetlenül a RevenueCatnek megy; az OpenRC soha nem tárolja
+• A RevenueCat-adatai az alkalmazásból közvetlenül a RevenueCatnek mennek, nem OpenRC-kiszolgálón keresztül
+• Opcionális, névtelen összeomlási és használati analitika, amely a Beállításokban kikapcsolható
+
+Az OpenRC ingyenes és nyílt forráskódú (MIT): https://github.com/stackwares/openrc-core
+
+Az OpenRC a Stackwares független alkalmazása. Nem áll kapcsolatban a RevenueCat, Inc.-kel, nem támogatja és nem hagyta jóvá azt. A „RevenueCat” a RevenueCat, Inc. védjegye.

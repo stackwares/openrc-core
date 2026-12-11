@@ -1,0 +1,28 @@
+OpenRC é um painel não oficial e de código aberto para o RevenueCat, feito para desenvolvedores de apps que querem ver os números de assinaturas e compras no app no Mac, sempre a um clique.
+
+Entre com sua conta do RevenueCat. O OpenRC carrega seus dados no seu dispositivo e responde à pergunta que você faz o dia todo: como estão as vendas?
+
+VENDAS AO VIVO
+• Transações de hoje com ícones dos apps, produtos, países e lojas
+• Total em andamento comparado com ontem e uma faixa dos últimos 7 dias
+• Qualquer período de até 92 dias, com atalhos como últimos 7 dias, este mês ou mês passado
+• Filtre novas assinaturas, renovações, testes, conversões, reembolsos e cancelamentos
+
+RECEITA E REPASSES
+• Receita e valor recebido, opcionalmente após as taxas das lojas
+• Suas próprias taxas e mais de 100 moedas de exibição
+• Próximas datas de repasse na programação de repasses de cada loja
+
+GRÁFICOS
+• MRR, ARR, receita, assinaturas, testes, usuários ativos e cancelamento
+• Escolha qualquer período e compare lojas, apps e países
+• Principais apps e países do dia ou do mês até a data
+
+PRIVACIDADE
+• Sua senha vai direto para o RevenueCat; o OpenRC nunca a armazena
+• Seus dados do RevenueCat vão do app direto para o RevenueCat, sem passar por um servidor do OpenRC
+• Análises anônimas de falhas e de uso, opcionais, que você pode desativar em Ajustes
+
+OpenRC é gratuito e de código aberto (MIT): https://github.com/stackwares/openrc-core
+
+OpenRC é um app independente feito pela Stackwares. Não é afiliado, patrocinado nem endossado pela RevenueCat, Inc. "RevenueCat" é uma marca registrada da RevenueCat, Inc.
