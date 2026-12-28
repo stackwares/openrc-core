@@ -1,1 +1,1 @@
-hasil,langganan,arr,pembelian dalam apl,papan pemuka,pembayaran,churn,percubaan,pembangun
+mrr,arr,langganan,hasil,analitik,jualan,pembayaran,churn,percubaan,carta,widget,pembangun,iap

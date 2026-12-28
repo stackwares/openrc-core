@@ -1,1 +1,1 @@
-OpenRC
+OpenRC: לוח בקרה RevenueCat

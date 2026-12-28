@@ -1,0 +1,31 @@
+OpenRC 是一款独立、非官方的开源 RevenueCat 移动仪表盘，专为希望随时在手机上查看订阅与应用内购买指标的开发者打造。
+
+重要声明：OpenRC 是由 Stackwares 开发的独立非官方第三方应用，与 RevenueCat, Inc. 无任何关联、赞助或官方授权关系。"RevenueCat" 是 RevenueCat, Inc. 的商标。
+
+使用您的 RevenueCat 账户登录。OpenRC 会直接在设备上加载数据，随时解答您最关心的问题：今天的销售情况如何？
+
+为什么选择 OPENRC
+• 独立的非官方 RevenueCat 第三方客户端
+• 适合在会议间隙、新品发布或广告投放期间快速查看数据
+• 免费且开源（MIT 协议）：https://github.com/stackwares/openrc-core
+
+实时销售与交易
+• 当日交易明细，含应用图标、商品、国家/地区和商店
+• 与昨日对比的实时总额及最近 7 天趋势条
+• 支持筛选新订阅、续订、试用、转化、退款和取消
+
+收入与结算
+• 支持扣除 App Store 与 Google Play 平台手续费后的净收入
+• 支持自定义费率及 100 多种显示货币
+• 按 Apple 财务日历和 Google Play 结算周期预估下次打款日期
+
+图表与分析
+• MRR、ARR、收入、订阅数、试用、活跃用户及流失率（Churn）
+• 自选任意日期范围，对比不同商店、应用与国家/地区
+
+桌面小组件与隐私保护
+• Android 主屏幕小组件，关键营收数据一目了然
+• 您的密码直接发送至 RevenueCat，OpenRC 绝不保存
+
+免责声明：OpenRC 不是 RevenueCat 官方应用。
+源代码：https://github.com/stackwares/openrc-core

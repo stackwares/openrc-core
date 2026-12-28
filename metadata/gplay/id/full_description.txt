@@ -1,0 +1,28 @@
+OpenRC adalah dasbor seluler sumber terbuka yang independen dan tidak resmi untuk RevenueCat — dibuat bagi pengembang aplikasi yang ingin memantau metrik langganan dan pembelian dalam aplikasi dari ponsel.
+
+PEMBERITAHUAN PENTING: OpenRC adalah aplikasi pihak ketiga independen yang dikembangkan oleh Stackwares. Aplikasi ini tidak berafiliasi dengan, disponsori oleh, atau didukung oleh RevenueCat, Inc. "RevenueCat" adalah merek dagang dari RevenueCat, Inc.
+
+Masuk dengan akun RevenueCat Anda. OpenRC memuat data langsung di perangkat untuk menampilkan perkembangan penjualan hari ini.
+
+MENGAPA OPENRC
+• Klien pihak ketiga independen dan tidak resmi untuk RevenueCat
+• Dirancang untuk pengecekan cepat di sela rapat, peluncuran, dan kampanye iklan
+• Gratis dan sumber terbuka (MIT): https://github.com/stackwares/openrc-core
+
+PENJUALAN LANGSUNG & TRANSAKSI
+• Transaksi hari ini lengkap dengan ikon aplikasi, produk, negara, dan toko
+• Total berjalan dibanding kemarin serta ringkasan 7 hari terakhir
+• Filter langganan baru, perpanjangan, uji coba, konversi, pengembalian dana, dan pembatalan
+
+PENDAPATAN & PEMBAYARAN
+• Pendapatan kotor dan bersih setelah biaya App Store dan Google Play
+• Tarif biaya khusus dan 100+ mata uang tampilan
+• Perkiraan tanggal pembayaran berikutnya mengikuti jadwal Apple dan Google Play
+
+GRAFIK, WIDGET & PRIVASI
+• Grafik MRR, ARR, pendapatan, langganan, uji coba, pengguna aktif, dan churn
+• Widget layar utama Android untuk memantau metrik sekilas
+• Kata sandi langsung dikirim ke RevenueCat dan tidak pernah disimpan OpenRC
+
+Penafian: OpenRC bukan aplikasi resmi RevenueCat.
+Kode sumber: https://github.com/stackwares/openrc-core

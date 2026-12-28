@@ -1,0 +1,1 @@
+mrr,arr,assinaturas,receita,métricas,vendas,repasses,churn,testes,gráficos,widgets,indie,iap

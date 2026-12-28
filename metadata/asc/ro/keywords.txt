@@ -1,1 +1,1 @@
-venituri,abonamente,arr,panou,plăți,churn,perioade de probă,dezvoltator,aplicații
+mrr,arr,abonamente,venituri,analiză,vânzări,plăți,churn,probă,grafice,widgeturi,iap

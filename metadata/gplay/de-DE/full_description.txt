@@ -1,0 +1,35 @@
+OpenRC ist ein inoffizielles, unabhängiges Open-Source-Dashboard für RevenueCat – entwickelt für App-Entwickler, die ihre Abo- und In-App-Kauf-Zahlen unterwegs im Blick behalten möchten.
+
+WICHTIGER HINWEIS: OpenRC ist eine unabhängige, inoffizielle Drittanbieter-App von Stackwares. Sie steht in keiner Verbindung zu RevenueCat, Inc. und wird von RevenueCat weder gesponsert noch unterstützt. „RevenueCat“ ist eine Marke von RevenueCat, Inc.
+
+Melde dich mit deinem RevenueCat-Konto an. OpenRC lädt deine Daten direkt auf dein Gerät und beantwortet die Frage des Tages: Wie laufen die Verkäufe heute?
+
+WARUM OPENRC
+• Unabhängiger, inoffizieller Client für RevenueCat
+• Ideal für schnelle Checks zwischen Meetings, Launches und Kampagnen
+• Kostenlos und Open Source (MIT): https://github.com/stackwares/openrc-core
+
+LIVE-VERKÄUFE & TRANSAKTIONEN
+• Heutige Transaktionen mit App-Icons, Produkten, Ländern und Stores
+• Laufender Vergleich zu gestern plus 7-Tage-Übersicht
+• Filter für neue Abos, Verlängerungen, Testphasen, Konversionen, Erstattungen und Kündigungen
+
+UMSATZ & AUSZAHLUNGEN
+• Brutto-Umsatz und Erlöse optional nach Store-Gebühren
+• Eigene Gebührensätze und über 100 Anzeigewährungen
+• Voraussichtliche Auszahlungstermine nach Apple- und Google-Play-Zeitplan
+
+ANALYSEN & DIAGRAMME
+• MRR, ARR, Umsatz, Abos, Testphasen, aktive Nutzer und Churn
+• Beliebige Zeiträume wählen sowie Stores, Apps und Länder vergleichen
+• Top-Apps und Top-Länder für heute oder den laufenden Monat
+
+WIDGETS & DATENSCHUTZ
+• Android-Startbildschirm-Widgets für Kennzahlen auf einen Blick
+• Dein Passwort geht direkt an RevenueCat; OpenRC speichert es nie
+• Direkte Verbindung zu RevenueCat ohne eigenen OpenRC-Server auf Android
+
+OpenRC ist kostenlos und inoffiziell. Nutze das offizielle RevenueCat-Web-Dashboard für tiefe Analysen – und OpenRC für Geschwindigkeit unterwegs.
+
+Haftungsausschluss: OpenRC ist keine offizielle RevenueCat-App und steht nicht mit RevenueCat, Inc. in Verbindung.
+Quellcode: https://github.com/stackwares/openrc-core

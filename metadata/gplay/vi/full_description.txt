@@ -1,0 +1,28 @@
+OpenRC là bảng điều khiển di động mã nguồn mở, độc lập và không chính thức dành cho RevenueCat — được xây dựng cho các nhà phát triển muốn theo dõi gói đăng ký và mua hàng trong ứng dụng ngay trên điện thoại.
+
+THÔNG BÁO QUAN TRỌNG: OpenRC là ứng dụng bên thứ ba độc lập do Stackwares phát triển, không liên kết, tài trợ hay được chứng thực bởi RevenueCat, Inc. "RevenueCat" là thương hiệu của RevenueCat, Inc.
+
+Đăng nhập bằng tài khoản RevenueCat của bạn. OpenRC tải dữ liệu trực tiếp trên thiết bị để bạn xem ngay tình hình bán hàng hôm nay.
+
+VÌ SAO CHỌN OPENRC
+• Ứng dụng khách bên thứ ba độc lập, không chính thức cho RevenueCat
+• Phù hợp để kiểm tra nhanh giữa các cuộc họp hay khi ra mắt ứng dụng
+• Miễn phí và mã nguồn mở (MIT): https://github.com/stackwares/openrc-core
+
+DOANH SỐ TRỰC TIẾP & GIAO DỊCH
+• Giao dịch hôm nay kèm biểu tượng ứng dụng, sản phẩm, quốc gia và cửa hàng
+• Tổng lũy kế so với hôm qua cùng dải 7 ngày gần nhất
+• Lọc đăng ký mới, gia hạn, dùng thử, chuyển đổi, hoàn tiền và hủy gói
+
+DOANH THU & THANH TOÁN
+• Doanh thu gộp và thực nhận sau phí App Store và Google Play
+• Tùy chỉnh tỷ lệ phí và hơn 100 loại tiền tệ hiển thị
+• Ngày thanh toán dự kiến tiếp theo theo lịch của Apple và Google Play
+
+BIỂU ĐỒ, TIỆN ÍCH & QUYỀN RIÊNG TƯ
+• Biểu đồ MRR, ARR, doanh thu, đăng ký, dùng thử, người dùng hoạt động và churn
+• Tiện ích màn hình chính Android giúp xem nhanh số liệu
+• Mật khẩu được gửi thẳng tới RevenueCat, OpenRC không bao giờ lưu trữ
+
+Lưu ý: OpenRC không phải là ứng dụng chính thức của RevenueCat.
+Mã nguồn: https://github.com/stackwares/openrc-core

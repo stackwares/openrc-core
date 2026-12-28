@@ -1,0 +1,1 @@
+mrr,arr,langganan,pendapatan,analitik,penjualan,pembayaran,churn,ujicoba,grafik,widget,iap

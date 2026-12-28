@@ -1,0 +1,1 @@
+mrr,arr,tilaukset,liikevaihto,analytiikka,myynti,maksut,poistuma,kokeilu,kaaviot,kehittäjä,iap

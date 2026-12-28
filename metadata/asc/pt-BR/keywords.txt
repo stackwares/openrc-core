@@ -1,1 +1,1 @@
-receita,assinaturas,arr,compra no app,painel,repasses,churn,testes,indie,desenvolvedor
+mrr,arr,assinaturas,receita,métricas,vendas,repasses,churn,testes,gráficos,widgets,indie,iap

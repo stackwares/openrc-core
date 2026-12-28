@@ -1,1 +1,1 @@
-Abos,ARR,In-App-Kauf,Verkäufe,Dashboard,Auszahlungen,Kündigungen,Testphase,Entwickler
+mrr,arr,abos,umsatz,analytik,verkäufe,auszahlungen,kündigungen,testphase,diagramme,widgets,iap

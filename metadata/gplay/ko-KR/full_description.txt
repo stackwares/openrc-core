@@ -1,0 +1,31 @@
+OpenRC는 책상 앞이 아니어도 모바일에서 구독 및 인앱 결제 지표를 확인하려는 앱 개발자를 위해 만든 비공식 독립 오픈소스 RevenueCat 대시보드입니다.
+
+중요 안내: OpenRC는 Stackwares가 개발한 독립적인 비공식 서드파티 앱입니다. RevenueCat, Inc.와 제휴, 후원, 보증 또는 공식 연결 관계가 없습니다. "RevenueCat"은 RevenueCat, Inc.의 상표입니다.
+
+RevenueCat 계정으로 로그인하세요. OpenRC는 기기에서 데이터를 불러와 오늘 매출 현황을 바로 보여줍니다.
+
+OPENRC의 장점
+• RevenueCat용 독립 비공식 서드파티 클라이언트
+• 회의 사이, 앱 출시 직후, 광고 집행 중 빠른 매출 확인
+• 무료 오픈소스(MIT): https://github.com/stackwares/openrc-core
+
+실시간 매출 및 거래 내역
+• 앱 아이콘, 상품, 국가, 스토어가 표시된 오늘의 거래 목록
+• 어제 대비 누적 매출 및 최근 7일 요약 바
+• 신규 구독, 갱신, 무료 체험, 전환, 환불, 해지 필터링
+
+수익 및 정산 예정
+• App Store 및 Google Play 수수료 차감 후 순수익 계산 지원
+• 사용자 지정 수수료율 및 100개 이상의 표시 통화 지원
+• Apple 회계 달력 및 Google Play 일정 기준 다음 정산 예정일
+
+분석 및 차트
+• MRR, ARR, 매출, 구독, 체험, 활성 사용자 및 이탈률(Churn)
+• 원하는 기간 선택 및 스토어, 앱, 국가별 비교
+
+위젯 및 개인정보 보호
+• Android 홈 화면 위젯으로 핵심 지표 한눈에 확인
+• 비밀번호는 RevenueCat으로 직접 전송되며 OpenRC에 저장되지 않습니다
+
+면책 조항: OpenRC는 공식 RevenueCat 앱이 아닙니다.
+소스 코드: https://github.com/stackwares/openrc-core

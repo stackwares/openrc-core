@@ -1,0 +1,28 @@
+OpenRC to niezależny, nieoficjalny mobilny panel open source dla RevenueCat — stworzony dla twórców aplikacji, którzy chcą śledzić subskrypcje i zakupy w aplikacji na telefonie.
+
+WAŻNA INFORMACJA: OpenRC to niezależna aplikacja zewnętrzna stworzona przez Stackwares. Nie jest powiązana z RevenueCat, Inc. ani przez nią sponsorowana czy wspierana. „RevenueCat” jest znakiem towarowym RevenueCat, Inc.
+
+Zaloguj się kontem RevenueCat. OpenRC pobiera dane bezpośrednio na Twoje urządzenie i od razu pokazuje, jak idzie sprzedaż.
+
+DLACZEGO OPENRC
+• Niezależny, nieoficjalny klient dla RevenueCat
+• Stworzony do szybkiego sprawdzania wyników między spotkaniami i premierami
+• Darmowy i open source (MIT): https://github.com/stackwares/openrc-core
+
+SPRZEDAŻ NA ŻYWO I TRANSAKCJE
+• Dzisiejsze transakcje z ikonami aplikacji, produktami, krajami i sklepami
+• Bieżący wynik względem wczoraj i pasek z ostatnich 7 dni
+• Filtry: nowe subskrypcje, odnowienia, okresy próbne, konwersje, zwroty i anulowania
+
+PRZYCHODY I WYPŁATY
+• Przychody brutto i netto po prowizjach App Store i Google Play
+• Własne stawki prowizji i ponad 100 walut wyświetlania
+• Nadchodzące terminy wypłat według harmonogramów Apple i Google Play
+
+WYKRESY, WIDŻETY I PRYWATNOŚĆ
+• MRR, ARR, przychody, subskrypcje, okresy próbne, aktywni użytkownicy i churn
+• Widżety ekranu głównego Androida dla szybkiego podglądu
+• Twoje hasło trafia bezpośrednio do RevenueCat i nigdy nie jest zapisywane przez OpenRC
+
+Zastrzeżenie: OpenRC nie jest oficjalną aplikacją RevenueCat.
+Kod źródłowy: https://github.com/stackwares/openrc-core

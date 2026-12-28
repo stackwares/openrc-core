@@ -1,0 +1,1 @@
+mrr,arr,abonnements,revenus,analytique,ventes,versements,résiliations,essais,graphiques,iap

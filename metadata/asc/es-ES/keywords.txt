@@ -1,1 +1,1 @@
-ingresos,suscripciones,arr,compras integradas,panel,pagos,cancelaciones,desarrollador
+mrr,arr,suscripciones,ingresos,analítica,ventas,pagos,bajas,pruebas,gráficos,widgets,iap

@@ -1,0 +1,1 @@
+mrr,arr,abonnementer,inntekt,analyse,salg,utbetalinger,frafall,prøve,grafer,widgets,iap

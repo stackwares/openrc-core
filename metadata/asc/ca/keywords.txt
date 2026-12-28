@@ -1,1 +1,1 @@
-ingressos,subscripcions,arr,compres,tauler,pagaments,baixes,proves,indie,programador
+mrr,arr,subscripcions,ingressos,analítica,vendes,pagaments,baixes,proves,gràfics,indie,iap

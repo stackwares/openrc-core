@@ -1,1 +1,1 @@
-receita,subscrições,arr,compras na app,painel,pagamentos,cancelamentos,testes,programador
+mrr,arr,subscrições,receita,métricas,vendas,pagamentos,cancelamentos,testes,gráficos,iap

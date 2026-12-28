@@ -1,1 +1,1 @@
-revenus,abonnements,arr,achats intégrés,tableau de bord,versements,résiliations,essais
+mrr,arr,abonnements,revenus,analytique,ventes,versements,résiliations,essais,graphiques,iap

@@ -1,1 +1,1 @@
-OpenRC
+OpenRC: Bảng điều khiển RC
