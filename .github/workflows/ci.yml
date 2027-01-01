@@ -27,7 +27,7 @@ jobs:
           HOTTEST_VERSION=0.1.0 HOTTEST_NO_MODIFY_PATH=1 sh -c 'curl -fsSL https://raw.githubusercontent.com/passsy/hottest/main/install.sh | sh'
           echo "$HOME/.hottest/bin" >> "$GITHUB_PATH"
       - name: Restore hottest kernel cache
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: ~/.cache/hottest
           key: hottest-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}-${{ github.run_id }}
@@ -42,7 +42,7 @@ jobs:
         run: hottest
       - name: Save hottest kernel cache
         if: always() && github.ref == 'refs/heads/main'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: ~/.cache/hottest
           key: hottest-${{ runner.os }}-${{ hashFiles('pubspec.lock') }}-${{ github.run_id }}
