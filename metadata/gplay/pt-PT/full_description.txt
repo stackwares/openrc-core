@@ -1,0 +1,36 @@
+O OpenRC é um painel móvel de código aberto, independente e não oficial para o RevenueCat — criado para programadores de aplicações que querem métricas de subscrições e compras na app no bolso, e não apenas no computador.
+
+AVISO IMPORTANTE: O OpenRC é uma aplicação independente de terceiros desenvolvida pela Stackwares. Não é afiliada, patrocinada, aprovada nem oficialmente ligada à RevenueCat, Inc. "RevenueCat" é uma marca registada da RevenueCat, Inc.
+
+Inicie sessão com a sua conta RevenueCat. O OpenRC carrega os seus dados no dispositivo e ajuda-o a responder à pergunta que faz todo o dia: como estão a correr as vendas?
+
+PORQUÊ O OPENRC
+• Cliente complementar independente e não oficial para o RevenueCat
+• Criado para consultas rápidas entre reuniões, lançamentos e campanhas publicitárias
+• Gratuito e de código aberto (MIT): https://github.com/stackwares/openrc-flutter
+
+VENDAS E TRANSAÇÕES EM DIRETO
+• Transações de hoje com ícones de apps, produtos, países e lojas
+• Total acumulado face a ontem e barra de 7 dias para analisar a semana
+• Filtre novas subscrições, renovações, períodos experimentais, conversões, reembolsos e cancelamentos
+
+RECEITA E PAGAMENTOS
+• Receita e ganhos líquidos, opcionalmente após comissões da App Store e do Google Play
+• As suas próprias taxas de comissão e mais de 100 moedas de apresentação
+• Próximas datas de pagamento segundo o calendário fiscal da Apple e os calendários do Google Play
+
+ANÁLISE E GRÁFICOS
+• MRR, ARR, receita, subscrições, períodos experimentais, utilizadores ativos e churn
+• Escolha qualquer intervalo de datas; compare lojas, aplicações e países
+• Principais aplicações e principais países do dia ou do mês até à data
+
+WIDGETS E PRIVACIDADE
+• Widgets no ecrã inicial para consultar métricas rapidamente no Android
+• A sua palavra-passe vai diretamente para o RevenueCat; o OpenRC não a armazena
+• Sem servidor do OpenRC no Android nativo — os pedidos vão diretamente para o RevenueCat
+• Análise anónima opcional de falhas e utilização; desative quando quiser nas Definições
+
+O OpenRC é gratuito e não oficial. Use-o em conjunto com o painel web oficial do RevenueCat quando precisar de detalhe — use o OpenRC quando precisar de rapidez.
+
+Aviso legal: O OpenRC não é uma aplicação oficial do RevenueCat e não é afiliado nem aprovado pela RevenueCat, Inc.
+Código-fonte: https://github.com/stackwares/openrc-flutter

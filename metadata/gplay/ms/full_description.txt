@@ -1,0 +1,36 @@
+OpenRC ialah papan pemuka mudah alih sumber terbuka yang bebas dan tidak rasmi untuk RevenueCat—dibina untuk pembangun aplikasi yang mahu metrik langganan dan pembelian dalam aplikasi dalam poket mereka, bukan hanya di meja kerja.
+
+NOTIS PENTING: OpenRC ialah aplikasi pihak ketiga bebas yang dibangunkan oleh Stackwares. Ia tidak bergabung, ditaja, disahkan atau disambungkan secara rasmi dengan RevenueCat, Inc. "RevenueCat" ialah tanda dagangan RevenueCat, Inc.
+
+Log masuk dengan akaun RevenueCat anda. OpenRC memuatkan data anda pada peranti dan membantu anda menjawab soalan yang anda tanya sepanjang hari: bagaimana prestasi jualan?
+
+MENGAPA OPENRC
+• Klien pendamping pihak ketiga yang bebas dan tidak rasmi untuk RevenueCat
+• Dibina untuk semakan pantas antara mesyuarat, pelancaran dan kempen iklan
+• Percuma dan sumber terbuka (MIT): https://github.com/stackwares/openrc-flutter
+
+JUALAN & TRANSAKSI LANGSUNG
+• Transaksi hari ini dengan ikon aplikasi, produk, negara dan kedai
+• Jumlah terkumpul berbanding semalam serta jalur 7 hari untuk meninjau minggu ini
+• Tapis langganan baharu, pembaharuan, percubaan, penukaran, bayaran balik dan pembatalan
+
+HASIL & PEMBAYARAN
+• Hasil dan pendapatan bersih, secara pilihan selepas yuran App Store dan Google Play
+• Kadar yuran anda sendiri dan lebih 100 mata wang paparan
+• Tarikh pembayaran akan datang mengikut kalendar fiskal Apple dan jadual Google Play
+
+ANALITIK & CARTA
+• MRR, ARR, hasil, langganan, percubaan, pengguna aktif dan churn
+• Pilih mana-mana julat tarikh; bandingkan kedai, aplikasi dan negara
+• Aplikasi teratas dan negara teratas untuk hari ini atau bulan hingga kini
+
+WIDGET & PRIVASI
+• Widget skrin utama untuk metrik pantas di Android
+• Kata laluan anda terus dihantar ke RevenueCat; OpenRC tidak menyimpannya
+• Tiada bahagian belakang OpenRC pada Android asli—permintaan dihantar terus ke RevenueCat
+• Analitik ranap dan penggunaan tanpa nama pilihan; matikan bila-bila masa dalam Tetapan
+
+OpenRC adalah percuma dan tidak rasmi. Gunakannya bersama papan pemuka web rasmi RevenueCat apabila anda perlukan perincian—gunakan OpenRC apabila anda perlukan kelajuan.
+
+Penafian: OpenRC bukan aplikasi rasmi RevenueCat dan tidak bergabung atau disahkan oleh RevenueCat, Inc.
+Kod sumber: https://github.com/stackwares/openrc-flutter

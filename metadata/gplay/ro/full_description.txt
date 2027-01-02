@@ -1,0 +1,36 @@
+OpenRC este un panou mobil open-source, independent și neoficial pentru RevenueCat — creat pentru dezvoltatorii de aplicații care vor indicatorii de abonamente și achiziții în aplicație în buzunar, nu doar la birou.
+
+NOTIFICARE IMPORTANTĂ: OpenRC este o aplicație independentă terță dezvoltată de Stackwares. Nu este afiliată, sponsorizată, aprobată sau conectată oficial la RevenueCat, Inc. „RevenueCat” este o marcă comercială a RevenueCat, Inc.
+
+Conectează-te cu contul tău RevenueCat. OpenRC încarcă datele pe dispozitiv și te ajută să răspunzi la întrebarea pe care ți-o pui toată ziua: cum merg vânzările?
+
+DE CE OPENRC
+• Client complementar independent și neoficial pentru RevenueCat
+• Creat pentru verificări rapide între ședințe, lansări și campanii publicitare
+• Gratuit și open source (MIT): https://github.com/stackwares/openrc-flutter
+
+VÂNZĂRI ȘI TRANZACȚII LIVE
+• Tranzacțiile de azi cu pictogramele aplicațiilor, produse, țări și magazine
+• Total cumulat față de ieri plus o bară de 7 zile pentru a parcurge săptămâna
+• Filtrează abonamentele noi, reînnoirile, perioadele de probă, conversiile, rambursările și anulările
+
+VENITURI ȘI PLĂȚI
+• Venituri și încasări, opțional net după comisioanele App Store și Google Play
+• Procentele tale de comision și peste 100 de monede de afișare
+• Următoarele date de plată conform calendarului fiscal Apple și programelor Google Play
+
+ANALIZĂ ȘI GRAFICE
+• MRR, ARR, venituri, abonamente, perioade de probă, utilizatori activi și churn
+• Alege orice interval de date; compară magazine, aplicații și țări
+• Top aplicații și top țări pentru ziua curentă sau luna în curs
+
+WIDGETURI ȘI CONFIDENȚIALITATE
+• Widgeturi pe ecranul principal pentru metrici rapide pe Android
+• Parola ta merge direct la RevenueCat; OpenRC nu o stochează
+• Fără backend OpenRC pe Android nativ — cererile merg direct la RevenueCat
+• Analiză anonimă opțională a erorilor și utilizării; dezactivează oricând din Setări
+
+OpenRC este gratuit și neoficial. Folosește-l alături de panoul web oficial RevenueCat când ai nevoie de profunzime — folosește OpenRC când ai nevoie de viteză.
+
+Declinare a răspunderii: OpenRC nu este o aplicație oficială RevenueCat și nu este afiliată sau aprobată de RevenueCat, Inc.
+Cod sursă: https://github.com/stackwares/openrc-flutter

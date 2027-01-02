@@ -1,0 +1,36 @@
+OpenRC er et uofficielt, uafhængigt open source-mobildashboard til RevenueCat — bygget til appudviklere, der vil have abonnements- og in-app-købsdata i lommen, ikke kun ved skrivebordet.
+
+VIGTIG MEDDELELSE: OpenRC er en uafhængig tredjepartsapp udviklet af Stackwares. Den er ikke tilknyttet, sponsoreret, godkendt af eller officielt forbundet med RevenueCat, Inc. "RevenueCat" er et varemærke tilhørende RevenueCat, Inc.
+
+Log ind med din RevenueCat-konto. OpenRC indlæser dine data på enheden og hjælper dig med at besvare spørgsmålet, du stiller hele dagen: hvordan går salget?
+
+HVORFOR OPENRC
+• Uafhængig, uofficiel tredjepartsklient til RevenueCat
+• Bygget til hurtige tjek mellem møder, lanceringer og annoncekampagner
+• Gratis og open source (MIT): https://github.com/stackwares/openrc-flutter
+
+LIVE SALG OG TRANSAKTIONER
+• Dagens transaktioner med app-ikoner, produkter, lande og butikker
+• Løbende total vs. i går samt en 7-dages oversigt over ugen
+• Filtrer nye abonnementer, fornyelser, prøveperioder, konverteringer, refusioner og opsigelser
+
+OMSÆTNING OG UDBETALINGER
+• Omsætning og indtjening, valgfrit fratrukket gebyrer fra App Store og Google Play
+• Dine egne gebyrsatser og over 100 visningsvalutaer
+• Kommende udbetalingsdatoer efter Apples regnskabskalender og Google Plays tidsplaner
+
+ANALYSE OG GRAFER
+• MRR, ARR, omsætning, abonnementer, prøveperioder, aktive brugere og churn
+• Vælg ethvert datointerval; sammenlign butikker, apps og lande
+• Top-apps og top-lande for dagen eller måneden indtil nu
+
+WIDGETS OG PRIVATLIV
+• Startskærms-widgets til hurtigt overblik over nøgletal på Android
+• Din adgangskode sendes direkte til RevenueCat; OpenRC gemmer den ikke
+• Ingen OpenRC-backend på native Android — forespørgsler går direkte til RevenueCat
+• Valgfri anonym nedbruds- og brugsstatistik; slå fra når som helst i Indstillinger
+
+OpenRC er gratis og uofficiel. Brug den sammen med det officielle RevenueCat-webdashboard, når du har brug for dybde — brug OpenRC, når du har brug for fart.
+
+Ansvarsfraskrivelse: OpenRC er ikke en officiel RevenueCat-app og er ikke tilknyttet eller godkendt af RevenueCat, Inc.
+Kildekode: https://github.com/stackwares/openrc-flutter

@@ -1,0 +1,36 @@
+OpenRC és un tauler mòbil de codi obert, independent i no oficial per a RevenueCat, creat per a desenvolupadors d'apps que volen tenir les mètriques de subscripcions i compres integrades a la butxaca, no només a l'ordinador.
+
+AVÍS IMPORTANT: OpenRC és una aplicació independent de tercers desenvolupada per Stackwares. No està afiliada, patrocinada, avalada ni connectada oficialment amb RevenueCat, Inc. "RevenueCat" és una marca registrada de RevenueCat, Inc.
+
+Inicia la sessió amb el teu compte de RevenueCat. OpenRC carrega les teves dades al dispositiu i t'ajuda a respondre la pregunta que et fas tot el dia: com van les vendes?
+
+PER QUÈ OPENRC
+• Client complementari independent i no oficial per a RevenueCat
+• Pensat per a consultes ràpides entre reunions, llançaments i campanyes d'anuncis
+• Gratuït i de codi obert (MIT): https://github.com/stackwares/openrc-flutter
+
+VENDES I TRANSACCIONS EN DIRECTE
+• Transaccions d'avui amb icones d'apps, productes, països i botigues
+• Total acumulat vs. ahir i una barra de 7 dies per revisar la setmana
+• Filtra noves subscripcions, renovacions, proves, conversions, reemborsaments i cancel·lacions
+
+INGRESSOS I PAGAMENTS
+• Ingressos bruts i nets, opcionalment descomptant les comissions d'App Store i Google Play
+• Les teves pròpies tarifes de comissió i més de 100 monedes de visualització
+• Properes dates de pagament segons el calendari fiscal d'Apple i els calendaris de Google Play
+
+ANALÍTICA I GRÀFICS
+• MRR, ARR, ingressos, subscripcions, proves, usuaris actius i churn
+• Tria qualsevol interval de dates i compara botigues, apps i països
+• Millors apps i principals països del dia o del mes fins avui
+
+GINYS I PRIVACITAT
+• Ginys a la pantalla d'inici per veure mètriques d'un cop d'ull a Android
+• La teva contrasenya va directament a RevenueCat; OpenRC no l'emmagatzema
+• Sense servidor d'OpenRC a Android natiu: les peticions van directament a RevenueCat
+• Analítica anònima opcional d'errors i ús; desactiva-la quan vulguis a Configuració
+
+OpenRC és gratuït i no oficial. Fes-lo servir juntament amb el tauler web oficial de RevenueCat quan necessitis profunditat; fes servir OpenRC quan necessitis rapidesa.
+
+Avís legal: OpenRC no és una app oficial de RevenueCat i no està afiliada ni avalada per RevenueCat, Inc.
+Codi font: https://github.com/stackwares/openrc-flutter

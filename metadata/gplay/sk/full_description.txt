@@ -1,0 +1,36 @@
+OpenRC je neoficiálny, nezávislý open-source mobilný dashboard pre RevenueCat — vytvorený pre vývojárov aplikácií, ktorí chcú mať metriky predplatného a nákupov v aplikácii vo vrecku, nielen pri počítači.
+
+DÔLEŽITÉ UPOZORNENIE: OpenRC je nezávislá aplikácia tretej strany vyvinutá spoločnosťou Stackwares. Nie je pridružená, sponzorovaná, schválená ani oficiálne prepojená so spoločnosťou RevenueCat, Inc. „RevenueCat“ je ochranná známka spoločnosti RevenueCat, Inc.
+
+Prihláste sa svojím účtom RevenueCat. OpenRC načíta vaše dáta do zariadenia a pomôže vám odpovedať na otázku, ktorú si kladiete celý deň: ako idú predaje?
+
+PREČO OPENRC
+• Nezávislý, neoficiálny sprievodný klient pre RevenueCat
+• Navrhnuté na rýchlu kontrolu medzi stretnutiami, vydaniami a reklamnými kampaňami
+• Zadarmo a open source (MIT): https://github.com/stackwares/openrc-flutter
+
+ŽIVÉ PREDAJE A TRANSAKCIE
+• Dnešné transakcie s ikonami aplikácií, produktmi, krajinami a obchodmi
+• Priebežný súčet oproti včerajšku a 7-dňový prehľad týždňa
+• Filtrovanie nových predplatných, obnovení, skúšobných verzií, konverzií, vrátení platieb a zrušení
+
+PRÍJMY A VÝPLATY
+• Príjmy a výnosy, voliteľne očistené o poplatky App Store a Google Play
+• Vlastné sadzby poplatkov a viac ako 100 zobrazovaných mien
+• Nadchádzajúce dátumy výplat podľa fiškálneho kalendára Apple a harmonogramov Google Play
+
+ANALYTIKA A GRAFY
+• MRR, ARR, príjmy, predplatné, skúšobné verzie, aktívni používatelia a churn
+• Výber ľubovoľného obdobia; porovnanie obchodov, aplikácií a krajín
+• Najlepšie aplikácie a krajiny za deň alebo od začiatku mesiaca
+
+WIDGETY A SÚKROMIE
+• Widgety na domovskú obrazovku pre rýchly prehľad metrík v systéme Android
+• Vaše heslo ide priamo do RevenueCat; OpenRC ho neukladá
+• V natívnom Androide žiadny backend OpenRC — požiadavky idú priamo do RevenueCat
+• Voliteľná anonymná analytika pádov a používania; kedykoľvek vypnete v Nastaveniach
+
+OpenRC je zadarmo a neoficiálna. Používajte ju popri oficiálnom webovom paneli RevenueCat, keď potrebujete hĺbku — a OpenRC, keď potrebujete rýchlosť.
+
+Vyhlásenie: OpenRC nie je oficiálna aplikácia RevenueCat a nie je pridružená ani schválená spoločnosťou RevenueCat, Inc.
+Zdrojový kód: https://github.com/stackwares/openrc-flutter

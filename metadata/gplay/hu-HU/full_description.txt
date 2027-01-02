@@ -1,0 +1,36 @@
+Az OpenRC egy nem hivatalos, független, nyílt forráskódú mobil irányítópult a RevenueCat-hez — olyan alkalmazásfejlesztőknek készült, akik az előfizetési és alkalmazáson belüli vásárlási mutatókat zsebben is kéznél szeretnék tartani, nem csak az íróasztalnál.
+
+FONTOS FIGYELMEZTETÉS: Az OpenRC a Stackwares által fejlesztett független, harmadik féltől származó alkalmazás. Nem áll kapcsolatban a RevenueCat, Inc.-vel, nem szponzorálja, nem támogatja és hivatalosan nem kötődik hozzá. A „RevenueCat” a RevenueCat, Inc. védjegye.
+
+Jelentkezzen be RevenueCat-fiókjával. Az OpenRC az eszközre tölti be adatait, és segít megválaszolni az egész nap feltett kérdést: hogyan alakulnak az eladások?
+
+MIÉRT AZ OPENRC
+• Független, nem hivatalos harmadik feles kiegészítő kliens a RevenueCat-hez
+• Gyors ellenőrzésekhez tervezve megbeszélések, kiadások és hirdetési kampányok között
+• Ingyenes és nyílt forráskódú (MIT): https://github.com/stackwares/openrc-flutter
+
+ÉLŐ ELADÁSOK ÉS TRANZAKCIÓK
+• A mai tranzakciók alkalmazásikonokkal, termékekkel, országokkal és áruházakkal
+• Napi összeg a tegnaphoz viszonyítva, valamint 7 napos sáv a hét áttekintéséhez
+• Új előfizetések, megújítások, próbaidőszakok, konverziók, visszatérítések és lemondások szűrése
+
+BEVÉTEL ÉS KIFIZETÉSEK
+• Bevétel és nettó hozam, opcionálisan az App Store és a Google Play jutalékai nélkül
+• Egyéni jutalékkulcsok és több mint 100 megjelenítési pénznem
+• Közelgő kifizetési dátumok az Apple pénzügyi naptára és a Google Play ütemezése szerint
+
+ANALITIKA ÉS GRAFIKONOK
+• MRR, ARR, bevétel, előfizetések, próbaidőszakok, aktív felhasználók és churn
+• TETSZŐLEGES dátumtartomány kiválasztása; áruházak, alkalmazások és országok összehasonlítása
+• Legjobb alkalmazások és vezető országok az adott napra vagy a hónap elejétől
+
+WIDGETEK ÉS ADATVÉDELEM
+• Kezdőképernyő-widgetek a mutatók gyors áttekintéséhez Androidon
+• Jelszava közvetlenül a RevenueCat-hez jut el; az OpenRC nem tárolja
+• Nincs OpenRC háttérszerver natív Androidon — a kérések közvetlenül a RevenueCat-hez mennek
+• Opcionális anonim összeomlási és használati analitika; a Beállításokban bármikor kikapcsolható
+
+Az OpenRC ingyenes és nem hivatalos. Használja a hivatalos RevenueCat webes irányítópult mellett, amikor részletességre van szüksége — és az OpenRC-t, amikor gyorsaságra.
+
+Jogi nyilatkozat: Az OpenRC nem hivatalos RevenueCat-alkalmazás, és nem áll kapcsolatban a RevenueCat, Inc.-vel, illetve az nem támogatja.
+Forráskód: https://github.com/stackwares/openrc-flutter
